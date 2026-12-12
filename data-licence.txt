@@ -1,0 +1,57 @@
+AMBLE UK — WALKING DATA ACKNOWLEDGEMENTS
+Updated 12 December 2026
+
+The combined walking catalogue is public/data/catalogue.json (served as
+data/catalogue.json). Route geometry is in data/geometry-*.json. This derivative
+walking database is made available under the Open Database Licence 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+Component source credits and additional conditions are retained below and in the
+catalogue metadata. Source checks do not establish current access or passability.
+
+ADVENTURE ON FOOT AND OPENSTREETMAP
+© OpenStreetMap contributors; Adventure On Foot.
+Willis, B. (2026). Adventure On Foot registry of UK walking routes, release 2026-10.
+https://adventureonfoot.co.uk/registry/releases
+Field sources and licence: https://adventureonfoot.co.uk/registry/licence
+OpenStreetMap copyright: https://www.openstreetmap.org/copyright
+Shown imported routes link to their source page. Selected canonical routes that
+merge a registry duplicate retain registryUrl/sourceLinks and historical aliases.
+No Adventure On Foot editorial history text is reproduced.
+
+OPENSTREETMAP ROUTE GEOMETRY VIA DRAW ON A MAP
+© OpenStreetMap contributors. ODbL 1.0.
+https://drawonamap.com/datasets/uk-named-hiking-routes/
+OSM source snapshot: 6 May 2026. Dataset prepared: 15 September 2026.
+Modified: joined source records by relation ID, excluded foreign/duplicate
+candidates, retained line parts, indexed route locations and packaged lazy chunks.
+Source geometry is simplified and may contain gaps. No lines are invented across
+missing parts, and missing route geometry is not replaced by a locality point.
+
+FORESTRY ENGLAND
+Contains, or is based on, information supplied by the Forestry Commission.
+© Crown copyright and database right 2026 Ordnance Survey AC0000814847.
+© Forestry Commission copyright and/or database right 2026. All rights reserved.
+Use under the Open Government Licence v3.0:
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+https://data-forestry.opendata.arcgis.com/datasets/c1b69c1180d1455b84409bcd8b0abeb3_0/explore
+Source snapshot: 17 February 2026. Modified: selected named, official walking
+routes, checked single-line geometry, excluded duplicates and indexed locations.
+
+GEONAMES START LOCALITIES
+Geographical place data © GeoNames, licensed CC BY 4.0.
+https://www.geonames.org/
+https://creativecommons.org/licenses/by/4.0/
+Modified: matched source-stated start names and aliases with available nation and
+region evidence, retained reviewed matches, rounded coordinates and labelled them
+as approximate start localities. These coordinates are not exact trailheads.
+
+SELECTED PUBLISHER STARTS
+Seven selected National Trust start grid references were read from the linked
+publisher route pages on 12 December 2026. Their original grid references and
+source URLs are retained. WGS84 points represent the centre of the published
+100-metre grid cell. No route prose or publisher map imagery is copied.
+
+OTHER APP DATA
+Postcode and location lookup providers, points of interest and photo credits have
+their own source records. See the app's Sources section and data/poi/index.json
+for the separately attributed points-of-interest catalogue.

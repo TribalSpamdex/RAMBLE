@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "retrieved": "2026-12-12",
+  "sources": [
+    {
+      "file": "aof-registry-2026-10.csv",
+      "url": "https://adventureonfoot.co.uk/registry/releases/aof-registry-2026-10.csv",
+      "sha256": "7068819c558a0e17f91ad314429578b0b3fb2842438e1b926d24b0787ffbacf7",
+      "bytes": 1381934
+    },
+    {
+      "file": "uk-named-hiking-routes.geojson",
+      "url": "https://drawonamap.com/library/uk-named-hiking-routes.57dc64b48930.geojson",
+      "sha256": "57dc64b48930014980b8d7ade2fb8ed397932f2da2b1b1b0415cedd281ba1f27",
+      "bytes": 9260035
+    },
+    {
+      "file": "forestry-walking.geojson",
+      "url": "https://services2.arcgis.com/mHXjwgl3OARRqqD4/arcgis/rest/services/Forestry_England_Recreation_Routes/FeatureServer/0/query?where=category%3D%27Walking%27+AND+status%3D%27Permanent+-+Official%27&outFields=%2A&outSR=4326&f=geojson&returnGeometry=true&geometryPrecision=5&resultRecordCount=1000",
+      "sha256": "20ed3cd3991d348c6eeac34da0dd45322dbd7f9f2a6b04cc2a895f2f1e84a652",
+      "bytes": 1158623
+    }
+  ],
+  "localityMatches": "data-audit/start-locality-matches.json",
+  "note": "Forestry service is mutable. Preserve the original downloaded snapshot in your own source cache. A changed SHA requires a reviewed source update, not bypassing verification."
+}

@@ -1,0 +1,547 @@
+[
+  {
+    "osm": "31112",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-uk-002"
+    ]
+  },
+  {
+    "osm": "48379",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-se-148"
+    ]
+  },
+  {
+    "osm": "78028",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-uk-012"
+    ]
+  },
+  {
+    "osm": "86534",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ln-101"
+    ]
+  },
+  {
+    "osm": "122247",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wa-127"
+    ]
+  },
+  {
+    "osm": "151586",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wa-125"
+    ]
+  },
+  {
+    "osm": "179712",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wm-1279"
+    ]
+  },
+  {
+    "osm": "934892",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-se-169"
+    ]
+  },
+  {
+    "osm": "1612421",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-nw-1165"
+    ]
+  },
+  {
+    "osm": "1959386",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "1976183",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "1981022",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "2365728",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wa-128"
+    ]
+  },
+  {
+    "osm": "2680289",
+    "reason": "same title and nearby geometry",
+    "existing": [
+      "osm-r2680287"
+    ]
+  },
+  {
+    "osm": "2963646",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-sw-162"
+    ]
+  },
+  {
+    "osm": "3015040",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-142"
+    ]
+  },
+  {
+    "osm": "3902669",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-sw-115"
+    ]
+  },
+  {
+    "osm": "3956730",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wm-1293"
+    ]
+  },
+  {
+    "osm": "4087754",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-uk-002"
+    ]
+  },
+  {
+    "osm": "4091304",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-uk-002"
+    ]
+  },
+  {
+    "osm": "4229903",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ne-111"
+    ]
+  },
+  {
+    "osm": "4683181",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-sw-1150"
+    ]
+  },
+  {
+    "osm": "5331919",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-se-1464"
+    ]
+  },
+  {
+    "osm": "5480035",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wa-117"
+    ]
+  },
+  {
+    "osm": "5487661",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wa-126"
+    ]
+  },
+  {
+    "osm": "6148106",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-em-122"
+    ]
+  },
+  {
+    "osm": "6666614",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666615",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666616",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666617",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666618",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666619",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666620",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666624",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666625",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666626",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666627",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666628",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6666629",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "6995306",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-sw-163"
+    ]
+  },
+  {
+    "osm": "7342961",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-108"
+    ]
+  },
+  {
+    "osm": "8209296",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-wm-131"
+    ]
+  },
+  {
+    "osm": "8388300",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1112"
+    ]
+  },
+  {
+    "osm": "8640771",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ln-1040"
+    ]
+  },
+  {
+    "osm": "9679527",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-se-1393"
+    ]
+  },
+  {
+    "osm": "11480252",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "11505556",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "11507973",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "11507985",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "11743021",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-143"
+    ]
+  },
+  {
+    "osm": "13219978",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-140"
+    ]
+  },
+  {
+    "osm": "14150046",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-em-1096"
+    ]
+  },
+  {
+    "osm": "14514800",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14514802",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14519665",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-uk-015"
+    ]
+  },
+  {
+    "osm": "14522347",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14522348",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14522349",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14522350",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14522351",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "14522352",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "16327210",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-uk-012"
+    ]
+  },
+  {
+    "osm": "16335779",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-144"
+    ]
+  },
+  {
+    "osm": "16379684",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-sc-1468"
+    ]
+  },
+  {
+    "osm": "16920102",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-sc-1488"
+    ]
+  },
+  {
+    "osm": "17330897",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-146"
+    ]
+  },
+  {
+    "osm": "17610674",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1127"
+    ]
+  },
+  {
+    "osm": "18085727",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "18085737",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "18085779",
+    "reason": "mapped length below 50 metres"
+  },
+  {
+    "osm": "18302078",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302079",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302080",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302081",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302082",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302083",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302249",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302250",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302251",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18302252",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18312809",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18312810",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18312834",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18312835",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18312836",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18318357",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18318358",
+    "reason": "outside UK geographic scope or international parent relation"
+  },
+  {
+    "osm": "18643457",
+    "reason": "same title and nearby geometry",
+    "existing": [
+      "osm-r18643454"
+    ]
+  },
+  {
+    "osm": "19040665",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1114"
+    ]
+  },
+  {
+    "osm": "19040707",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1106"
+    ]
+  },
+  {
+    "osm": "19164660",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1111"
+    ]
+  },
+  {
+    "osm": "19165409",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1118"
+    ]
+  },
+  {
+    "osm": "19278538",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-ee-115"
+    ]
+  },
+  {
+    "osm": "19467545",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-yh-1059"
+    ]
+  },
+  {
+    "osm": "19761653",
+    "reason": "same title; identity review needed",
+    "existing": [
+      "aof-se-1455"
+    ]
+  }
+]

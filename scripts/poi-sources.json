@@ -1,0 +1,20 @@
+{
+  "snapshot": "2026-12-12",
+  "files": {
+    "FHRS_All_en-GB.csv": {
+      "url": "https://safhrsprodstorage.blob.core.windows.net/opendatafileblobstorage/FHRS_All_en-GB.csv",
+      "sha256": "46d0ae84776b1bf281e95b9823869462be81e0155ca446ac5ac03391b9f3a6b0",
+      "bytes": 145629430
+    },
+    "GB.zip": {
+      "url": "https://download.geonames.org/export/dump/GB.zip",
+      "sha256": "1a5e4b288326ff912aecf5189df82776609446263e7ea88a304005d75111a20e",
+      "bytes": 3640110
+    },
+    "picnic-sites.geojson": {
+      "url": "https://drawonamap.com/library/uk-picnic-sites.a80fdb9fd98d.geojson",
+      "sha256": "a80fdb9fd98de92c85b326515e03d0670285d65a2a82907465e7968350211607",
+      "bytes": 699315
+    }
+  }
+}

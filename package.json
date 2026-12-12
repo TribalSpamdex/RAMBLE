@@ -1,0 +1,9 @@
+{
+  "name": "ramble",
+  "version": "0.4.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/catalogue.cjs && node tests/catalogue-engine.cjs && node tests/route-services.cjs && node --check app.js && node --check photo-service.js",
+    "start": "python3 -m http.server 8080"
+  }
+}

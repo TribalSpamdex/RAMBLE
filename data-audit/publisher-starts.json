@@ -1,0 +1,51 @@
+[
+  {
+    "id": "baggy",
+    "gridReference": "SS432397",
+    "lat": 51.135509,
+    "lon": -4.24184,
+    "source": "https://www.nationaltrust.org.uk/visit/devon/baggy-point/baggy-point-short-circular-walk"
+  },
+  {
+    "id": "heddon",
+    "gridReference": "SS655480",
+    "lat": 51.215775,
+    "lon": -3.926418,
+    "source": "https://www.nationaltrust.org.uk/visit/devon/heddon-valley/heddon-valley-coast-walk"
+  },
+  {
+    "id": "arlington",
+    "gridReference": "SS611405",
+    "lat": 51.147323,
+    "lon": -3.986476,
+    "source": "https://www.nationaltrust.org.uk/visit/devon/arlington-court-and-the-national-trust-carriage-museum/old-lake-walk"
+  },
+  {
+    "id": "bosherston",
+    "gridReference": "SR966948",
+    "lat": 51.61565,
+    "lon": -4.938621,
+    "source": "https://www.nationaltrust.org.uk/visit/wales/stackpole-estate/bosherston-lily-ponds-trail-at-stackpole"
+  },
+  {
+    "id": "stackpole",
+    "gridReference": "SR990958",
+    "lat": 51.625492,
+    "lon": -4.904577,
+    "source": "https://www.nationaltrust.org.uk/visit/wales/stackpole-estate/stackpole-wildlife-walk"
+  },
+  {
+    "id": "peppercombe",
+    "gridReference": "SS383239",
+    "lat": 50.992186,
+    "lon": -4.304752,
+    "source": "https://www.nationaltrust.org.uk/visit/devon/bideford-bay-and-hartland/north-devon-peppercombe-valley"
+  },
+  {
+    "id": "baggy-long",
+    "gridReference": "SS430398",
+    "lat": 51.136353,
+    "lon": -4.24474,
+    "source": "https://www.nationaltrust.org.uk/visit/devon/baggy-point/baggy-point-to-woolacombe-circular-walk"
+  }
+]

@@ -1,0 +1,2303 @@
+[
+  {
+    "id": "807",
+    "name": "Hockham Walk",
+    "added": "forestry-en-807"
+  },
+  {
+    "id": "808",
+    "name": "High Ash Desert Rats Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "809",
+    "name": "High Ash Walking Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "820",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "821",
+    "name": "Bonnetts Wood Thames Chase",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "822",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "823",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "824",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "825",
+    "name": "easy Forest Trail",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "826",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "827",
+    "name": "Easy Forest Trail",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "828",
+    "name": "Berwick Glade circular trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "829",
+    "name": "BCP Orange Walk",
+    "added": "forestry-en-829"
+  },
+  {
+    "id": "830",
+    "name": "BCP Purple Walk",
+    "added": "forestry-en-830"
+  },
+  {
+    "id": "831",
+    "name": "Goshawk Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "832",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "833",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "834",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "835",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "836",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "837",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "838",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "839",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "840",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "841",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "842",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "843",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "844",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "845",
+    "name": "Forest Holidays Old Oak Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "846",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "847",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "848",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "849",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "850",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "851",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "852",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "853",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "854",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "855",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "856",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "857",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "858",
+    "name": "West Stow Walking Trail",
+    "added": "forestry-en-858"
+  },
+  {
+    "id": "859",
+    "name": "St Helens Well Walk Shortcut",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "860",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "861",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "862",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "863",
+    "name": "Pages Wood Thames Chase",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "864",
+    "name": "Pages Wood Thames Chase",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "865",
+    "name": "Pages Wood Thames Chase",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "866",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "867",
+    "name": "Pages Wood Thames Chase",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "868",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "869",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "870",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "871",
+    "name": "SW - Warren Walk",
+    "added": "forestry-en-871"
+  },
+  {
+    "id": "872",
+    "name": "SW - Range Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "873",
+    "name": "Maulden - Faith Woodlands",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "874",
+    "name": "Abbots Amble",
+    "added": "forestry-en-874"
+  },
+  {
+    "id": "876",
+    "name": "Friston Woodland Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "877",
+    "name": "White Horse View Trail",
+    "added": "forestry-en-877"
+  },
+  {
+    "id": "878",
+    "name": "Gravetye Lake Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "879",
+    "name": "Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "880",
+    "name": "Firecrest shortcut",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "881",
+    "name": "Firecrest Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "882",
+    "name": "Hilltop Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "883",
+    "name": "St Helena Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "886",
+    "name": "Bacton Blue Route",
+    "added": "forestry-en-886"
+  },
+  {
+    "id": "887",
+    "name": "Bacton Yellow Walk",
+    "added": "forestry-en-887"
+  },
+  {
+    "id": "888",
+    "name": "Arb Blue Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "889",
+    "name": "Arb Green Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "890",
+    "name": "Arb Red Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "891",
+    "name": "Arb Red Alternate Link",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "892",
+    "name": "UFO Trail",
+    "omitted": "name/proximity duplicate candidate",
+    "existing": "aof-ee-1267"
+  },
+  {
+    "id": "893",
+    "name": "UFO Landing Site",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "894",
+    "name": "UFO Viewpoint",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "895",
+    "name": "Easy Access Trail (yellow)",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "896",
+    "name": "Phoenix Trail (pink)",
+    "added": "forestry-en-896"
+  },
+  {
+    "id": "897",
+    "name": "Phoenix Shortcut (White)",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "898",
+    "name": "Broaks Wood Walk (Red)",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "899",
+    "name": "Pine Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "900",
+    "name": "Fir Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "901",
+    "name": "Nature Trail",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "902",
+    "name": "Bonnetts Wood (Walk)",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "903",
+    "name": "Fir Trail (Walk)",
+    "added": "forestry-en-903"
+  },
+  {
+    "id": "904",
+    "name": "Orchard Walk",
+    "added": "forestry-en-904"
+  },
+  {
+    "id": "905",
+    "name": "Henhurst Lake Walk",
+    "added": "forestry-en-905"
+  },
+  {
+    "id": "906",
+    "name": "Court Wood Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "907",
+    "name": "Broomfield Loop",
+    "added": "forestry-en-907"
+  },
+  {
+    "id": "909",
+    "name": "Home Wood Fish Farm Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "910",
+    "name": "Hill Fort Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "911",
+    "name": "Bedgebury Play Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "912",
+    "name": "Easy Access Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "913",
+    "name": "National trust path",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "914",
+    "name": "National Trust Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "915",
+    "name": "National Trust Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "917",
+    "name": "Hockham NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "918",
+    "name": "NCC Parish Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "919",
+    "name": "Hockham NCC Parish walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "920",
+    "name": "Harling NCC Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "921",
+    "name": "Harling NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "922",
+    "name": "Harling NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "923",
+    "name": "Mundford NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "924",
+    "name": "Mundford NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "925",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "926",
+    "name": "Mundford NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "927",
+    "name": "Mundford NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "928",
+    "name": "Mundford NCC Parish Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "929",
+    "name": "Brecks Countryside Wlak",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "930",
+    "name": "Brecks Countryside Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "931",
+    "name": "Brecks Countryside Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "932",
+    "name": "Brecks Countryside Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "933",
+    "name": "NWT Walk Weeting Heath",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "934",
+    "name": "NWT Walk Weeting Heath",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "935",
+    "name": "NWT Weeting Heath",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "936",
+    "name": "NWT Weeting Heath",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "937",
+    "name": "NWT Weeting Heath",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "938",
+    "name": "Goshawk Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "939",
+    "name": "Goshawk Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "942",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "943",
+    "name": "Firecrest Trial",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "944",
+    "name": "Firecrest Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "945",
+    "name": "Firecrest Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "946",
+    "name": "Firecrest Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "947",
+    "name": "Firecrest Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "948",
+    "name": "Firecrest Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "949",
+    "name": "Redwood trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "950",
+    "name": "Black Pool Loop",
+    "added": "forestry-en-950"
+  },
+  {
+    "id": "951",
+    "name": "Wapley Hill Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "952",
+    "name": "Vinnalls All Ability",
+    "added": "forestry-en-952"
+  },
+  {
+    "id": "953",
+    "name": "Whitcliffe Loop",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "954",
+    "name": "Vinnalls Loop",
+    "added": "forestry-en-954"
+  },
+  {
+    "id": "955",
+    "name": "Climbing Jack Trail",
+    "added": "forestry-en-955"
+  },
+  {
+    "id": "956",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "957",
+    "name": "Kestrel All Ability Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "958",
+    "name": "Heron All Ability Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "959",
+    "name": "Nightingale All Ability Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "960",
+    "name": "Bracelands Biblins by Coalpit",
+    "added": "forestry-en-960"
+  },
+  {
+    "id": "961",
+    "name": "Symonds Yat Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "962",
+    "name": "West Tanpit Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "963",
+    "name": "Mallards Pike Lake",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "964",
+    "name": "Haugh South Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "965",
+    "name": "Haugh South Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "966",
+    "name": "Haugh South Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "967",
+    "name": "Haugh South Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "968",
+    "name": "Haugh South Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "969",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "970",
+    "name": "Haugh North Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "971",
+    "name": "Haugh North Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "972",
+    "name": "Blackpool Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "974",
+    "name": "Haugh North Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "975",
+    "name": "Symonds Yat Viewpoint",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "976",
+    "name": "Haugh North Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "977",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "978",
+    "name": "Rambler Route Soudley Circle 3",
+    "added": "forestry-en-978"
+  },
+  {
+    "id": "979",
+    "name": "Blue Rock Tunnel Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "980",
+    "name": "Soudley Ponds All Ability path",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "981",
+    "name": "Corbett Easy Access Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "982",
+    "name": "Henry's Hike",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "983",
+    "name": "Wilfred's Walk",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "984",
+    "name": "Green Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "985",
+    "name": "Purple Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "986",
+    "name": "Soudley Ponds",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "987",
+    "name": "Sculpture Trail Shortcut A",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "988",
+    "name": "Sculpture Trail Shortcut B",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "989",
+    "name": "Bhurst to Speech House Link",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "990",
+    "name": "Wapley Hill Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "991",
+    "name": "Shaw Common Daffodil Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "992",
+    "name": "<urrels Permissive Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "993",
+    "name": "Princes Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "994",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "995",
+    "name": "Lake Walk",
+    "added": "forestry-en-995"
+  },
+  {
+    "id": "996",
+    "name": "Mailscot",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "997",
+    "name": "Hamsterley Three Becks Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "998",
+    "name": "Lakeside Way",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "999",
+    "name": "Yellow Walk",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1000",
+    "name": "Riverside Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1001",
+    "name": "Lewisburn Walk",
+    "added": "forestry-en-1001"
+  },
+  {
+    "id": "1002",
+    "name": "Hindhope Linn Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1003",
+    "name": "Tarset Basstle Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1004",
+    "name": "Tarset Sidwood Walk",
+    "added": "forestry-en-1004"
+  },
+  {
+    "id": "1005",
+    "name": "Falstone Moss Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1006",
+    "name": "Warksburn Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1007",
+    "name": "Lakeside Way",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1008",
+    "name": "Duke's Walk",
+    "added": "forestry-en-1008"
+  },
+  {
+    "id": "1009",
+    "name": "Skyspace Walk",
+    "added": "forestry-en-1009"
+  },
+  {
+    "id": "1010",
+    "name": "Wooler Common",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1011",
+    "name": "Duchess Walk",
+    "added": "forestry-en-1011"
+  },
+  {
+    "id": "1012",
+    "name": "Deadwater Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1013",
+    "name": "Thrunton Crag Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1014",
+    "name": "Crag Top  Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1015",
+    "name": "Simonside Carpark Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1016",
+    "name": "Simonside Ridge",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1017",
+    "name": "Holystone Ladys Well",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1018",
+    "name": "Chopwell Old Railway",
+    "added": "forestry-en-1018"
+  },
+  {
+    "id": "1019",
+    "name": "Chopwell Nature Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1020",
+    "name": "Chopwell Boundary Walk",
+    "added": "forestry-en-1020"
+  },
+  {
+    "id": "1021",
+    "name": "Chopwell Easy Access",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1022",
+    "name": "Warksburn short walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1023",
+    "name": "Riddingwood Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1024",
+    "name": "Machells Coppice Purple",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1025",
+    "name": "Bowerstead Short Route",
+    "added": "forestry-en-1025"
+  },
+  {
+    "id": "1026",
+    "name": "Giggle Alley- Japanese Garden",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1027",
+    "name": "Revelin Moss Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1028",
+    "name": "Skill Beck Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1029",
+    "name": "Silurian Way",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1030",
+    "name": "Dodd Summit",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1031",
+    "name": "Smithy Beck Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1032",
+    "name": "Masmill Beck Trail",
+    "added": "forestry-en-1032"
+  },
+  {
+    "id": "1033",
+    "name": "Heavy Sides Trail",
+    "added": "forestry-en-1033"
+  },
+  {
+    "id": "1034",
+    "name": "Comb Beck Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1035",
+    "name": "Sandbed Gill Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1036",
+    "name": "Words in the Wood Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1037",
+    "name": "Bogle Crag Short Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1038",
+    "name": "Bogle Crag Long Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1039",
+    "name": "Carron Crag Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1040",
+    "name": "Millwood Trail",
+    "omitted": "name/proximity duplicate candidate",
+    "existing": "aof-nw-1126"
+  },
+  {
+    "id": "1041",
+    "name": "Birch Hills",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1042",
+    "name": "Dale Head Ramble",
+    "added": "forestry-en-1042"
+  },
+  {
+    "id": "1043",
+    "name": "Egg Berry Road",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1044",
+    "name": "Bogle Crag Link Route",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1045",
+    "name": "Milwood Short route",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1046",
+    "name": "Seat How Summit Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1047",
+    "name": "Douglas Fir Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1048",
+    "name": "Osprey View Point",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1049",
+    "name": "Osprey View Point",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1050",
+    "name": "Sawdust Lonning",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1051",
+    "name": "Heritage",
+    "added": "forestry-en-1051"
+  },
+  {
+    "id": "1052",
+    "name": "Chase Heritage Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1053",
+    "name": "Memorial Tree Plot",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1054",
+    "name": "CFD-DIM-Oakamoor trail",
+    "added": "forestry-en-1054"
+  },
+  {
+    "id": "1055",
+    "name": "Ladyhill Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1056",
+    "name": "Willows Green Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1057",
+    "name": "Tall Trees Trail",
+    "added": "forestry-en-1057"
+  },
+  {
+    "id": "1058",
+    "name": "Blackwater Arboretum Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1059",
+    "name": "Wilverley Wander",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1060",
+    "name": "Wilverley Wander link",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1061",
+    "name": "Reptile  Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1062",
+    "name": "Lodge Pond Trail",
+    "omitted": "name/proximity duplicate candidate",
+    "existing": "aof-se-1261"
+  },
+  {
+    "id": "1063",
+    "name": "Ober Water Yellow Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1064",
+    "name": "Ober Water Red Walk",
+    "added": "forestry-en-1064"
+  },
+  {
+    "id": "1065",
+    "name": "Knightwood Oak Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1066",
+    "name": "Circular Meadow Path",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1067",
+    "name": "Trim Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1068",
+    "name": "Trim Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1069",
+    "name": "Trim Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1070",
+    "name": "Trim Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1071",
+    "name": "Trim Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1072",
+    "name": "Walking Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1073",
+    "name": "Walking Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1074",
+    "name": "Walking Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1075",
+    "name": "Walking Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1076",
+    "name": "Walking Route",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1077",
+    "name": "M'dever Wood Play trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1078",
+    "name": "Forest of Bere Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1079",
+    "name": "Millenium Link Trail",
+    "added": "forestry-en-1079"
+  },
+  {
+    "id": "1080",
+    "name": "Bolderwood Yellow Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1081",
+    "name": "Bolderwood Red Walk",
+    "added": "forestry-en-1081"
+  },
+  {
+    "id": "1082",
+    "name": "Bolderwood Green Walk",
+    "added": "forestry-en-1082"
+  },
+  {
+    "id": "1083",
+    "name": "Basing Wood Blue Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1084",
+    "name": "Tree Top Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1085",
+    "name": "Play Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1086",
+    "name": "Lookout Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1087",
+    "name": "Long Forest Walk",
+    "added": "forestry-en-1087"
+  },
+  {
+    "id": "1088",
+    "name": "Woolsbarrow Hill Fort Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1089",
+    "name": "Tree Top Trail Bypass",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1090",
+    "name": "All Weather Trail Stoke Park",
+    "added": "forestry-en-1090"
+  },
+  {
+    "id": "1091",
+    "name": "Bluebell Trail stoke Park Wood",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1092",
+    "name": "M'dever Wd Archeological trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1093",
+    "name": "Unknown",
+    "omitted": "unnamed or generic feature"
+  },
+  {
+    "id": "1094",
+    "name": "Woodlark Trail",
+    "added": "forestry-en-1094"
+  },
+  {
+    "id": "1095",
+    "name": "Ellerburn Red Walk (Short)",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1096",
+    "name": "Green Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1097",
+    "name": "Red Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1098",
+    "name": "White Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1099",
+    "name": "Hanging Rock",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1100",
+    "name": "White Horse Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1101",
+    "name": "Hood Hill Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1102",
+    "name": "Needle Point Walk",
+    "added": "forestry-en-1102"
+  },
+  {
+    "id": "1103",
+    "name": "N'dale Trail White Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1104",
+    "name": "Coatham Wood Yellow Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1105",
+    "name": "Coatham Wood Yellow Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1106",
+    "name": "Woodcock Way long 185",
+    "added": "forestry-en-1106"
+  },
+  {
+    "id": "1107",
+    "name": "Enchanted Wood",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1108",
+    "name": "Outdoor Activities",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1109",
+    "name": "Ellerburn Red Walk (Long)",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1110",
+    "name": "Coatham Green Walk",
+    "added": "forestry-en-1110"
+  },
+  {
+    "id": "1111",
+    "name": "Levisham Stn Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1112",
+    "name": "Levisham Stn Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1113",
+    "name": "All Ability Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1114",
+    "name": "Paradise Trail",
+    "added": "forestry-en-1114"
+  },
+  {
+    "id": "1115",
+    "name": "Spiers - Keldy Link",
+    "added": "forestry-en-1115"
+  },
+  {
+    "id": "1116",
+    "name": "Spiers Red Walk",
+    "added": "forestry-en-1116"
+  },
+  {
+    "id": "1117",
+    "name": "Little Beck Walk",
+    "added": "forestry-en-1117"
+  },
+  {
+    "id": "1118",
+    "name": "Yellow Rosedale Walk- Long",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1119",
+    "name": "Yellow Rosedale Walk - Short",
+    "added": "forestry-en-1119"
+  },
+  {
+    "id": "1120",
+    "name": "Lady Vale Walk",
+    "added": "forestry-en-1120"
+  },
+  {
+    "id": "1121",
+    "name": "Callywith Wood Walk",
+    "added": "forestry-en-1121"
+  },
+  {
+    "id": "1122",
+    "name": "Wheal Glynn Walk",
+    "added": "forestry-en-1122"
+  },
+  {
+    "id": "1123",
+    "name": "Mamhead Sensory Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1124",
+    "name": "Raptor Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1125",
+    "name": "Miners' Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1126",
+    "name": "Langham Engine House Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1127",
+    "name": "Deerpark Trail",
+    "added": "forestry-en-1127"
+  },
+  {
+    "id": "1128",
+    "name": "Heywood Walk",
+    "added": "forestry-en-1128"
+  },
+  {
+    "id": "1129",
+    "name": "Hilltown Blue Walk",
+    "added": "forestry-en-1129"
+  },
+  {
+    "id": "1130",
+    "name": "Heywood Red Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1133",
+    "name": "Discovery Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1134",
+    "name": "Red Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1135",
+    "name": "Bellever Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1136",
+    "name": "Postbridge Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1137",
+    "name": "Link Route",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1138",
+    "name": "Disabled Access Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1139",
+    "name": "Cann Woods Trail",
+    "added": "forestry-en-1139"
+  },
+  {
+    "id": "1140",
+    "name": "Cann Woods Easy Access Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1141",
+    "name": "Dog Loop",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1142",
+    "name": "Blue Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1143",
+    "name": "Discovery Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1144",
+    "name": "Challenge Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1145",
+    "name": "Canakey Walk",
+    "added": "forestry-en-1145"
+  },
+  {
+    "id": "1146",
+    "name": "Riverside Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1148",
+    "name": "Chargot & Kennisham",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1149",
+    "name": "Templar Way",
+    "added": "forestry-en-1149"
+  },
+  {
+    "id": "1150",
+    "name": "CFD-WWE-Whitwell Red Trail",
+    "added": "forestry-en-1150"
+  },
+  {
+    "id": "1151",
+    "name": "Thieves Dog Loop",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1152",
+    "name": "CFD-WWE-Whitwell Yellow Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1153",
+    "name": "CFD-WWE-Whitwell Blue Trail",
+    "added": "forestry-en-1153"
+  },
+  {
+    "id": "1154",
+    "name": "DOG LOOP TRAIL BLIDWORTH",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1155",
+    "name": "CFD-BLA-Thynghowe Trail",
+    "added": "forestry-en-1155"
+  },
+  {
+    "id": "1156",
+    "name": "Bourne - Larch Walk",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1157",
+    "name": "Clipsham - Yew Tree Avenue",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1158",
+    "name": "Bourne - Nightingale Trail",
+    "added": "forestry-en-1158"
+  },
+  {
+    "id": "1159",
+    "name": "CFD-CHE-Stephen Oaks Trail",
+    "added": "forestry-en-1159"
+  },
+  {
+    "id": "1160",
+    "name": "CFD-FIN-Mill WoodTrail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1161",
+    "name": "CFD-CHE-Royal Coppice Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1162",
+    "name": "Wakerley - Lodge Walk",
+    "added": "forestry-en-1162"
+  },
+  {
+    "id": "1163",
+    "name": "CFD-FIN-Dales Wood Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1164",
+    "name": "CFD-FIN-Smelters Walk",
+    "added": "forestry-en-1164"
+  },
+  {
+    "id": "1165",
+    "name": "CFD-SAL-Elephant Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1166",
+    "name": "CFD-SAL-Tree Top Way - Closed",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1167",
+    "name": "CFD-FIN-Wildlife Hide Path",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1168",
+    "name": "CFD-SAL-Church Path Walk",
+    "added": "forestry-en-1168"
+  },
+  {
+    "id": "1169",
+    "name": "Wakerley - Deer Park Trail",
+    "added": "forestry-en-1169"
+  },
+  {
+    "id": "1170",
+    "name": "CFD-SAL-Woodpecker Trail",
+    "added": "forestry-en-1170"
+  },
+  {
+    "id": "1171",
+    "name": "WHITE TRAIL BLIDWORTH",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1172",
+    "name": "CFD-BLI-BLUE TRAIL",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1173",
+    "name": "CFD-THH-WHITE TRAIL",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1174",
+    "name": "CFD-STA-WHITE TRAIL",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1178",
+    "name": "CFD-SHE-Archers Stroll",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1179",
+    "name": "Dragonfly walk play area part",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1180",
+    "name": "CFD-SHE-Learning trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1181",
+    "name": "Byrness walking trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1182",
+    "name": "Spurlswood Trail",
+    "omitted": "name/proximity duplicate candidate",
+    "existing": "aof-ne-1049"
+  },
+  {
+    "id": "1183",
+    "name": "Wildlife Hide",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1184",
+    "name": "Discovery Trail Alt",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1185",
+    "name": "Butterfly Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1186",
+    "name": "Purple Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1187",
+    "name": "Red Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1188",
+    "name": "Deviock Trail",
+    "added": "forestry-en-1188"
+  },
+  {
+    "id": "1189",
+    "name": "RDPE Loop",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1202",
+    "name": "Silverdale Fishing",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1265",
+    "name": "Easy Access Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1266",
+    "name": "Hurn SANG Trail",
+    "added": "forestry-en-1266"
+  },
+  {
+    "id": "1267",
+    "name": "Lorenzo Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1268",
+    "name": "Ramsdown Viewpoint Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1269",
+    "name": "CFD-SHE-Ranger's Path",
+    "added": "forestry-en-1269"
+  },
+  {
+    "id": "1270",
+    "name": "Footpath to overflow car park",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1271",
+    "name": "Woodside Dog Sanctuary Staff",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1272",
+    "name": "Bellever Tor Trail",
+    "omitted": "name/proximity duplicate candidate",
+    "existing": "aof-sw-1167"
+  },
+  {
+    "id": "1273",
+    "name": "Powdermills Trail",
+    "added": "forestry-en-1273"
+  },
+  {
+    "id": "1274",
+    "name": "History Hunters Trail",
+    "added": "forestry-en-1274"
+  },
+  {
+    "id": "1275",
+    "name": "River & Forest Trail",
+    "added": "forestry-en-1275"
+  },
+  {
+    "id": "1276",
+    "name": "Chopwell easy access extension",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1277",
+    "name": "Easy Access Route",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1278",
+    "name": "CFD-DTW-Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1279",
+    "name": "CFD-BOB-Whitewater Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1280",
+    "name": "Grizedale tarn trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1281",
+    "name": "Grizedale Tarn trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1282",
+    "name": "Bolderwood Yellow Walk",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1283",
+    "name": "Lidcutt Loop",
+    "added": "forestry-en-1283"
+  },
+  {
+    "id": "1284",
+    "name": "Sculptutre Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1285",
+    "name": "Lynford Stag Walking Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1286",
+    "name": "Fir Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1287",
+    "name": "Pinetum Trail Extension",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1288",
+    "name": "Pinetum Trail",
+    "added": "forestry-en-1288"
+  },
+  {
+    "id": "1289",
+    "name": "Pinetum Trail Short Loop",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1290",
+    "name": "WOW Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1291",
+    "name": "CFD-FIN-Gruffalo Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1292",
+    "name": "Bream Heritage Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1293",
+    "name": "Ramblers Beechenhurst Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1294",
+    "name": "Bix Slade Trail",
+    "added": "forestry-en-1294"
+  },
+  {
+    "id": "1295",
+    "name": "St Briavels Trail",
+    "added": "forestry-en-1295"
+  },
+  {
+    "id": "1296",
+    "name": "Bream Scowles - Geo Heritage",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1297",
+    "name": "Devil's Pulpit - Geo Heritage",
+    "added": "forestry-en-1297"
+  },
+  {
+    "id": "1298",
+    "name": "Clearwell - Geo Heritage",
+    "added": "forestry-en-1298"
+  },
+  {
+    "id": "1299",
+    "name": "Wilderness - Geo Heritage",
+    "added": "forestry-en-1299"
+  },
+  {
+    "id": "1300",
+    "name": "Joys Green - Geo Heritage",
+    "added": "forestry-en-1300"
+  },
+  {
+    "id": "1301",
+    "name": "Soudley Valley - Geo Heritage",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1302",
+    "name": "Deep Time - Geo Heritage",
+    "added": "forestry-en-1302"
+  },
+  {
+    "id": "1303",
+    "name": "Edge Hills - Geo Heritage",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1304",
+    "name": "Buckstone - Geo Heritage",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1305",
+    "name": "Cinderford - Hidden Heritage",
+    "added": "forestry-en-1305"
+  },
+  {
+    "id": "1306",
+    "name": "Coleford - Hidden Heritage",
+    "added": "forestry-en-1306"
+  },
+  {
+    "id": "1307",
+    "name": "CFD-SHE-Castle Trail",
+    "added": "forestry-en-1307"
+  },
+  {
+    "id": "1308",
+    "name": "Warren Lodge Walk",
+    "added": "forestry-en-1308"
+  },
+  {
+    "id": "1309",
+    "name": "Link Trail",
+    "added": "forestry-en-1309"
+  },
+  {
+    "id": "1311",
+    "name": "Dodd Summit",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1313",
+    "name": "St Helen's - Santon Moat Walk",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1314",
+    "name": "St Helen's Well Walk",
+    "added": "forestry-en-1314"
+  },
+  {
+    "id": "1315",
+    "name": "Ramblers Beechenhurst Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1316",
+    "name": "Three King's Trail",
+    "added": "forestry-en-1316"
+  },
+  {
+    "id": "1317",
+    "name": "Multi-user trail loop 1",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1319",
+    "name": "Lady Vale Trail Short Route",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1320",
+    "name": "Broadmoor Jubilee Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1321",
+    "name": "East Access Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1322",
+    "name": "Wellbeing Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1323",
+    "name": "Wellbeing Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1324",
+    "name": "Sculpture Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1325",
+    "name": "Well-being Trail",
+    "added": "forestry-en-1325"
+  },
+  {
+    "id": "1326",
+    "name": "Fourlaws Trail",
+    "added": "forestry-en-1326"
+  },
+  {
+    "id": "1327",
+    "name": "Giants Trail",
+    "added": "forestry-en-1327"
+  },
+  {
+    "id": "1328",
+    "name": "EFD-WEN-030, Play Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1329",
+    "name": "EFD-WEN-030, Play Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1330",
+    "name": "Long Trail - Nagshead",
+    "added": "forestry-en-1330"
+  },
+  {
+    "id": "1331",
+    "name": "Arboretum Trail",
+    "added": "forestry-en-1331"
+  },
+  {
+    "id": "1332",
+    "name": "CD-SV-Centenary Woodland Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1333",
+    "name": "CD-SV-Cherry Tree Avenue",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1334",
+    "name": "CD-SV-Centenary Grass Rides",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1335",
+    "name": "Geo Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1336",
+    "name": "BHB Wildlife Hide Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1337",
+    "name": "Byrness Village & St Francis",
+    "added": "forestry-en-1337"
+  },
+  {
+    "id": "1338",
+    "name": "Byrness Hill Walk",
+    "added": "forestry-en-1338"
+  },
+  {
+    "id": "1339",
+    "name": "Falstone Stell Trail",
+    "added": "forestry-en-1339"
+  },
+  {
+    "id": "1340",
+    "name": "Wild Walk - Kielder - Bakethin",
+    "added": "forestry-en-1340"
+  },
+  {
+    "id": "1342",
+    "name": "Play Trail",
+    "omitted": "repeated source name: segments or identity need review"
+  },
+  {
+    "id": "1343",
+    "name": "CFD-HIC-GEOLOGY TRAIL",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1344",
+    "name": "CFD-HIC-GEOLOGY LINK",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1345",
+    "name": "DEFRA extension path",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1346",
+    "name": "Pinetum Conservation Loop",
+    "added": "forestry-en-1346"
+  },
+  {
+    "id": "1347",
+    "name": "Pinetum Heathland Loop",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1348",
+    "name": "Pinetum Churchill's Wood Loop",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1349",
+    "name": "Family Activity Trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1350",
+    "name": "Woodcock way short 185",
+    "added": "forestry-en-1350"
+  },
+  {
+    "id": "1351",
+    "name": "Jerry Noddle Viewpoint 217",
+    "added": "forestry-en-1351"
+  },
+  {
+    "id": "1352",
+    "name": "Glade trail",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1353",
+    "name": "Whitefield Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1354",
+    "name": "Old Pale Trail",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1355",
+    "name": "Doolittle Trail",
+    "added": "forestry-en-1355"
+  },
+  {
+    "id": "1356",
+    "name": "Blakemere Trail",
+    "omitted": "same title already catalogued; identity needs review"
+  },
+  {
+    "id": "1357",
+    "name": "Adderstone Rigg walk 72",
+    "omitted": "multi-line source: completeness needs review"
+  },
+  {
+    "id": "1358",
+    "name": "Nissen Hut 72",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1359",
+    "name": "Pexton Moor Trail 73",
+    "added": "forestry-en-1359"
+  },
+  {
+    "id": "1360",
+    "name": "Crosscliff Trail 137",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1361",
+    "name": "Deepdale Habitat Trail 74",
+    "added": "forestry-en-1361"
+  },
+  {
+    "id": "1362",
+    "name": "Waitcliff Trail 70",
+    "added": "forestry-en-1362"
+  },
+  {
+    "id": "1363",
+    "name": "Sneverdale Rabbit Run 215",
+    "added": "forestry-en-1363"
+  },
+  {
+    "id": "1364",
+    "name": "Staindale Lake Trail 69",
+    "omitted": "under user 1-mile minimum"
+  },
+  {
+    "id": "1365",
+    "name": "Housedale Rigg Trail 302",
+    "added": "forestry-en-1365"
+  },
+  {
+    "id": "1366",
+    "name": "Dalby Beck Trail 227",
+    "omitted": "name/proximity duplicate candidate",
+    "existing": "aof-yh-1057"
+  },
+  {
+    "id": "1367",
+    "name": "Jerry Noddle Trail 216",
+    "added": "forestry-en-1367"
+  }
+]

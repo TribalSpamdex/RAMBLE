@@ -1,0 +1,30 @@
+[
+  {
+    "alias": "aof-sw-1136",
+    "canonical": "heddon",
+    "evidence": "Identical official publisher URL and matching reported length",
+    "publisher": "https://www.nationaltrust.org.uk/visit/devon/heddon-valley/heddon-valley-coast-walk",
+    "registry": "https://adventureonfoot.co.uk/trails/heddon-valley-coast-walk"
+  },
+  {
+    "alias": "aof-sw-1183",
+    "canonical": "arlington",
+    "evidence": "Identical official publisher URL and matching reported length",
+    "publisher": "https://www.nationaltrust.org.uk/visit/devon/arlington-court-and-the-national-trust-carriage-museum/old-lake-walk",
+    "registry": "https://adventureonfoot.co.uk/trails/lake-walk-at-arlington-court"
+  },
+  {
+    "alias": "aof-wa-1088",
+    "canonical": "bosherston",
+    "evidence": "Identical official publisher URL and matching reported length",
+    "publisher": "https://www.nationaltrust.org.uk/visit/wales/stackpole-estate/bosherston-lily-ponds-trail-at-stackpole",
+    "registry": "https://adventureonfoot.co.uk/trails/bosherton-lily-ponds-trail-at-stackpole-estate"
+  },
+  {
+    "alias": "aof-wa-1017",
+    "canonical": "stackpole",
+    "evidence": "Identical official publisher URL and matching reported length",
+    "publisher": "https://www.nationaltrust.org.uk/visit/wales/stackpole-estate/stackpole-wildlife-walk",
+    "registry": "https://adventureonfoot.co.uk/trails/stackpole-estate-wildlife-walk"
+  }
+]
