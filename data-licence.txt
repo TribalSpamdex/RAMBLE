@@ -55,3 +55,21 @@ OTHER APP DATA
 Postcode and location lookup providers, points of interest and photo credits have
 their own source records. See the app's Sources section and data/poi/index.json
 for the separately attributed points-of-interest catalogue.
+
+DECEMBER 2026 ADDITIONS
+Natural Resources Wales Forest Recreation Routes — Open Government Licence 3.0.
+Contains Natural Resources Wales information © Natural Resources Wales and Database Right. All rights Reserved.
+https://datamap.gov.wales/layers/inspire-nrw:NRW_GB_RECREATION_ROUTES
+
+Discover Brightwater walking routes — OGL 3.0 and Open Database Licence.
+Contains information supplied by Ordnance Survey, © Crown copyright and database rights 2024; Durham County Council copyright and database right 2024; © OpenStreetMap contributors 2024. Modified for Ramble.
+https://www.arcgis.com/sharing/rest/content/items/9e91a36cf18344cb82ba86b6c9071f20?f=pjson
+
+Adventure On Foot live registry — ODbL 1.0.
+© OpenStreetMap contributors; Adventure On Foot.
+https://adventureonfoot.co.uk/registry/csv
+
+WEATHER
+Forecast data: Open-Meteo, CC BY 4.0.
+https://open-meteo.com/
+https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "file": "nrw.json",
+      "url": "https://datamap.gov.wales/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typename=inspire-nrw%3ANRW_GB_RECREATION_ROUTES&outputFormat=json&srsName=EPSG%3A4326",
+      "sha256": "8e747f9a9d5b1cc2d2796c457c326b54b9f16352574bb2ab181215e301e5858a",
+      "bytes": 3365013,
+      "licence": "OGL-3.0",
+      "credit": "Contains Natural Resources Wales information \u00a9 Natural Resources Wales and Database Right. All rights Reserved.",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "brightwater.json",
+      "url": "https://services-eu1.arcgis.com/Y9jgVEvgymHqAYPW/arcgis/rest/services/Discover_Brightwater_walking_routes/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "sha256": "cd9f099ee06486926a9ffee832d8ba94550a2c193ec4a08f9defe7872b40d8f8",
+      "bytes": 224202,
+      "licence": "OGL-3.0; ODbL-1.0",
+      "credit": "Contains information supplied by Ordnance Survey, \u00a9 Crown copyright and database rights 2024; Durham County Council copyright and database right 2024; \u00a9 OpenStreetMap contributors 2024. Modified for Ramble.",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "aof-live.txt",
+      "url": "https://adventureonfoot.co.uk/registry/csv",
+      "sha256": "c3fb64080ad5e5c63b902d32eb4cab32e8584d06821a442a5d80b1aa709a237a",
+      "bytes": 525172,
+      "licence": "ODbL-1.0",
+      "credit": "\u00a9 OpenStreetMap contributors; Adventure On Foot",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "excludedSources": {
+    "Norfolk Trails Circular Walks": "No clear reuse licence established for this specific layer. Not imported.",
+    "Gloucestershire promoted routes": "Individual path sections of already represented named trails. Not counted as independent walks.",
+    "OpenStreetMap live queries": "Endpoints unavailable during this update. No placeholder data imported."
+  }
+}

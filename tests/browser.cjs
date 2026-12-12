@@ -1,14 +1,18 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 (async()=>{
-const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'/tmp/chromium',headless:true,args:['--no-sandbox']});
-const context=await browser.newContext({viewport:{width:393,height:852},deviceScaleFactor:1,isMobile:true,hasTouch:true});
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'/tmp/chromium',headless:true,args:['--no-sandbox'],...(process.env.RAMBLE_PROXY?{proxy:{server:process.env.RAMBLE_PROXY}}:{})});
+const context=await browser.newContext({viewport:{width:393,height:852},ignoreHTTPSErrors:!!process.env.RAMBLE_PROXY,deviceScaleFactor:1,isMobile:true,hasTouch:true});
 const page=await context.newPage(),errors=[],missing=[];
 page.on('pageerror',e=>errors.push(e.message));
 page.on('response',r=>{if(r.url().includes('127.0.0.1')&&r.status()>=400)missing.push(r.url());});
 const base=process.env.RAMBLE_URL||'http://127.0.0.1:8080/RAMBLE/';
 await page.goto(base);await page.waitForSelector('.walk-card');
 assert.match(await page.title(),/RAMBLE/);
+await page.waitForSelector('#walkthrough[open]');
+assert.equal(await page.locator('#tour-back').isDisabled(),true);
+for(let i=0;i<5;i++)await page.locator('#tour-next').click();
+assert.equal(await page.locator('#walkthrough').evaluate(x=>x.open),false);
 assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'mobile overflow');
 await page.screenshot({path:'/tmp/ramble-mobile.png'});
 const first=await page.locator('.walk-card').first().getAttribute('data-id');
@@ -31,7 +35,7 @@ assert.equal(await page.evaluate(async()=>(await AmblePhotos.library()).photos.l
 const stops=await page.evaluate(async()=>{const rows=state.routes.filter(r=>r.geometryFile&&/tarka/i.test(r.name));for(const w of rows){const x=await AmbleServices.lookupPOIs(w);if(x.items?.length)return {name:w.name,count:x.items.length};}return null;});
 assert.ok(stops&&stops.count>0,'bundled stops load under /RAMBLE/');
 await page.locator('#settings').click();await page.waitForSelector('#settings-dialog[open]');
-assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.4.0/);
+assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.5.0/);
 await page.locator('#close-settings').click();
 for(const width of [360,430,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width);}
 assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);

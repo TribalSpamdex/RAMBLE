@@ -8,11 +8,11 @@ No build step, package installation, paid APIs or application server. Serve the 
 
 ## Features
 
-Postcode/place/current-location search; walks from 1 mile with an optional upper limit; scenery, nation, route shape and map filters; saved walks with additive backup import; mapped route lines; route-matched stops; Google Maps links; optional live map features; private device photo attachments.
+Postcode/place/current-location search; walks from 1 mile with an optional upper limit; scenery, nation, route shape and map filters; saved walks with additive backup import; mapped route lines; route-matched stops; Google Maps links; optional live map features; private device photo attachments; a five-screen walkthrough; seven-day weather at each located walk.
 
 ## Data scope
 
-5,631 distinct source route entries, including published stages; 2,417 source geometries and 3,260 located entries. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Tens of thousands of walks remains a future catalogue expansion goal.
+5,736 distinct source route entries, including published stages; 2,498 source geometries and 3,341 located entries. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Tens of thousands of walks remains a future catalogue expansion goal.
 
 See CATALOGUE_SOURCES.md, scripts/POI_DATA.md, data-audit/ and data-licence.txt for source dates, licences and reproduction evidence. The scripts accept explicit paths; downloaded source archives are not committed.
 
@@ -25,3 +25,19 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 ## Hosting
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
+
+## Version 0.5.0
+
+Adds 105 source-backed walks: 71 Natural Resources Wales trails, 10 Discover Brightwater walks in County Durham, and 24 newer Adventure On Foot registry entries. 81 additions have actual mapped geometry. Saved IDs from the previous catalogue are retained. See `data-audit/expansion-audit.json` for every inclusion and exclusion.
+
+The five-screen walkthrough opens on first use, supports Back, Next, Skip and keyboard arrows, and can be replayed in Settings. Uncheck “Do not show automatically again” to keep it appearing on future visits.
+
+Open a located walk to see current temperature, feels-like temperature and wind plus seven days of high/low temperature, rain probability, rainfall and wind/gusts, with daylight times. Weather comes from Open-Meteo (CC BY 4.0), at the recorded route point or approximate start area. Forecasts require internet, use Celsius/mm/mph and UK time, cache for 30 minutes, and can be refreshed. Unlocated entries do not borrow the searched town’s weather. Fetches stop when the walk closes. No API key, subscription or background polling.
+
+Reproduce the incremental catalogue update after building the original base:
+
+```
+python scripts/expand_catalogue.py --source-dir /tmp/ramble-expansion --download
+```
+
+The importer verifies pinned snapshot hashes and can be rerun without duplicating additions. Mutable sources may change; a different hash requires reviewing and pinning the new release. `npm test` includes weather service checks. Browser checks are `node tests/browser.cjs` and `node tests/features-browser.cjs`, with `RAMBLE_URL` set to the served `/RAMBLE/` URL. Playwright and Chromium must be available to run browser checks.

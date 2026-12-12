@@ -24,7 +24,7 @@ const inUK=point=>Array.isArray(point)&&point.length>=2&&Number.isFinite(point[0
 const resolve=id=>aliases[id]||id;
 
 async function main(){
-  assert.equal(rows.length,5631);
+  assert.equal(rows.length,5736);
   assert.equal(byId.size,rows.length,'Duplicate display IDs');
   assert.equal(counts.distinctDisplayRecords,rows.length);
   assert.equal(counts.totalRecordsIncludingSelected,rows.length);
@@ -45,7 +45,7 @@ async function main(){
   assert.notEqual(byId.get('causeway-dunseverick').miles,byId.get('aof-ni-105').miles,'Keep a genuine stage distinct from its whole trail');
 
   const geometryFiles=fs.readdirSync(path.join(root,'data')).filter(name=>/^geometry-\d{3}\.json$/.test(name));
-  assert.equal(geometryFiles.length,29);
+  assert.equal(geometryFiles.length,31);
   const chunks=new Map(geometryFiles.map(file=>['data/'+file,read('data/'+file)]));
   let mapped=0,located=0,approximate=0,publisher=0,multiple=0,single=0;
   const referencedGeometries=new Set();
@@ -86,12 +86,12 @@ async function main(){
     assert.ok(Math.abs(S.routeLengthM(g)-separateLength)<0.001,'Length must never include connectors between parts: '+r.id);
     assert.ok(r.connectedComponentCount>=1&&r.connectedComponentCount<=parts.length);
   }
-  assert.equal(mapped,2417);assert.equal(mapped,counts.recordsWithGeometry);
-  assert.equal(located,3260);assert.equal(located,counts.recordsWithCoordinates);
-  assert.equal(rows.length-located,2371);assert.equal(rows.length-located,counts.recordsUnlocated);
+  assert.equal(mapped,2498);assert.equal(mapped,counts.recordsWithGeometry);
+  assert.equal(located,3341);assert.equal(located,counts.recordsWithCoordinates);
+  assert.equal(rows.length-located,2395);assert.equal(rows.length-located,counts.recordsUnlocated);
   assert.equal(approximate,838);assert.equal(approximate,counts.approximateStartLocalities);
   assert.equal(publisher,7);assert.equal(publisher,counts.publisherStartCoordinates);
-  assert.equal(single,1177);assert.equal(multiple,1240);
+  assert.equal(single,1258);assert.equal(multiple,1240);
   assert.equal(rows.length-mapped,counts.recordsWithoutGeometry);
   assert.equal(counts.independentlyVerifiedCompleteGeometries,0);
 
@@ -114,6 +114,14 @@ async function main(){
   }
   const addedForestry=read('data-audit/forestry-audit.json').filter(entry=>entry.added);
   assert.deepEqual(new Set(addedForestry.map(entry=>entry.added)),new Set(forestry.map(r=>r.id)));
+  const expansion=meta.expansion;assert.equal(expansion.addedRecords,105);assert.equal(expansion.addedMappedRecords,81);
+  assert.deepEqual(expansion.countsBySource,{'Natural Resources Wales':71,'Discover Brightwater':10,'Adventure On Foot':24});
+  for(const id of expansion.addedIds)assert.ok(byId.has(id));
+  const december=rows.filter(r=>expansion.addedIds.includes(r.id));
+  for(const r of december){assert.ok(r.miles>=1);if(r.source==='Natural Resources Wales'){assert.equal(r.sourceRouteType,1);assert.equal(r.sourceStatus,2);assert.equal(r.sourceForPublication,1);assert.equal(r.geometryLineCount,1);assert.ok(!/\b(link|links|pt|part|footpath|diversion|car park|other|access|geocache|tread|trot)\b/i.test(r.name));}}
+  const newAudit=read('data-audit/expansion-audit.json');assert.equal(newAudit.filter(r=>r.added).length,105);
+  assert.deepEqual(new Set(newAudit.filter(r=>r.added).map(r=>r.added)),new Set(expansion.addedIds));
+  for(const src of read('data-audit/expansion-sources.json').sources){safeURL(src.url);assert.match(src.sha256,/^[0-9a-f]{64}$/);assert.ok(src.bytes>0&&src.credit&&src.licence);}
   const manifest=read('data-audit/source-manifest.json');assert.equal(manifest.sources.length,3);
   for(const source of manifest.sources){safeURL(source.url);assert.match(source.sha256,/^[0-9a-f]{64}$/);assert.ok(source.bytes>0);}
   assert.equal(meta.sha256,manifest.sources.find(x=>x.file==='aof-registry-2026-10.csv').sha256);
@@ -124,6 +132,6 @@ async function main(){
   const oldFetch=global.fetch;
   global.fetch=async file=>({ok:true,status:200,json:async()=>chunks.get(file)});
   try{assert.deepEqual(await S.getGeometry(byId.get('heddon')),chunks.get(byId.get('heddon').geometryFile)[byId.get('heddon').geometryId]);}finally{global.fetch=oldFetch;}
-  console.log('Passed: 5,631 distinct displayed records; all 4,706 legacy IDs resolve; true counts, aliases, source hashes/URLs, UK bounds, 2,417 real geometries, multipart gaps, Forestry selection and publisher one-mile boundaries.');
+  console.log('Passed: 5,736 distinct displayed records; all 4,706 legacy IDs resolve; true counts, aliases, source hashes/URLs, UK bounds, 2,498 real geometries, multipart gaps, Forestry selection and publisher one-mile boundaries.');
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

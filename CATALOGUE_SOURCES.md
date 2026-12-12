@@ -1,3 +1,27 @@
+# Current catalogue — Ramble 0.5.0, 12 December 2026
+
+**5,736 route records**, including **2,498 with source geometry** and **3,341 with recorded coordinates**. The update adds **105 routes** to the preserved 5,631-record base below. Every previous displayed ID and alias remains available.
+
+| New source | Added records | With geometry |
+| --- | ---: | ---: |
+| Natural Resources Wales | 71 | 71 |
+| Discover Brightwater | 10 | 10 |
+| Adventure On Foot live registry | 24 | 0 |
+
+Natural Resources Wales: [Forest Recreation Routes](https://datamap.gov.wales/layers/inspire-nrw:NRW_GB_RECREATION_ROUTES), OGL. Contains Natural Resources Wales information © Natural Resources Wales and Database Right. All rights Reserved. The 663-feature WFS snapshot includes several activities; import selects published walking features (`ROUTE_TYPE=1`, `STATUS=2`, `FOR_PUBLICATION=1`), then rejects generic or repeated names, known long-route segments, links, individual footpaths, multipart features, under-one-mile geometry and cross-source duplicate candidates. Distances are measured along the provided line, not inferred from straight-line endpoints. The recorded point is not a confirmed start. Source field codes are retained in each new row.
+
+Discover Brightwater: [source dataset and licence](https://www.arcgis.com/sharing/rest/content/items/9e91a36cf18344cb82ba86b6c9071f20?f=pjson), OGL and Open Database Licence. Contains information supplied by Ordnance Survey, © Crown copyright and database rights 2024; Durham County Council copyright and database right 2024; © OpenStreetMap contributors 2024. Modified for Ramble. Ten of 15 features passed the mileage and duplicate checks. Uses publisher-reported approximate distances and source route-guide links, not copied guide prose.
+
+Adventure On Foot: [live CSV](https://adventureonfoot.co.uk/registry/csv), ODbL. © OpenStreetMap contributors; Adventure On Foot. Snapshot contains 4,718 rows. Only 24 new entries of at least one mile were added after preserving selected-route omissions and aliases and excluding same-name duplicates. The live CSV does not include coordinates; these 24 entries remain unlocated, with no fabricated map line or forecast location.
+
+`data-audit/expansion-sources.json` pins source URLs, byte counts, SHA-256 hashes, licences and credits. `data-audit/expansion-audit.json` records every reviewed candidate and reason. `scripts/expand_catalogue.py` verifies the inputs, adds stable IDs and geometry chunks, and recomputes the current counts. Existing source audits below describe the original baseline, not the expanded total. New chunks are `geometry-029.json` and `geometry-030.json`.
+
+Norfolk's 249 circular-walk features were inspected but not imported because a clear reuse licence for that specific layer was not established. Gloucestershire's 1,586 promoted-route features are individual path sections of named routes, not 1,586 new walks. They were not counted. Live Overpass requests were unavailable. No substitute or synthetic routes were added for these sources.
+
+The catalogue still does not contain tens of thousands of walks. Its source trail lines have not been independently field verified for completeness or current access.
+
+---
+
 # Amble/Ramble walking catalogue enrichment — 12 December 2026
 
 ## Deliverable

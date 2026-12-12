@@ -1,0 +1,2420 @@
+[
+  {
+    "source": "NRW",
+    "id": "46",
+    "name": "Penpych Waterfall walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "435",
+    "name": "Capel Curig community yello",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "33",
+    "name": "Cwmcarn Other Waymarked Routes",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "34",
+    "name": "Cwmcarn Other Waymarked Routes",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "47",
+    "name": "Penpych Waterfall walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "147",
+    "name": "Fforest Fawr sculpture trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "53",
+    "name": "Sirhywi Valley Walk",
+    "omitted": "recorded segment of a longer named route; not a complete new walk"
+  },
+  {
+    "source": "NRW",
+    "id": "55",
+    "name": "Abercarn 7.7k (pt 1 of 3)",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "56",
+    "name": "Abercarn 7.7k (pt 2 of 3)",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "57",
+    "name": "Abercarn 7.7k (pt 3)",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "59",
+    "name": "Rhymney Valley Ridgeway Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "436",
+    "name": "Capel Curig community yellow",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "79",
+    "name": "Caerphilly Parc y Van Ability",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "98",
+    "name": "Rhyslyn Riverside Trail",
+    "added": "nrw-walk-98"
+  },
+  {
+    "source": "NRW",
+    "id": "119",
+    "name": "Rhyslyn walk (light blue)",
+    "added": "nrw-walk-119"
+  },
+  {
+    "source": "NRW",
+    "id": "149",
+    "name": "Blaenafon all ability",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "110",
+    "name": "Old Parish Road",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "113",
+    "name": "Penybedd wood walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "115",
+    "name": "Blaencanaid iron furnace trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "116",
+    "name": "Blaenafon all ability",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "120",
+    "name": "Pencraig isaf walk",
+    "added": "nrw-walk-120"
+  },
+  {
+    "source": "NRW",
+    "id": "121",
+    "name": "Millwood circular walk",
+    "added": "nrw-walk-121"
+  },
+  {
+    "source": "NRW",
+    "id": "124",
+    "name": "Garw Valley Walks (not NRW)",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "625",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "148",
+    "name": "Cwmcelyn car park",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "140",
+    "name": "Blaen Nant Ddu walk",
+    "added": "nrw-walk-140"
+  },
+  {
+    "source": "NRW",
+    "id": "141",
+    "name": "Ridgeway walk",
+    "added": "nrw-walk-141"
+  },
+  {
+    "source": "NRW",
+    "id": "143",
+    "name": "St James car park",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "150",
+    "name": "All ability sculpture trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "151",
+    "name": "River and Railway Trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "170",
+    "name": "Ind Heritage Trail",
+    "added": "nrw-walk-170"
+  },
+  {
+    "source": "NRW",
+    "id": "243",
+    "name": "All Ability Trail",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "157",
+    "name": "Penybedd wood walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "189",
+    "name": "Cwmcarn Abercarn 13k full",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "171",
+    "name": "Penrhys Trail",
+    "omitted": "recorded segment of a longer named route; not a complete new walk"
+  },
+  {
+    "source": "NRW",
+    "id": "172",
+    "name": "Burges' Way",
+    "added": "nrw-walk-172"
+  },
+  {
+    "source": "NRW",
+    "id": "173",
+    "name": "Sir Henry'sTrail",
+    "added": "nrw-walk-173"
+  },
+  {
+    "source": "NRW",
+    "id": "191",
+    "name": "Gyfylchi Ridgetop Trail",
+    "added": "nrw-walk-191"
+  },
+  {
+    "source": "NRW",
+    "id": "244",
+    "name": "Arboretum Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "564",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "179",
+    "name": "Pembrey pines trail",
+    "added": "nrw-walk-179"
+  },
+  {
+    "source": "NRW",
+    "id": "192",
+    "name": "Garw Fechan Walk",
+    "added": "nrw-walk-192"
+  },
+  {
+    "source": "NRW",
+    "id": "355",
+    "name": "Source of the Severn",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "565",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "566",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "222",
+    "name": "Summit Trail - Harder",
+    "added": "nrw-walk-222"
+  },
+  {
+    "source": "NRW",
+    "id": "226",
+    "name": "Boncyn Foel Bach Loop",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "567",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "236",
+    "name": "Waterfall Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "568",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "220",
+    "name": "Bryn Heritage Walk",
+    "added": "nrw-walk-220"
+  },
+  {
+    "source": "NRW",
+    "id": "227",
+    "name": "Bryn Beddau Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "228",
+    "name": "Bryn Beddau Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "231",
+    "name": "Nercwys Circular Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "237",
+    "name": "Nash Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "238",
+    "name": "Nash Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "232",
+    "name": "Fishpools Trail",
+    "added": "nrw-walk-232"
+  },
+  {
+    "source": "NRW",
+    "id": "233",
+    "name": "Turberry Loop",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "234",
+    "name": "Water Break-Its-Neck",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "235",
+    "name": "Animal Puzzle Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "239",
+    "name": "Abbey Cwm Hir Circular Walk",
+    "added": "nrw-walk-239"
+  },
+  {
+    "source": "NRW",
+    "id": "240",
+    "name": "Trig Point Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "245",
+    "name": "Numeracy Trail",
+    "added": "nrw-walk-245"
+  },
+  {
+    "source": "NRW",
+    "id": "246",
+    "name": "Llanferres Viewpoint Trail",
+    "added": "nrw-walk-246"
+  },
+  {
+    "source": "NRW",
+    "id": "253",
+    "name": "Cynwyd Walk",
+    "added": "nrw-walk-253"
+  },
+  {
+    "source": "NRW",
+    "id": "569",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "254",
+    "name": "Pen y Pigyn Trail",
+    "added": "nrw-walk-254"
+  },
+  {
+    "source": "NRW",
+    "id": "255",
+    "name": "Dagger Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "274",
+    "name": "Pincyn Llys Loop",
+    "added": "nrw-walk-274"
+  },
+  {
+    "source": "NRW",
+    "id": "275",
+    "name": "Hiraethog Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "372",
+    "name": "Copi'r Graig",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "276",
+    "name": "Hiraethog Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "277",
+    "name": "Hiraethog Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "278",
+    "name": "Hiraethog Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "373",
+    "name": "Copi'r Graig",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "280",
+    "name": "Brenig Link Walk",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "282",
+    "name": "Cascades Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "458",
+    "name": "The kings guard",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "283",
+    "name": "Severn-Break-Its-Neck",
+    "added": "nrw-walk-283"
+  },
+  {
+    "source": "NRW",
+    "id": "287",
+    "name": "Bontuchel Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "284",
+    "name": "Blaenhafren Falls",
+    "added": "nrw-walk-284"
+  },
+  {
+    "source": "NRW",
+    "id": "289",
+    "name": "Bontuchel Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "403",
+    "name": "Forest garden",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "787",
+    "name": "Lower Wyndcliff",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "285",
+    "name": "Wye Valley Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "286",
+    "name": "Severn Way",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-102"
+  },
+  {
+    "source": "NRW",
+    "id": "314",
+    "name": "Alwen Trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-1154"
+  },
+  {
+    "source": "NRW",
+    "id": "656",
+    "name": "Wenwood Easy Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "326",
+    "name": "Llyn Brenig Trail",
+    "added": "nrw-walk-326"
+  },
+  {
+    "source": "NRW",
+    "id": "330",
+    "name": "Animal Puzzle Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "327",
+    "name": "Nercwys Multi User Trail",
+    "added": "nrw-walk-327"
+  },
+  {
+    "source": "NRW",
+    "id": "328",
+    "name": "Summit Trail - Easier",
+    "added": "nrw-walk-328"
+  },
+  {
+    "source": "NRW",
+    "id": "329",
+    "name": "Hiraethog Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "331",
+    "name": "Animal Puzzle Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "332",
+    "name": "Kerry Ridgeway",
+    "omitted": "recorded segment of a longer named route; not a complete new walk"
+  },
+  {
+    "source": "NRW",
+    "id": "333",
+    "name": "Two Ditch Trail",
+    "added": "nrw-walk-333"
+  },
+  {
+    "source": "NRW",
+    "id": "334",
+    "name": "Kerry Pole Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "335",
+    "name": "Brenig Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "336",
+    "name": "Brenig Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "343",
+    "name": "Rhyd y Gaseg Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "348",
+    "name": "Keeper's Stroll",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "337",
+    "name": "Foel Goch Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "338",
+    "name": "Foel Goch Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "339",
+    "name": "Moel Famau NRW Trail Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "340",
+    "name": "Two Lakes Trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-1151"
+  },
+  {
+    "source": "NRW",
+    "id": "353",
+    "name": "Source of the Severn",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "354",
+    "name": "Warren Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "788",
+    "name": "Pt Tread and Trot Bargain Wood",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "342",
+    "name": "Pool Parc Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "789",
+    "name": "Pt Tread & Trot Beacon Hill",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "356",
+    "name": "Source of the Severn",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "357",
+    "name": "Glyndwr's Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "410",
+    "name": "Coed Hafod Walk",
+    "added": "nrw-walk-410"
+  },
+  {
+    "source": "NRW",
+    "id": "362",
+    "name": "Bron-Banog Link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "411",
+    "name": "Quarryman's trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "359",
+    "name": "Glyndwr's Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "360",
+    "name": "Offa's Dyke Path",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "371",
+    "name": "Cefn Du Link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "363",
+    "name": "Cefn Rofft Link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "364",
+    "name": "Clwydian Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "365",
+    "name": "Clwydian Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "366",
+    "name": "Clwydian Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "367",
+    "name": "Clwydian Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "369",
+    "name": "Clwydian Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "370",
+    "name": "Llyn Brenig Nature Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "378",
+    "name": "Glyndwr's Way",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "821",
+    "name": "Dolaucothi Multi User Route",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "381",
+    "name": "Dolwyddelan ty mawr",
+    "added": "nrw-walk-381"
+  },
+  {
+    "source": "NRW",
+    "id": "384",
+    "name": "The Arch trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "386",
+    "name": "Barcud All Ability trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "388",
+    "name": "Craig Forys trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "389",
+    "name": "Craig Forys trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "390",
+    "name": "Barcud All Ability trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "412",
+    "name": "Bedford monument walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "822",
+    "name": "Dolaucothi Multi User Route",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "823",
+    "name": "Dolaucothi Multi User Route",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "394",
+    "name": "Gogerddan trail",
+    "added": "nrw-walk-394"
+  },
+  {
+    "source": "NRW",
+    "id": "395",
+    "name": "Geology trail",
+    "added": "nrw-walk-395"
+  },
+  {
+    "source": "NRW",
+    "id": "413",
+    "name": "Lady's Walk - Hafod",
+    "added": "nrw-walk-413"
+  },
+  {
+    "source": "NRW",
+    "id": "414",
+    "name": "Ystwyth Gorge walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "415",
+    "name": "Gentleman's Walk - Hafod",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "416",
+    "name": "Gentleman's Walk - Hafod",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "419",
+    "name": "",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "790",
+    "name": "Duchess Ride Ramble",
+    "added": "nrw-walk-790"
+  },
+  {
+    "source": "NRW",
+    "id": "420",
+    "name": "Ridgetop trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-1081"
+  },
+  {
+    "source": "NRW",
+    "id": "425",
+    "name": "Miners' Trail",
+    "added": "nrw-walk-425"
+  },
+  {
+    "source": "NRW",
+    "id": "430",
+    "name": "Rhosyr menter mon Angelsey cc",
+    "added": "nrw-walk-430"
+  },
+  {
+    "source": "NRW",
+    "id": "434",
+    "name": "Capel Curig community yellow",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "438",
+    "name": "Capel Curig community pink",
+    "added": "nrw-walk-438"
+  },
+  {
+    "source": "NRW",
+    "id": "439",
+    "name": "Menarthur trail",
+    "added": "nrw-walk-439"
+  },
+  {
+    "source": "NRW",
+    "id": "440",
+    "name": "The Arch trail",
+    "added": "nrw-walk-440"
+  },
+  {
+    "source": "NRW",
+    "id": "441",
+    "name": "The Arch trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "447",
+    "name": "Hafna Miners trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "570",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "444",
+    "name": "Angelsey coast path",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "446",
+    "name": "Cascade trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-1116"
+  },
+  {
+    "source": "NRW",
+    "id": "824",
+    "name": "Dolaucothi Multi User Route",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "450",
+    "name": "Penmachno mill community trail",
+    "added": "nrw-walk-450"
+  },
+  {
+    "source": "NRW",
+    "id": "545",
+    "name": "Woodland loop",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "455",
+    "name": "Waterfall & Goldmines short",
+    "added": "nrw-walk-455"
+  },
+  {
+    "source": "NRW",
+    "id": "456",
+    "name": "Cyffty mine trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "571",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "572",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "454",
+    "name": "Llyn Elsi trail",
+    "added": "nrw-walk-454"
+  },
+  {
+    "source": "NRW",
+    "id": "457",
+    "name": "The King's champion trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "573",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "825",
+    "name": "Dolaucothi Multi User Route",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "459",
+    "name": "Glasdir copper trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "460",
+    "name": "Glasdir copper trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "461",
+    "name": "Glasdir copper all abilty",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "462",
+    "name": "Tyn Cwm trail",
+    "added": "nrw-walk-462"
+  },
+  {
+    "source": "NRW",
+    "id": "463",
+    "name": "Lady mary's trail viewpoint",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "464",
+    "name": "Lady mary's trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "574",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "470",
+    "name": "Cwm Cadian trail",
+    "added": "nrw-walk-470"
+  },
+  {
+    "source": "NRW",
+    "id": "472",
+    "name": "Birchgrove walking trail",
+    "added": "nrw-walk-472"
+  },
+  {
+    "source": "NRW",
+    "id": "476",
+    "name": "Black Covert trail",
+    "added": "nrw-walk-476"
+  },
+  {
+    "source": "NRW",
+    "id": "575",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "576",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "577",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "478",
+    "name": "Black Covert trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "479",
+    "name": "Black Covert trail link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "480",
+    "name": "Tyn Bedw trail",
+    "added": "nrw-walk-480"
+  },
+  {
+    "source": "NRW",
+    "id": "481",
+    "name": "Craig yr Ogof trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "482",
+    "name": "Cefndeuddwr trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "485",
+    "name": "Quarryman's Trail Long",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-1033"
+  },
+  {
+    "source": "NRW",
+    "id": "487",
+    "name": "Afon Eden trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "578",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "579",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "580",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "488",
+    "name": "Tramper Rhobell",
+    "added": "nrw-walk-488"
+  },
+  {
+    "source": "NRW",
+    "id": "581",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "582",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "489",
+    "name": "Llyn Llwyelyn",
+    "added": "nrw-walk-489"
+  },
+  {
+    "source": "NRW",
+    "id": "490",
+    "name": "Volcano trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "494",
+    "name": "Trim Trail",
+    "added": "nrw-walk-494"
+  },
+  {
+    "source": "NRW",
+    "id": "491",
+    "name": "Forest Lakes Walk",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "497",
+    "name": "Nature/Animal Puzzle trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "527",
+    "name": "Crafnant View",
+    "added": "nrw-walk-527"
+  },
+  {
+    "source": "NRW",
+    "id": "493",
+    "name": "Pen yr allt trail",
+    "added": "nrw-walk-493"
+  },
+  {
+    "source": "NRW",
+    "id": "500",
+    "name": "Forest Garden Discovery trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "528",
+    "name": "Coed Tan Dinas",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "501",
+    "name": "Llyn Parc trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "503",
+    "name": "Swallow falls trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "506",
+    "name": "Lady Mary's trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "583",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "504",
+    "name": "Coedydd Aber Trail",
+    "added": "nrw-walk-504"
+  },
+  {
+    "source": "NRW",
+    "id": "512",
+    "name": "Eustary View Walk",
+    "added": "nrw-walk-512"
+  },
+  {
+    "source": "NRW",
+    "id": "532",
+    "name": "Pen Yr Allt Diversion",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "535",
+    "name": "Tramper Ferndale Trail",
+    "added": "nrw-walk-535"
+  },
+  {
+    "source": "NRW",
+    "id": "508",
+    "name": "Princes and Pines Trail",
+    "added": "nrw-walk-508"
+  },
+  {
+    "source": "NRW",
+    "id": "509",
+    "name": "Tan y Coed Trail",
+    "added": "nrw-walk-509"
+  },
+  {
+    "source": "NRW",
+    "id": "584",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "585",
+    "name": "Red route access to waterfalls",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "511",
+    "name": "Saint Sand Sea High TideTrail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "515",
+    "name": "Afon Crafnant Amble",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "516",
+    "name": "Saint Sand and Sea Trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "536",
+    "name": "Coed Y Garth",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "518",
+    "name": "Geocache 5-10",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "520",
+    "name": "Geirionydd to Crafnant trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "587",
+    "name": "Hendre Offa's Dyke",
+    "added": "nrw-walk-587"
+  },
+  {
+    "source": "NRW",
+    "id": "521",
+    "name": "Quarryman Trail short",
+    "added": "nrw-walk-521"
+  },
+  {
+    "source": "NRW",
+    "id": "522",
+    "name": "Link to Abergynolwyn Station",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "593",
+    "name": "Fannog",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "594",
+    "name": "Fannog",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "595",
+    "name": "Carreg Clochdy Viewpoint",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "523",
+    "name": "Llyn Crafnant Circuit",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "537",
+    "name": "Foel Friog Trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "524",
+    "name": "Dune Walk",
+    "added": "nrw-walk-524"
+  },
+  {
+    "source": "NRW",
+    "id": "526",
+    "name": "Cyrau trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "530",
+    "name": "Llwybr Wiwer Goch",
+    "added": "nrw-walk-530"
+  },
+  {
+    "source": "NRW",
+    "id": "596",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "540",
+    "name": "Craig Forys trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "541",
+    "name": "Tramper Brown",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "597",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "598",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "542",
+    "name": "Penrhos mountain trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "599",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "600",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "547",
+    "name": "Pistyll y Gain trail",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "601",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "557",
+    "name": "Geocache 1234",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "602",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "552",
+    "name": "Tramper Green",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "562",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "563",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "588",
+    "name": "Sgwd yr Eira Trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-wa-1075"
+  },
+  {
+    "source": "NRW",
+    "id": "603",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "604",
+    "name": "Pt Tread & Trot Wenallt",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "605",
+    "name": "Wentwood Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "606",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "589",
+    "name": "",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "590",
+    "name": "Pt Tread & Trot Wenallt",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "607",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "608",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "609",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "610",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "611",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "612",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "613",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "614",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "615",
+    "name": "Wentwood Easy Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "622",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "623",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "616",
+    "name": "Wentwood Medium Footpasth",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "617",
+    "name": "Wentwood Easy Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "618",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "619",
+    "name": "Wentwood Medium Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "620",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "621",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "624",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "626",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "627",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "628",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "629",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "630",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "631",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "632",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "633",
+    "name": "Wentwood Hsd Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "634",
+    "name": "Wentwood Hard Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "636",
+    "name": "Health walk",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "637",
+    "name": "Forest walk",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "638",
+    "name": "Forest walk",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "639",
+    "name": "Forest walk",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "640",
+    "name": "Red route access to waterfalls",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "657",
+    "name": "Pont Melin Fach - Elidir Trail",
+    "added": "nrw-walk-657"
+  },
+  {
+    "source": "NRW",
+    "id": "658",
+    "name": "Taff trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "659",
+    "name": "Talley community woodland",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "642",
+    "name": "All Ability Waterfall walk",
+    "added": "nrw-walk-642"
+  },
+  {
+    "source": "NRW",
+    "id": "660",
+    "name": "Talley community woodland",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "661",
+    "name": "Talley community woodland",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "663",
+    "name": "Talley community woodland",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "664",
+    "name": "Cennarth",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "665",
+    "name": "Cennarth",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "654",
+    "name": "Pwll Bo All Ability Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "655",
+    "name": "All ability link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "672",
+    "name": "Keepers Lodge Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "679",
+    "name": "Abergorlech Walk",
+    "added": "nrw-walk-679"
+  },
+  {
+    "source": "NRW",
+    "id": "681",
+    "name": "Bergwm forest walk",
+    "added": "nrw-walk-681"
+  },
+  {
+    "source": "NRW",
+    "id": "740",
+    "name": "Wentwood Difficult Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "741",
+    "name": "Wentwood Difficult Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "684",
+    "name": "Forest garden walk",
+    "added": "nrw-walk-684"
+  },
+  {
+    "source": "NRW",
+    "id": "742",
+    "name": "Wye Valley Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "687",
+    "name": "Pen Arthur trail",
+    "added": "nrw-walk-687"
+  },
+  {
+    "source": "NRW",
+    "id": "690",
+    "name": "Other trail to the Pib",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "691",
+    "name": "Pembrokeshire county walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "714",
+    "name": "Waterfall links",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "715",
+    "name": "FC trail to mountain",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "743",
+    "name": "Gwarallt Access Route",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "725",
+    "name": "Taf Fechan Trail",
+    "added": "nrw-walk-725"
+  },
+  {
+    "source": "NRW",
+    "id": "703",
+    "name": "Nant y Dresglen",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "704",
+    "name": "Nant y Dresglen",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "710",
+    "name": "Wern Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "712",
+    "name": "Waterfall walk link",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "744",
+    "name": "Talley Community Woodland",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "716",
+    "name": "Forest fitness trail",
+    "added": "nrw-walk-716"
+  },
+  {
+    "source": "NRW",
+    "id": "717",
+    "name": "FC trail to Llyn Brianne",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "718",
+    "name": "Un-named path",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "719",
+    "name": "Un-named path",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "720",
+    "name": "Un-named path",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "772",
+    "name": "Taff trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "738",
+    "name": "Wentwood Difficult Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "739",
+    "name": "Wentwood Difficult Footpath",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "728",
+    "name": "Talley Community Trails",
+    "added": "nrw-walk-728"
+  },
+  {
+    "source": "NRW",
+    "id": "737",
+    "name": "Wern Walk",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "745",
+    "name": "Talley Community Woodland",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "746",
+    "name": "Wye Valley Walk (pt)",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "747",
+    "name": "Duchess Ride",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "748",
+    "name": "365 Steps Lower Wyndcliffe",
+    "added": "nrw-walk-748"
+  },
+  {
+    "source": "NRW",
+    "id": "749",
+    "name": "Eagle's Nest Lower Wyndcliffe",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "750",
+    "name": "Wonders of Whitestone",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "751",
+    "name": "Beacon Bumble",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "752",
+    "name": "Beacon Hill Walk",
+    "omitted": "missing or multipart source: completeness needs review"
+  },
+  {
+    "source": "NRW",
+    "id": "753",
+    "name": "Duchess Ride",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "754",
+    "name": "Pt Tread & Trot Trellech",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "755",
+    "name": "Langstone-Penhow Circ (pt)",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "756",
+    "name": "Usk Valley Long Dist (pt)",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "757",
+    "name": "Manor Brook Leap",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "758",
+    "name": "Manor Wood Walk Pt 1",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "759",
+    "name": "Manor Wood Walk Pt 2",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "760",
+    "name": "Pt Tread & Trot Beacon Hill",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "774",
+    "name": "Riverside walk",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "NRW",
+    "id": "761",
+    "name": "Tread & Trot The Hendre",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "762",
+    "name": "Pt Tread & Trot Barbadoes",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "763",
+    "name": "Pt Trot & Tread Wenallt",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "764",
+    "name": "Pt Trot & Tread Barbadoes",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "771",
+    "name": "Taff trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "785",
+    "name": "Pt Trot & Tread Colonels Park",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "786",
+    "name": "Pt Trot & Tread Fedw Wood",
+    "omitted": "partial route, connector or path network"
+  },
+  {
+    "source": "NRW",
+    "id": "782",
+    "name": "Holy Well Walk",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "784",
+    "name": "Minwear Walk",
+    "added": "nrw-walk-784"
+  },
+  {
+    "source": "NRW",
+    "id": "791",
+    "name": "Sychryd All Ability Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "792",
+    "name": "Sychryd All Ability Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "793",
+    "name": "Keepers Lodge Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "794",
+    "name": "Keepers Lodge Trail",
+    "omitted": "repeated name: possible segments need identity review"
+  },
+  {
+    "source": "NRW",
+    "id": "800",
+    "name": "Willow Walk All Ability Trail",
+    "omitted": "under one mile"
+  },
+  {
+    "source": "NRW",
+    "id": "804",
+    "name": "Puzzle Trail",
+    "omitted": "unnamed or generic feature needing review"
+  },
+  {
+    "source": "Brightwater",
+    "id": "1",
+    "name": "Aycliffe Village Atlas heritage trail",
+    "added": "brightwater-1"
+  },
+  {
+    "source": "Brightwater",
+    "id": "2",
+    "name": "Bishop Middleham Village Atlas heritage trail",
+    "added": "brightwater-2"
+  },
+  {
+    "source": "Brightwater",
+    "id": "3",
+    "name": "Sadberge Village Atlas heritage trail",
+    "added": "brightwater-3"
+  },
+  {
+    "source": "Brightwater",
+    "id": "4",
+    "name": "Barmpton and Little Ketton walking trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-ne-1057"
+  },
+  {
+    "source": "Brightwater",
+    "id": "5",
+    "name": "Bishop Middleham and the Skerne walking trail",
+    "added": "brightwater-5"
+  },
+  {
+    "source": "Brightwater",
+    "id": "6",
+    "name": "Brafferton & Newton Ketton walking trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-ne-1050"
+  },
+  {
+    "source": "Brightwater",
+    "id": "7",
+    "name": "Deserted Medieval Villages walking trail",
+    "added": "brightwater-7"
+  },
+  {
+    "source": "Brightwater",
+    "id": "8",
+    "name": "Ferryhill Carrs and Thrislington walking trail",
+    "added": "brightwater-8"
+  },
+  {
+    "source": "Brightwater",
+    "id": "10",
+    "name": "Fishburn and Bishop Middleham walking trail",
+    "omitted": "cross-source name/proximity duplicate candidate: brightwater-5"
+  },
+  {
+    "source": "Brightwater",
+    "id": "11",
+    "name": "Hardwick Park and Bishop\u2019s Fen walking trail",
+    "omitted": "cross-source name/proximity duplicate candidate: aof-ne-1048"
+  },
+  {
+    "source": "Brightwater",
+    "id": "12",
+    "name": "Hurworth Burn Reservoir walking trail",
+    "added": "brightwater-12"
+  },
+  {
+    "source": "Brightwater",
+    "id": "13",
+    "name": "Locomotion and Historic Shildon walking trail",
+    "added": "brightwater-13"
+  },
+  {
+    "source": "Brightwater",
+    "id": "14",
+    "name": "Salter's Lane and Skerningham walking trail (longer walk)",
+    "added": "brightwater-14"
+  },
+  {
+    "source": "Brightwater",
+    "id": "16",
+    "name": "Salter's Lane and Skerningham walking trail (shorter walk)",
+    "omitted": "cross-source name/proximity duplicate candidate: brightwater-14"
+  },
+  {
+    "source": "Brightwater",
+    "id": "21",
+    "name": "Discover Brightwater GemTrail",
+    "added": "brightwater-21"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1499",
+    "name": "The West Acre Way",
+    "added": "aof-ee-1499"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1500",
+    "name": "The Chet River Circular",
+    "added": "aof-ee-1500"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1501",
+    "name": "Butterfly Walk, Holt Country Park",
+    "added": "aof-ee-1501"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1502",
+    "name": "Feature Trail, Holt Country Park",
+    "added": "aof-ee-1502"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1503",
+    "name": "Nature Walk, Holt Country Park",
+    "added": "aof-ee-1503"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1504",
+    "name": "Easy Access Trail, Holt Country Park",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "EE 1505",
+    "name": "Queen Elizabeth Jubilee Way",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "NI 1410",
+    "name": "Brantry Wood",
+    "added": "aof-ni-1410"
+  },
+  {
+    "source": "AOF live",
+    "id": "NI 1411",
+    "name": "Brantry Lough",
+    "added": "aof-ni-1411"
+  },
+  {
+    "source": "AOF live",
+    "id": "NI 1412",
+    "name": "Caledon Walking Tour",
+    "added": "aof-ni-1412"
+  },
+  {
+    "source": "AOF live",
+    "id": "NI 1414",
+    "name": "Augher Riverside Walk",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "SC 1658",
+    "name": "Bowhill Community Woodland Red Route",
+    "added": "aof-sc-1658"
+  },
+  {
+    "source": "AOF live",
+    "id": "SC 1659",
+    "name": "Bowhill Community Woodland Blue Route",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "SE 1608",
+    "name": "Mike Mellor Way",
+    "added": "aof-se-1608"
+  },
+  {
+    "source": "AOF live",
+    "id": "SE 1609",
+    "name": "Juxon Walk, Chastleton",
+    "added": "aof-se-1609"
+  },
+  {
+    "source": "AOF live",
+    "id": "SE 1610",
+    "name": "Skylark Walk, Chastleton",
+    "added": "aof-se-1610"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1361",
+    "name": "Danescombe Valley Walk, Cotehele",
+    "added": "aof-sw-1361"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1362",
+    "name": "Cotehele to Bohetherick Woodland Walk",
+    "added": "aof-sw-1362"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1363",
+    "name": "Cotehele Circular Walk",
+    "added": "aof-sw-1363"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1364",
+    "name": "Exploring the Morden Valley, Cotehele",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1365",
+    "name": "Woolley Woods Ramble, Arlington",
+    "added": "aof-sw-1365"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1366",
+    "name": "Woolley Meadows, Arlington",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1367",
+    "name": "Winter Walking Route, Killerton",
+    "added": "aof-sw-1367"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1368",
+    "name": "Garden Tramper Route, Killerton",
+    "added": "aof-sw-1368"
+  },
+  {
+    "source": "AOF live",
+    "id": "SW 1369",
+    "name": "Front Park Tramper Route, Killerton",
+    "omitted": "under one mile or unknown distance"
+  },
+  {
+    "source": "AOF live",
+    "id": "WA 147",
+    "name": "Llwybr Coedwig Cymru Trail",
+    "added": "aof-wa-147"
+  },
+  {
+    "source": "AOF live",
+    "id": "WA 1218",
+    "name": "1807 Walk, Cwmcarn Forest",
+    "added": "aof-wa-1218"
+  },
+  {
+    "source": "AOF live",
+    "id": "WA 1219",
+    "name": "Escape to Twmbarlwm Walk",
+    "added": "aof-wa-1219"
+  },
+  {
+    "source": "AOF live",
+    "id": "WA 1220",
+    "name": "Twmbarlwm Walk",
+    "added": "aof-wa-1220"
+  },
+  {
+    "source": "AOF live",
+    "id": "WA 1221",
+    "name": "Bluebell Walk, Cwmcarn Forest",
+    "added": "aof-wa-1221"
+  },
+  {
+    "source": "AOF live",
+    "id": "WA 1222",
+    "name": "Nantcarn Walk",
+    "added": "aof-wa-1222"
+  }
+]
