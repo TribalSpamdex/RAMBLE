@@ -16,7 +16,7 @@
   const folded = new WeakMap();
   function fold(value) { return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
   function text(route) {
-    if (!folded.has(route)) folded.set(route, fold([route.name, route.theme, ...(route.searchTags || []), route.summary, route.area, route.region, route.nation, route.start, route.finish, route.kind, route.type].filter(Boolean).join(' ')));
+    if (!folded.has(route)) folded.set(route, fold([route.name, route.road, route.theme, ...(route.searchTags || []), route.summary, route.area, route.region, route.nation, route.start, route.finish, route.kind, route.type].filter(Boolean).join(' ')));
     return folded.get(route);
   }
   function miles(route) {
@@ -37,26 +37,28 @@
     const distances = opts.distances instanceof Map ? opts.distances : new Map();
     const rows = routes.filter(route => {
       if (onlySaved) return saved.has(route.id);
+      if (opts.collection === 'ideas' && !route.idea || opts.collection === 'published' && route.idea) return false;
       const length = miles(route);
       if (length == null || length + 1e-9 < minimum || !(maximum >= minimum) || length - 1e-9 > maximum) return false;
       if (opts.mappedOnly && !hasGeometry(route)) return false;
       if (nation !== 'all' && nation && !(route.nations || [route.nation]).some(value => fold(value) === nation)) return false;
       if (shape !== 'all' && shape && fold(route.type || route.shape) !== shape) return false;
+      if (opts.location) { const distance = distanceValue(distances.get(route.id)); if (!Number.isFinite(distance) || distance > radius) return false; }
+      if (!words.length && (!scene || scene === 'all')) return true;
       const haystack = text(route);
       if (words.length) { const tokens = new Set(haystack.split(' ')); if (words.some(word => !tokens.has(word))) return false; }
       if (scene !== 'all' && scene && !(scenes[scene]?.test(haystack) || fold(route.theme) === scene || (route.searchTags || []).some(tag => fold(tag) === scene))) return false;
-      if (opts.location) { const distance = distanceValue(distances.get(route.id)); if (!Number.isFinite(distance) || distance > radius) return false; }
       return true;
     });
     const near = route => { const value = distanceValue(distances.get(route.id)); return Number.isFinite(value) ? value : Infinity; };
     const length = route => miles(route) ?? Infinity;
-    const sourceRank = route => (route.selected ? 4 : 0) + (route.check === 'checked' ? 2 : 0) + (hasGeometry(route) ? 1 : 0);
+    const sourceRank = route => route.idea ? 0 : (route.selected ? 4 : 0) + (route.check === 'checked' ? 2 : 0) + (hasGeometry(route) ? 1 : 0);
     switch (opts.sort || 'recommended') {
       case 'distance': rows.sort((a, b) => length(a) - length(b)); break;
       case 'longest': rows.sort((a, b) => (miles(b) ?? -1) - (miles(a) ?? -1)); break;
       case 'nearest': rows.sort((a, b) => near(a) - near(b)); break;
       case 'name': rows.sort((a, b) => String(a.name || '').localeCompare(String(b.name || ''), 'en-GB')); break;
-      default: rows.sort((a, b) => sourceRank(b) - sourceRank(a));
+      default: rows.sort((a, b) => sourceRank(b) - sourceRank(a) || (opts.location ? near(a) - near(b) : 0));
     }
     return rows;
   }
@@ -85,6 +87,8 @@
     if (signal?.aborted) { const error = new Error('Nearby search cancelled.'); error.name = 'AbortError'; throw error; }
   }
   function startPoint(route) {
+    if (route.idea) return { point: point(route), kind: 'suggested-start' };
+    if (route.startArea) return { point: point(route.startArea), kind: 'approximate-start-locality' };
     const role = route.coordinateType || route.locationRole;
     if (role === 'approximate-start-locality') return { point: point(route), kind: role };
     if (point(route.startCoordinates)) return { point: point(route.startCoordinates), kind: 'start' };
@@ -107,6 +111,9 @@
     };
     for (const route of routes) {
       abortIfNeeded(options.signal);
+      // Each suggestion has a fixed entry junction. Use that point for a nearby search,
+      // leaving the full network geometry on demand even for a UK-wide search.
+      if (route.idea) { addStart(route); continue; }
       if (hasGeometry(route)) {
         if (!bboxOverlaps(route.bbox, bounds)) { addStart(route); continue; }
         const group = route.geometryFile || '__inline__';
@@ -115,24 +122,35 @@
       } else addStart(route);
     }
     let processed = 0;
-    // Process a whole geometry chunk together; the services cache retains at most four chunks.
-    for (const group of groups.values()) {
-      for (const route of group) {
-        abortIfNeeded(options.signal);
-        try {
-          const geometry = await services.getGeometry(route, { signal: options.signal });
+    // Keep each file together and cap simultaneous downloads on mobile.
+    const pending = groups.values();
+    async function worker() {
+      for (const group of pending) {
+        let tileFailed=false;
+        for (const route of group) {
           abortIfNeeded(options.signal);
-          const projected = geometry ? services.projectPoint(origin, geometry) : null;
-          if (projected && Number.isFinite(projected.distanceM) && projected.distanceM <= radiusM + 0.01) result.set(route.id, { miles: projected.distanceM / MILE_M, kind: 'mapped-route' });
-          else addStart(route);
-        } catch (error) {
-          if (options.signal?.aborted || error.name === 'AbortError') throw error;
-          result.failures.push({ id: route.id, message: 'Route geometry could not be loaded.' });
-          addStart(route);
+          if(tileFailed){
+            result.failures.push({id:route.id,message:'Route map tile unavailable.'});
+            addStart(route);
+            continue;
+          }
+          try {
+            const geometry = await services.getGeometry(route, { signal: options.signal });
+            abortIfNeeded(options.signal);
+            const projected = geometry ? services.projectPoint(origin, geometry) : null;
+            if (projected && Number.isFinite(projected.distanceM) && projected.distanceM <= radiusM + 0.01) result.set(route.id, { miles: projected.distanceM / MILE_M, kind: 'mapped-route' });
+            else addStart(route);
+          } catch (error) {
+            if (options.signal?.aborted || error.name === 'AbortError') throw error;
+            if(services.concurrentTiles&&route.geometryFile&&error.tileFailed)tileFailed=true;
+            result.failures.push({ id: route.id, message: 'Route geometry could not be loaded.' });
+            addStart(route);
+          }
+          if (++processed % 40 === 0) await new Promise(resolve => setTimeout(resolve, 0));
         }
-        if (++processed % 40 === 0) await new Promise(resolve => setTimeout(resolve, 0));
       }
     }
+    await Promise.all(Array.from({ length: services.concurrentTiles ? 3 : 1 }, worker));
     abortIfNeeded(options.signal);
     return result;
   }

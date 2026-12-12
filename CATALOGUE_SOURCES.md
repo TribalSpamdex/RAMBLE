@@ -1,4 +1,49 @@
-# Current catalogue — Ramble 0.5.0, 12 December 2026
+# Ramble 0.6.0 catalogue · 12 December 2026
+
+The UK directory has two separate collections.
+
+| Collection | Entries | With a line | Located |
+| --- | ---: | ---: | ---: |
+| Published, including named stages | 5,889 | 3,948 | 4,565 |
+| Ramble ideas | 23,766 | 23,766 | 23,766 |
+
+Ramble ideas consist of 7,232 circuits and 16,534 return walks. “Published” means a named record from a walking publisher, public body or OpenStreetMap. Coverage, completeness, public access and current conditions have not been field verified. Some walks share sections of trail. The 1,324 published records without coordinates remain available in the directory and cannot appear in nearby search or receive a forecast.
+
+## Published additions and recovered lines
+
+The base and every previous ID remain available. An additive index maps 1,297 existing records through their original OSM relation IDs, including 1,071 previously unlocated entries. It also adds 94 named OSM walks or stages and 59 Forestry and Land Scotland walks. All 819 formerly UK-only OSM records have a nation filter based on sampled line vertices. A boundary-spanning line can appear under multiple nations.
+
+The importer reads dated regional [Geofabrik downloads](https://download.geofabrik.de/europe/united-kingdom.html) and checks for missing members, known restrictions, non-walking routes, out-of-scope geometry and discrepancies with existing mileage or starting areas. Publisher distances are retained. The importer only merges line ends with the same OSM node identity and coordinates. It leaves separate components separate. Imported publisher lines are lightly simplified for display. Where a previous start area is available the nearby filter can still use it. The map point for weather is on the actual newly matched line.
+
+[Forestry and Land Scotland Recreation Routes](https://www.arcgis.com/home/item.html?id=ec0710139a764ed4b46fc802f07308b5) is an older GIS snapshot, last modified in 2022. Its [item metadata](https://www.arcgis.com/sharing/rest/content/items/ec0710139a764ed4b46fc802f07308b5?f=pjson) gives OGL v3.0. Of 1,599 features the importer considers permanent official forest, heritage, nature and education walking trails marked for publication with no end date. It rejects repeated names, links, ambiguous segments, distances under one mile, multipart geometry, cross-source duplicate candidates and inconsistent lengths. The source links and GlobalIDs are retained. The national visitor site and source record are provided for checking. Operating status can change.
+
+## How suggested walks are made
+
+The graph uses the same licensed OSM snapshot, retaining original node IDs and way vertices. An intersection in a drawing creates no connection by itself. It uses pedestrian, footway, path, bridleway and steps data. Tracks and cycleways need explicit foot permission or a qualifying public designation. The build excludes mapped access restrictions, certain barriers, rail crossings, major road junctions, fords, construction, seasonal and tidal flags, and difficult trail tags. Access tags can be incomplete. A mapped path may be closed, unsafe, or require permission. The start pin is a junction with a minor road or a parking aisle. No parking or vehicle access is promised.
+
+A bounded shortest-path search from these junctions finds circuits or out-and-back walks towards named features. It stops at other road junctions. A return walk ends on the path, within 40 metres of a mapped feature point. There is no connector to the feature. Circuits allow a limited shared approach. Selection suppresses closely spaced starts, substantial path overlap within each region, repeated local labels, similar published tracks and other unsuitable candidates. Labels such as woodland or waterfall are based on proximity to a mapped record. They do not guarantee a view or direct access. Suggestions cover 1–14 miles. The upper filter on published walks remains open-ended.
+
+The final check compared 1,875,501 segments in 24,470 candidate outings with the filtered way data across all 50 extracts. The publish step omitted 704 further candidates. Full counts and reasons are in `data-audit/paths-counts.json`. `data-audit/path-review.json` records decisions about named routes. These tests establish data consistency only.
+
+## Data and rebuild
+
+© OpenStreetMap contributors, ODbL 1.0. Contains Forestry and Land Scotland information under the Open Government Licence v3.0. The derivative walking data is available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See data-licence.txt.
+
+The 0.5.0 data remains the base for `walk-paths.js`. The extra guide rows, map assignments and suggested-walk columns live in `data/paths/index.json`. Full lines are loaded by tile. Guide tiles store an array of encoded line strings per ID. Idea tiles store the encoded path and the underlying OSM way IDs. Paths use signed variable-length coordinate deltas in millionths of a degree, longitude first. The browser mirrors a return walk for the full GPX. The optional outlines file contains small north-up previews and never replaces the route line for distance or stop calculations.
+
+For a reproducible build, supply a local source cache matching the 54 file names, lengths and SHA-256 hashes in `data-audit/paths-sources.json`. The two individual OSM ways complete offshore boundary data for classifying Scotland. Dated extracts may expire and hosted metadata may change. Preserve source caches outside the repository. The importer rejects changed inputs. Run on the existing 0.5.0 base with Python 3.12 and a new scratch directory.
+
+```sh
+python -m pip install -r scripts/paths/requirements.txt
+python scripts/paths/build.py /absolute/cache /absolute/new-work-directory
+npm test
+```
+
+The following sections describe earlier baselines and source reviews.
+
+---
+
+# Base catalogue — Ramble 0.5.0, 12 December 2026
 
 **5,736 route records**, including **2,498 with source geometry** and **3,341 with recorded coordinates**. The update adds **105 routes** to the preserved 5,631-record base below. Every previous displayed ID and alias remains available.
 

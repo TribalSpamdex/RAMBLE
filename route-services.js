@@ -166,7 +166,36 @@
       const json=await response.json();
       if(json && typeof json.status==='number' && json.status>=400){const error=new Error(json.error || 'Request failed.');error.status=json.status;throw error;}
       return json;
+    }catch(error){
+      if(error.name==='AbortError'&&!upstream?.aborted)throw Error('Request timed out.');
+      throw error;
     }finally{clearTimeout(timer);upstream?.removeEventListener('abort',abort);}
+  }
+  // Compact WGS84 path tiles use longitude-first, signed millionth-degree deltas.
+  function decodePath(input){
+    if(typeof input!=='string')throw Error('Invalid path line');
+    const pts=[],last=[0,0];let i=0,value=0,shift=0;
+    for(let j=0;j<input.length;j++){
+      const v=input.charCodeAt(j)-63;
+      if(v<0||v>63||shift>30)throw Error('Invalid path coordinate');
+      value|=(v&31)<<shift;shift+=5;
+      if(v<32){
+        last[i]+=(value>>>1)^-(value&1);
+        if(i)pts.push([last[0]/1e6,last[1]/1e6]);
+        i=1-i;value=shift=0;
+      }
+    }
+    if(shift||i||pts.length<2)throw Error('Incomplete path line');
+    return pts;
+  }
+  function pathGeometry(raw,route){
+    if(!Array.isArray(raw))throw Error('Missing map line');
+    if(route.idea){
+      const points=decodePath(raw[0]),turn=points[points.length-1];
+      if(route.type==='Out and back')return {type:'LineString',coordinates:points.concat(points.slice(0,-1).reverse()),turn,wayIds:raw[1]};
+      return {type:'LineString',coordinates:points,wayIds:raw[1]};
+    }
+    return raw.length===1?{type:'LineString',coordinates:decodePath(raw[0])}:{type:'MultiLineString',coordinates:raw.map(decodePath)};
   }
   async function getGeometry(route,options={}) {
     if(routeLines(route).length) return route.type==='Feature' ? route.geometry : route.geometry || route;
@@ -174,13 +203,26 @@
     if(!file)return null;
     // Catalogue geometry is a same-origin bundled asset, never a foreign endpoint.
     if(!/^(?:\.\/)?[a-zA-Z0-9_./-]+\.json$/.test(file) || file.includes('..'))throw new Error('Invalid route geometry file.');
-    if(!geometryCache.has(file)){
-      const promise=requestJSON(file,options).catch(error=>{geometryCache.delete(file);throw error;});
-      geometryCache.set(file,promise);
-      if(geometryCache.size>4)geometryCache.delete(geometryCache.keys().next().value);
+    if(options.signal?.aborted)throw new DOMException('Cancelled','AbortError');
+    let item=geometryCache.get(file);
+    if(!item||item.signal?.aborted){
+      item={signal:options.signal};
+      item.promise=requestJSON(file,options).then(data=>{item.signal=null;return data;}).catch(error=>{
+        if(geometryCache.get(file)===item)geometryCache.delete(file);
+        if(error.name!=='AbortError')error.tileFailed=true;
+        throw error;
+      });
+      geometryCache.set(file,item);
+      if(geometryCache.size>5)geometryCache.delete(geometryCache.keys().next().value);
     }
-    const chunk=await geometryCache.get(file);
-    return chunk[route.geometryId || route.geometryKey || route.id] || null;
+    let chunk;
+    try{chunk=await item.promise;}catch(error){
+      if(error.name==='AbortError'&&item.signal?.aborted&&!options.signal?.aborted)return getGeometry(route,options);
+      throw error;
+    }
+    if(options.signal?.aborted)throw new DOMException('Cancelled','AbortError');
+    const raw=chunk[route.geometryId || route.geometryKey || route.id];
+    return file.startsWith('data/paths/')?pathGeometry(raw,route):raw||null;
   }
   function niLocation(row) {
     return {id:'geonames:'+row[0],name:row[1],label:row[1]+', '+(row[7]?row[7]+', ':'')+'Northern Ireland',lat:row[3],lon:row[4],kind:'place',source:'GeoNames · CC BY 4.0',population:row[8]||0,aliases:row[2]||[]};
@@ -238,6 +280,7 @@
     return mapsURL('search',{query:point?(name?name+' ':'')+point[1]+','+point[0]:name||String(place||'')});
   }
   function googleMapsLinks(route) {
+    if(route?.idea && asPoint(route))return {startURL:mapsURL('search',{query:route.lat+','+route.lon}),startLabel:'View start in Google Maps',preciseStart:false};
     const startText=typeof route?.start==='string'?route.start.trim():'';
     const explicitPoint=asPoint(route?.startCoordinates)||asPoint(route?.trailhead)||asPoint(route?.start);
     if(explicitPoint)return {startURL:mapsURL('dir',{destination:explicitPoint[1]+','+explicitPoint[0],travelmode:'driving'}),startLabel:'Directions to start',preciseStart:true};
@@ -434,5 +477,5 @@
       return {status:error.status===429?'rate-limited':'unavailable',items:[],message:error.status===429?'The map service is busy. Try again later.':'Stops could not be checked right now. The route remains available.',retryAfterSeconds:error.status===429?60:undefined};
     }finally{poiInFlight=false;}
   }
-  return {MILE_M,normalise,validPoint,asPoint,haversine,routeLines,routeLengthM,routeInfo,projectPoint,simplifyLine,getGeometry,geocode,googleMapsStart,googleMapsPlace,googleMapsLinks,classifyPOI,analysePOIs,createPOIQuery,bundledElement,lookupBundledPOIs,lookupPOIs,safeWebsite,sourceAttribution:{geocoder:'Postcodes.io · ONS and OS Open Names',ni:'GeoNames · CC BY 4.0',pois:'Food Standards Agency · OGL; © OpenStreetMap contributors · ODbL; GeoNames · CC BY 4.0'}};
+  return {concurrentTiles:true,MILE_M,normalise,validPoint,asPoint,haversine,routeLines,routeLengthM,routeInfo,projectPoint,simplifyLine,getGeometry,geocode,googleMapsStart,googleMapsPlace,googleMapsLinks,classifyPOI,analysePOIs,createPOIQuery,bundledElement,lookupBundledPOIs,lookupPOIs,safeWebsite,sourceAttribution:{geocoder:'Postcodes.io · ONS and OS Open Names',ni:'GeoNames · CC BY 4.0',pois:'Food Standards Agency · OGL; © OpenStreetMap contributors · ODbL; GeoNames · CC BY 4.0'}};
 });

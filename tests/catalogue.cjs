@@ -132,6 +132,6 @@ async function main(){
   const oldFetch=global.fetch;
   global.fetch=async file=>({ok:true,status:200,json:async()=>chunks.get(file)});
   try{assert.deepEqual(await S.getGeometry(byId.get('heddon')),chunks.get(byId.get('heddon').geometryFile)[byId.get('heddon').geometryId]);}finally{global.fetch=oldFetch;}
-  console.log('Passed: 5,736 distinct displayed records; all 4,706 legacy IDs resolve; true counts, aliases, source hashes/URLs, UK bounds, 2,498 real geometries, multipart gaps, Forestry selection and publisher one-mile boundaries.');
+  console.log('Passed: 5,736 base records; all 4,706 legacy IDs resolve; true counts, aliases, source hashes/URLs, UK bounds, 2,498 real geometries, multipart gaps, Forestry selection and publisher one-mile boundaries.');
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

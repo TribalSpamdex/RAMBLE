@@ -35,7 +35,7 @@ assert.equal(await page.evaluate(async()=>(await AmblePhotos.library()).photos.l
 const stops=await page.evaluate(async()=>{const rows=state.routes.filter(r=>r.geometryFile&&/tarka/i.test(r.name));for(const w of rows){const x=await AmbleServices.lookupPOIs(w);if(x.items?.length)return {name:w.name,count:x.items.length};}return null;});
 assert.ok(stops&&stops.count>0,'bundled stops load under /RAMBLE/');
 await page.locator('#settings').click();await page.waitForSelector('#settings-dialog[open]');
-assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.5.0/);
+assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.6.0/);
 await page.locator('#close-settings').click();
 for(const width of [360,430,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width);}
 assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);

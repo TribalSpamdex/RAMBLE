@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "published": 5889,
+    "newPublished": 153,
+    "newMapsForExisting": 1297,
+    "newlyLocatedExisting": 1071,
+    "publishedMapped": 3948,
+    "publishedLocated": 4565,
+    "ideas": 23766,
+    "loops": 7232,
+    "returns": 16534,
+    "ideasByNation": {
+      "England": 20222,
+      "Wales": 1562,
+      "Northern Ireland": 168,
+      "Scotland": 1814
+    },
+    "total": 29655
+  },
+  "excludedIdeas": {
+    "extent, distance or sparse path": 361,
+    "nearby alternative": 248,
+    "similar to published walk": 25,
+    "border": 31,
+    "uninformative landmark": 39
+  }
+}

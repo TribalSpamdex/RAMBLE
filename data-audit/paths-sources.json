@@ -1,0 +1,437 @@
+{
+  "snapshot": "2026-12-12",
+  "sources": [
+    {
+      "file": "bedfordshire.osm.pbf",
+      "bytes": 15281689,
+      "sha256": "d22e69324108801b725b0cf875431ed4f32078f9f7e66427113bc8c974c13300",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/bedfordshire/bedfordshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "berkshire.osm.pbf",
+      "bytes": 22710695,
+      "sha256": "0735a6b0e639cb753674bd6d4b0f01cbeab279f2f219aca98e8a7aa4b7213490",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/berkshire/berkshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "bristol.osm.pbf",
+      "bytes": 13424297,
+      "sha256": "6168eab46657e170d590e1ce8fe8633f3cf9c6d9f77b717ff9c846149477f08a",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/bristol/bristol-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "buckinghamshire.osm.pbf",
+      "bytes": 22899353,
+      "sha256": "cae9c3b1fab8fdeba8d214ad223ad90add8778dd9b25f9e8778e145f3d8d9fd8",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/buckinghamshire/buckinghamshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "cambridgeshire.osm.pbf",
+      "bytes": 35263232,
+      "sha256": "fcf0ff213390c4d6c3512f015b80e6dd1b82b122decac2f1feaec1e972ea5740",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire/cambridgeshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "cheshire.osm.pbf",
+      "bytes": 39032435,
+      "sha256": "824dde6d24931d4b6b4136e9d39f52ab6336f3db6f8adb206a1af612067c789a",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cheshire/cheshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "cornwall.osm.pbf",
+      "bytes": 35509092,
+      "sha256": "d4d738825297df415fd901ad3426799e31f20ca5ae5167bd55a128dd4f6415d0",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cornwall/cornwall-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "cumbria.osm.pbf",
+      "bytes": 46019922,
+      "sha256": "25073eaf65ffccc19f72f95fc679ce382c1823a28c5d887af7acb5a603982b56",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/cumbria/cumbria-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "derbyshire.osm.pbf",
+      "bytes": 44343880,
+      "sha256": "cd045e8a4e0fe5a071282e157b76e166accaff90cc7b0649a82fc24cccc9c5a7",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "devon.osm.pbf",
+      "bytes": 58994772,
+      "sha256": "7d87d58caf1715f155ed3767e14f40195d374d0fe6571ac1e7a89ea4cd103564",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/devon/devon-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "dorset.osm.pbf",
+      "bytes": 30433233,
+      "sha256": "710a5d9bbad420ed14e5c243c7192fc4812b19966af98e29402bb2ec72ae9e4c",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/dorset/dorset-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "durham.osm.pbf",
+      "bytes": 23952019,
+      "sha256": "6c75d9ab310d07e9966db6f75e692702161c215011b928c168b68758298e4cf6",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "east-sussex.osm.pbf",
+      "bytes": 22785431,
+      "sha256": "508ae598dcde41cbcf4f6144d3ad58fb77fc90adb44338b303d4be21fabf0c0e",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/east-sussex/east-sussex-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "east-yorkshire-with-hull.osm.pbf",
+      "bytes": 19526875,
+      "sha256": "f0e5567bba5143dfc132bcd0eeeba8a44d1e0563a93c8c6603e187481c01aaf1",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/east-yorkshire-with-hull/east-yorkshire-with-hull-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "essex.osm.pbf",
+      "bytes": 50378819,
+      "sha256": "e8fca5fb7a134da5dbaa36450c757bffbce4849a71d4675da4c03dbb612ab182",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "gloucestershire.osm.pbf",
+      "bytes": 42001361,
+      "sha256": "08e16205e06d0467449e4620ff1952ef99bdeb388ec7b3836a2aeedbb5af864d",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/gloucestershire/gloucestershire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "greater-london.osm.pbf",
+      "bytes": 130986654,
+      "sha256": "124b64aa888e67a701b988024382e001b665e4e7696b98c91cbd2d8f7c297755",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "greater-manchester.osm.pbf",
+      "bytes": 52297516,
+      "sha256": "b43ab5d1646dfd4baed54d6a46db1080ca955498f63e5b51d9bef060deb894d4",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/greater-manchester/greater-manchester-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "hampshire.osm.pbf",
+      "bytes": 62815313,
+      "sha256": "3b1b883886332e91fe65f303ecc9184d94fde715f2c0e78984a539556b84577c",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "herefordshire.osm.pbf",
+      "bytes": 11315149,
+      "sha256": "ac4140da322c7454755a8bd843fc2f16a0ef4bc75645ccda586df174c4b5bdb4",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/herefordshire/herefordshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "hertfordshire.osm.pbf",
+      "bytes": 39786149,
+      "sha256": "9911b1da583d94d6cf56d4860cc7b519883040a924bebe43e651d5db2fed63df",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "ireland-and-northern-ireland.osm.pbf",
+      "bytes": 420269144,
+      "sha256": "f76aa8088ba079e50f9bd2e9fdb3e756ca1bd007171331515b59b7dfd772696c",
+      "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "isle-of-wight.osm.pbf",
+      "bytes": 9149026,
+      "sha256": "3b4d8a6fc41c9aee5396eed58d00b2dda9a0b478d552918be42be5c804d95628",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/isle-of-wight/isle-of-wight-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "kent.osm.pbf",
+      "bytes": 54797610,
+      "sha256": "2041b6c8823bba143a6b140e71f480a86488c96b7e971c891d71f7ff12df35b6",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "lancashire.osm.pbf",
+      "bytes": 43087966,
+      "sha256": "52b932be36c0167be3ff5ae6d17e6f38acdee9e0c53bd4c5fe5e227a91057158",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "leicestershire.osm.pbf",
+      "bytes": 20882029,
+      "sha256": "5d07a9c3559804c9932b31a6dd9132b108175035c1f25c8037c472fe63277f14",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/leicestershire/leicestershire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "lincolnshire.osm.pbf",
+      "bytes": 43452469,
+      "sha256": "54f38ec9b37f1b2c4af04a5359829c25a77d6844b49d22f758727ee55b8088c4",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/lincolnshire/lincolnshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "merseyside.osm.pbf",
+      "bytes": 25689827,
+      "sha256": "44e3256ee78b2a4bef5b3d2acf6ee3fd532c17b3b54af7fdbb9a1818e6d63336",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "norfolk.osm.pbf",
+      "bytes": 47416534,
+      "sha256": "bf683af1e8905cb1d801f101c962e437ae73cf33ce8604b79d5d264df45f76be",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/norfolk/norfolk-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "north-yorkshire.osm.pbf",
+      "bytes": 62058582,
+      "sha256": "d26cd2c948812191f5a85e52ab173caf6a59a95d3b53e5c1ad449aa205546346",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/north-yorkshire/north-yorkshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "northamptonshire.osm.pbf",
+      "bytes": 23462299,
+      "sha256": "f5f0ddb129f92820e7a1affc9ffb541f42a872da97756cad61eca440dfd116c7",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/northamptonshire/northamptonshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "northumberland.osm.pbf",
+      "bytes": 26347036,
+      "sha256": "4c4d3a74ed10200078cab266674d08a4f7c8801bbf9a9f9b85d6abe56ff96b19",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/northumberland/northumberland-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "nottinghamshire.osm.pbf",
+      "bytes": 38895705,
+      "sha256": "31ab0c63cd79fb6ab2bca4e29411eecb630317ea748ac451817a675f1fd96a9c",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/nottinghamshire/nottinghamshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "oxfordshire.osm.pbf",
+      "bytes": 28418821,
+      "sha256": "86488b803266118d3c8f18c2cbbf9df04843d2c020c7039214e806b540c5fb94",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire/oxfordshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "rutland.osm.pbf",
+      "bytes": 1958818,
+      "sha256": "0d5ea51f36604994d42149dc307844dea5fa214e1295557a2c6b5fa1224fdb4a",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/rutland/rutland-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "scotland.osm.pbf",
+      "bytes": 331399375,
+      "sha256": "093dc7d68501d38e448095ebeb6ea0ef2d274eb39416a47665c95e897203b958",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "shropshire.osm.pbf",
+      "bytes": 25392435,
+      "sha256": "579e2f7b7b8e8be24bb23c50316880247a334a8427cc499b393605e4a5ad1b70",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/shropshire/shropshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "somerset.osm.pbf",
+      "bytes": 50443951,
+      "sha256": "279ef4aad69169c5c3b1c3c27c9aa7b88ce02f5596ab21037b4c40dafc0b83e8",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/somerset/somerset-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "south-yorkshire.osm.pbf",
+      "bytes": 31339816,
+      "sha256": "9689e6f0adddf3f1219cbf3f50edfc0a979185f2f3ea8d9b7e03ed97390dda65",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/south-yorkshire/south-yorkshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "staffordshire.osm.pbf",
+      "bytes": 31224649,
+      "sha256": "7a9ff39bbdddf2efbb49ac34b8b0142ec4cd4e17aa4f53383d210c0fe931e499",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/staffordshire/staffordshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "suffolk.osm.pbf",
+      "bytes": 33834303,
+      "sha256": "8601ed411d4b6208c6a6aa7468f3678cd083ae21c284b2be17ef7e9582211c3a",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/suffolk/suffolk-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "surrey.osm.pbf",
+      "bytes": 43560280,
+      "sha256": "39eabad533649986ac5ab0f181f2bb49c363fd2293ddfae947d1df6e624f4f2d",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "tyne-and-wear.osm.pbf",
+      "bytes": 19665836,
+      "sha256": "b38970983dcfca98541c51aeda5a721d7965a8db79959e87b8885772d1cea465",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "wales.osm.pbf",
+      "bytes": 152472735,
+      "sha256": "48553c76a5d6614e8fb80c51498ced3d5dee044b44c4d69ebd48ebcb61c0a607",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "warwickshire.osm.pbf",
+      "bytes": 24521245,
+      "sha256": "b14c57af49cfa892496ff9d9d657de391771aab9637dd30d40a3c04d429fc9f7",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/warwickshire/warwickshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "west-midlands.osm.pbf",
+      "bytes": 60166952,
+      "sha256": "a6aa25ae420e4b54a9cecfd7b4fbaf93889a81b4fc657276e905576d5fcaa7f4",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "west-sussex.osm.pbf",
+      "bytes": 50395052,
+      "sha256": "b0a4ff7cc5162c188324672a2db20c8b643452af154c35960c526387e24c3252",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "west-yorkshire.osm.pbf",
+      "bytes": 54744945,
+      "sha256": "50df37e3ac4f6be6c864d4f6d1bf1ae6fd177f73c0846f20bdb5b62d9f8f57a2",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "wiltshire.osm.pbf",
+      "bytes": 34870124,
+      "sha256": "df9a6b0c9aaa5a47f4f06a11c36482cb20ff981c336d1162315a58207febed9e",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/wiltshire/wiltshire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "worcestershire.osm.pbf",
+      "bytes": 20524503,
+      "sha256": "b5faa8f20559b9b144b3b4d95ca067619b85fe1f90dbca43cd20a0678e6e1384",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/worcestershire/worcestershire-261211.osm.pbf",
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors, extract by Geofabrik"
+    },
+    {
+      "file": "160844041.json",
+      "url": "https://api.openstreetmap.org/api/0.6/way/160844041/full.json",
+      "sha256": "be0393b5f632fcc8eb879b66a2028925ba67917487a7836dabd7fa64999157b6",
+      "bytes": 1271,
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors"
+    },
+    {
+      "file": "160844042.json",
+      "url": "https://api.openstreetmap.org/api/0.6/way/160844042/full.json",
+      "sha256": "ed27d69e7702c835c781d3bdbdbdf9013a8d94371291e4ac38ca378ca796b1e6",
+      "bytes": 5013,
+      "licence": "ODbL-1.0",
+      "credit": "© OpenStreetMap contributors"
+    },
+    {
+      "file": "fls.json",
+      "url": "https://services6.arcgis.com/JF5BD4Y14a3LnPcJ/ArcGIS/rest/services/Recreation_Routes/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "sha256": "5cad304cb854addd448d509ab44965c97aa35e44a9ac3f9e004c404606a4e099",
+      "bytes": 8034455,
+      "licence": "OGL-3.0",
+      "credit": "Forestry and Land Scotland"
+    },
+    {
+      "file": "fls-info.json",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/ec0710139a764ed4b46fc802f07308b5?f=pjson",
+      "sha256": "a53f673f69a765c74b02c94abaf5d833f2f8f9be402f5e1c97bca7ec5145b216",
+      "bytes": 2093,
+      "licence": "OGL-3.0",
+      "credit": "Forestry and Land Scotland"
+    }
+  ]
+}

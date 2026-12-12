@@ -1,0 +1,63 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'/tmp/chromium',headless:true,args:['--no-sandbox'],...(process.env.RAMBLE_PROXY?{proxy:{server:process.env.RAMBLE_PROXY}}:{})});
+ try{
+ const page=await browser.newPage({viewport:{width:393,height:852},isMobile:true,hasTouch:true,ignoreHTTPSErrors:true});
+ const base=process.env.RAMBLE_URL||'http://127.0.0.1:8080/RAMBLE/';
+ const errors=[],requests=[];
+ page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
+ await page.route('https://api.postcodes.io/postcodes/EX311AA',r=>r.fulfill({json:{status:200,result:{postcode:'EX31 1AA',latitude:51.081075,longitude:-4.058379}}}));
+ await page.route('https://api.open-meteo.com/**',r=>r.fulfill({status:503,body:'unavailable'}));
+ await page.route('https://tile.openstreetmap.org/**',r=>r.abort());
+ await page.goto(base);await page.locator('#tour-skip').click();
+ assert.equal(await page.evaluate(()=>state.routes.length),29655);
+ await page.locator('#location').fill('EX31 1AA');await page.locator('#find-walks').click();
+ await page.waitForFunction(()=>state.location&&state.distances&&!document.querySelector('#find-walks').disabled);
+ assert.match(await page.locator('#count').innerText(),/57 published .*219 Ramble ideas/);
+ await page.locator('[data-collection="ideas"]').click();
+ await page.waitForSelector('.outline');assert.equal(await page.locator('.outline').count(),18);
+ assert.equal(requests.some(s=>s.includes('/ideas-')),false);
+ await page.evaluate(()=>document.getElementById('results').scrollIntoView({behavior:'instant'}));
+ await page.waitForTimeout(450);await page.screenshot({path:'/tmp/ramble-ideas.png'});
+ await page.locator('[data-collection="published"]').click();assert.equal(await page.evaluate(()=>state.shown.some(w=>w.idea)),false);
+ await page.locator('[data-collection="ideas"]').click();await page.locator('#more-filters').click();
+ await page.locator('#keywords').fill('Tutshill');await page.waitForFunction(()=>state.shown.length===1);
+ await page.locator('.card-open').first().click();await page.waitForSelector('#walk-map');
+ assert.ok(await page.locator('.inline-notice:visible').count());
+ const google=new URL(await page.locator('.detail-actions a').first().getAttribute('href'));
+ assert.equal(google.searchParams.get('query'),'51.091944,-4.057566');
+ assert.equal(await page.locator('#walk-map .leaflet-interactive').count(),3);
+ await page.locator('#detail').screenshot({path:'/tmp/ramble-idea-detail.png'});
+ const [download]=await Promise.all([page.waitForEvent('download'),page.locator('#download-gpx').click()]);
+ const xml=fs.readFileSync(await download.path(),'utf8');
+ const points=xml.match(/<trkpt [^>]+>/g);assert.ok(points.length>4&&points[0]===points.at(-1));
+ assert.match(xml,/OpenStreetMap contributors/);
+ await page.locator('#find-stops').click();await page.waitForFunction(()=>!document.getElementById('find-stops').disabled);
+ assert.equal(await page.evaluate(()=>state.pois?.status),'no-mapped-stops');
+ await page.locator('#save-detail').click();await page.locator('#close-detail').click();
+ await page.evaluate(()=>openWalk('idea-7586a0147690197e'));await page.locator('#find-stops').click();
+ await page.waitForFunction(()=>!document.getElementById('find-stops').disabled);
+ const stops=await page.evaluate(()=>state.pois?.items?.length);assert.equal(stops,32);
+ await page.locator('#close-detail').click();
+ await page.reload();await page.waitForSelector('.walk-card');await page.locator('.mobile-nav [data-view="saved"]').click();
+ await page.waitForSelector('.walk-card');assert.match(await page.locator('.card-title').first().innerText(),/Tutshill Wood/);
+ await page.goto(base+'?walk=idea-fc925231d75cd6e1');await page.waitForSelector('#walk-map');
+ assert.match(await page.locator('#detail-title').innerText(),/Venford Waterfall/);
+ assert.equal(await page.locator('#walk-map .leaflet-interactive').count(),2);
+ for(const width of [320,360,393,430,1440]){
+  await page.setViewportSize({width,height:780});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'page width '+width);
+  assert.ok(await page.locator('#detail').evaluate(e=>e.scrollWidth<=e.clientWidth),'detail width '+width);
+ }
+ await page.locator('#close-detail').click();
+ await page.route('**/data/paths/index.json*',r=>r.fulfill({status:503,body:'error'}));
+ await page.goto(base);await page.waitForSelector('#paths-offline:visible');
+ assert.equal(await page.evaluate(()=>state.routes.length),5736);
+ assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
+ await page.unroute('**/data/paths/index.json*');await page.locator('#retry-paths').click();
+ await page.waitForFunction(()=>state.routes.length===29655);
+ assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
+ assert.deepEqual(errors,[]);
+ console.log(JSON.stringify({directory:29655,postcodeMatches:276,stops,gpxPoints:points.length,routeCards:true,walkFilters:true,bookmark:true,deepLink:true,fallbackAndRecovery:true,errors}));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

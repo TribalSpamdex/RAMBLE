@@ -1,8 +1,8 @@
-AMBLE UK — WALKING DATA ACKNOWLEDGEMENTS
+RAMBLE UK — WALKING DATA ACKNOWLEDGEMENTS
 Updated 12 December 2026
 
-The combined walking catalogue is public/data/catalogue.json (served as
-data/catalogue.json). Route geometry is in data/geometry-*.json. This derivative
+The combined walking catalogue comprises data/catalogue.json, data/geometry-*.json
+and data/paths/ including the index and outline files. This derivative
 walking database is made available under the Open Database Licence 1.0:
 https://opendatacommons.org/licenses/odbl/1-0/
 Component source credits and additional conditions are retained below and in the
@@ -73,3 +73,21 @@ WEATHER
 Forecast data: Open-Meteo, CC BY 4.0.
 https://open-meteo.com/
 https://creativecommons.org/licenses/by/4.0/
+
+RAMBLE 0.6.0 ROUTE LINES AND SUGGESTED WALKS
+© OpenStreetMap contributors, licensed under ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+11 December 2026 regional snapshots from https://download.geofabrik.de/
+Additional maritime boundary ways from OpenStreetMap. Paths, junctions,
+settlement names and landmarks were selected and combined into suggestions.
+Geometry tiles, the index and route previews are available under ODbL 1.0
+at https://github.com/TribalSpamdex/RAMBLE/tree/main/data/paths
+The source manifest is data-audit/paths-sources.json.
+
+Contains Forestry and Land Scotland information licensed under the
+Open Government Licence v3.0. © Crown copyright and database right.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+https://www.arcgis.com/home/item.html?id=ec0710139a764ed4b46fc802f07308b5
+Walking records were selected from the older Recreation Routes layer.
+Distances were calculated from the source lines. Check current notices locally.

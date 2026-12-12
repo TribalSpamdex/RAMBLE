@@ -12,7 +12,7 @@ Postcode/place/current-location search; walks from 1 mile with an optional upper
 
 ## Data scope
 
-5,736 distinct source route entries, including published stages; 2,498 source geometries and 3,341 located entries. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Tens of thousands of walks remains a future catalogue expansion goal.
+The current directory contains 5,889 published entries including named stages. 3,948 have mapped lines and 4,565 have a location. A separate collection contains 23,766 suggested walks on mapped paths, split into 7,232 circuits and 16,534 out-and-back ideas. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Ramble ideas are computed walks. They have no independent publisher or field inspection. Select Published to hide them.
 
 See CATALOGUE_SOURCES.md, scripts/POI_DATA.md, data-audit/ and data-licence.txt for source dates, licences and reproduction evidence. The scripts accept explicit paths; downloaded source archives are not committed.
 
@@ -25,6 +25,14 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 ## Hosting
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
+
+## Version 0.6.0
+
+The 5,736-row base is unchanged. The additional index in `data/paths/index.json` supplies 153 new named walks, 1,297 additional route maps, nation filters for 819 existing OSM walks and a separate set of suggested walks. 1,071 of the existing entries now have a location for the first time. Route cards show the user's photo first and use a north-up line preview when available.
+
+“Published” includes named routes from publishers and OpenStreetMap. “Ramble ideas” selects suggested walks. Near a location, the distance for each idea is measured to a path junction. Google Maps shows that pin without assuming that a car can stop there. Out-and-back maps mark the turn in gold. Mileage and GPX tracks include the return leg. Every idea supports weather, saved walks, private photos and stop search. If the extra index cannot be loaded, the original directory remains available and saved IDs are retained.
+
+Use `npm test` for data checks and `npm run test:browser` with Playwright, Chromium and a running static server for UI checks. The browser tests read `RAMBLE_URL` and `CHROME_PATH`. See CATALOGUE_SOURCES.md for the build instructions, access caveats, snapshot and audit files.
 
 ## Version 0.5.0
 
