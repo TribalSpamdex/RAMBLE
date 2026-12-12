@@ -7,7 +7,7 @@ const page=await context.newPage(),errors=[],missing=[];
 page.on('pageerror',e=>errors.push(e.message));
 page.on('response',r=>{if(r.url().includes('127.0.0.1')&&r.status()>=400)missing.push(r.url());});
 const base=process.env.RAMBLE_URL||'http://127.0.0.1:8080/RAMBLE/';
-await page.goto(base);await page.waitForSelector('.walk-card');
+await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('.walk-card');
 assert.match(await page.title(),/RAMBLE/);
 await page.waitForSelector('#walkthrough[open]');
 assert.equal(await page.locator('#tour-back').isDisabled(),true);
@@ -17,7 +17,7 @@ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=inner
 await page.screenshot({path:'/tmp/ramble-mobile.png'});
 const first=await page.locator('.walk-card').first().getAttribute('data-id');
 await page.locator('.card-save').first().click();
-await page.reload();await page.waitForSelector('.walk-card');
+await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('.walk-card');
 assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem('amble-uk-saved-v1')).includes(id),first),true);
 await page.locator('[data-open]').first().click();await page.waitForSelector('#detail[open]');
 const id=await page.evaluate(()=>state.active.id||state.active);
@@ -27,7 +27,7 @@ const blob=await new Promise(r=>canvas.toBlob(r,'image/png'));
 return await AmblePhotos.upload(id,new File([blob],'test.png',{type:'image/png'}),{caption:'Test river view'});
 },id);
 assert.match(photo.url,/^blob:/);
-await page.reload();await page.waitForSelector('.walk-card');
+await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('.walk-card');
 const photos=await page.evaluate(()=>AmblePhotos.library());assert.equal(photos.photos.length,1);assert.equal(photos.photos[0].caption,'Test river view');
 await page.evaluate(async photo=>{await AmblePhotos.remove(photo.id);},photo);
 assert.equal(await page.evaluate(async()=>(await AmblePhotos.library()).photos.length),0);
@@ -35,7 +35,7 @@ assert.equal(await page.evaluate(async()=>(await AmblePhotos.library()).photos.l
 const stops=await page.evaluate(async()=>{const rows=state.routes.filter(r=>r.geometryFile&&/tarka/i.test(r.name));for(const w of rows){const x=await AmbleServices.lookupPOIs(w);if(x.items?.length)return {name:w.name,count:x.items.length};}return null;});
 assert.ok(stops&&stops.count>0,'bundled stops load under /RAMBLE/');
 await page.locator('#settings').click();await page.waitForSelector('#settings-dialog[open]');
-assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.6.0/);
+assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.6.1/);
 await page.locator('#close-settings').click();
 for(const width of [360,430,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width);}
 assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);

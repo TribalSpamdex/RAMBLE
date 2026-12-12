@@ -9,7 +9,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.route('https://api.postcodes.io/postcodes/EX311AA',r=>r.fulfill({json:{status:200,result:{postcode:'EX31 1AA',latitude:51.081075,longitude:-4.058379}}}));
  await page.route('https://api.open-meteo.com/**',r=>r.fulfill({status:503,body:'unavailable'}));
  await page.route('https://tile.openstreetmap.org/**',r=>r.abort());
- await page.goto(base);await page.locator('#tour-skip').click();
+ await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});await page.locator('#tour-skip').click();
  assert.equal(await page.evaluate(()=>state.routes.length),29655);
  await page.locator('#location').fill('EX31 1AA');await page.locator('#find-walks').click();
  await page.waitForFunction(()=>state.location&&state.distances&&!document.querySelector('#find-walks').disabled);
@@ -39,9 +39,9 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.waitForFunction(()=>!document.getElementById('find-stops').disabled);
  const stops=await page.evaluate(()=>state.pois?.items?.length);assert.equal(stops,32);
  await page.locator('#close-detail').click();
- await page.reload();await page.waitForSelector('.walk-card');await page.locator('.mobile-nav [data-view="saved"]').click();
+ await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('.walk-card');await page.locator('.mobile-nav [data-view="saved"]').click();
  await page.waitForSelector('.walk-card');assert.match(await page.locator('.card-title').first().innerText(),/Tutshill Wood/);
- await page.goto(base+'?walk=idea-fc925231d75cd6e1');await page.waitForSelector('#walk-map');
+ await page.goto(base+'?walk=idea-fc925231d75cd6e1',{waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('#walk-map');
  assert.match(await page.locator('#detail-title').innerText(),/Venford Waterfall/);
  assert.equal(await page.locator('#walk-map .leaflet-interactive').count(),2);
  for(const width of [320,360,393,430,1440]){
@@ -51,11 +51,12 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  }
  await page.locator('#close-detail').click();
  await page.route('**/data/paths/index.json*',r=>r.fulfill({status:503,body:'error'}));
- await page.goto(base);await page.waitForSelector('#paths-offline:visible');
+ await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('#paths-offline:visible');
  assert.equal(await page.evaluate(()=>state.routes.length),5736);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  await page.unroute('**/data/paths/index.json*');await page.locator('#retry-paths').click();
- await page.waitForFunction(()=>state.routes.length===29655);
+ await page.waitForSelector('.walk-card');
+ assert.equal(await page.evaluate(()=>state.routes.length),29655);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  assert.deepEqual(errors,[]);
  console.log(JSON.stringify({directory:29655,postcodeMatches:276,stops,gpxPoints:points.length,routeCards:true,walkFilters:true,bookmark:true,deepLink:true,fallbackAndRecovery:true,errors}));

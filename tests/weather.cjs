@@ -16,5 +16,21 @@ const body={current:{time:today+'T12:00',temperature_2m:8,apparent_temperature:5
  const controller=new AbortController();controller.abort();await assert.rejects(W.forecast(walk,{signal:controller.signal}),{name:'AbortError'});
  await assert.rejects(W.forecast({lat:null,lon:null}));assert.equal(calls,2,'Unlocated walk never borrows search location');
  global.fetch=async()=>({ok:false,status:503});await assert.rejects(W.forecast(walk,{refresh:true}));
+ let count=0,retries=0;
+ global.fetch=async()=>{if(!count++)throw TypeError('Network interruption');return {ok:true,json:async()=>body};};
+ assert.equal((await W.forecast(walk,{refresh:true,onRetry(){retries++;}})).days.length,1);
+ assert.equal(count,2);assert.equal(retries,1);
+ const cancelled=new AbortController();count=0;
+ global.fetch=async()=>{count++;throw TypeError('Network interruption');};
+ await assert.rejects(W.forecast(walk,{refresh:true,signal:cancelled.signal,onRetry(){cancelled.abort();}}),{name:'AbortError'});
+ assert.equal(count,1);
+ count=0;global.fetch=async()=>{count++;return {ok:false,status:429};};
+ await assert.rejects(W.forecast(walk,{refresh:true}));assert.equal(count,1);
+ const realTimer=global.setTimeout;count=0;
+ try{
+  global.setTimeout=fn=>realTimer(fn,2);
+  global.fetch=async(url,opts)=>{count++;return new Promise((ok,fail)=>opts.signal.addEventListener('abort',()=>fail(new DOMException('Timeout','AbortError'))));};
+  await assert.rejects(W.forecast(walk,{refresh:true}));assert.equal(count,2);
+ }finally{global.setTimeout=realTimer;}
  console.log('Passed: weather coordinate selection, mph/UK timezone, missing values, past dates, caching, refresh, cancellation and failure handling.');
 })().catch(e=>{console.error(e);process.exitCode=1});

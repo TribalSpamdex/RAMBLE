@@ -31,17 +31,35 @@
    localStorage.setItem(CACHE_KEY,JSON.stringify(Object.fromEntries(entries)));
   }catch{}
  }
- async function forecast(w,{signal,refresh=false}={}){
+ async function forecast(w,{signal,refresh=false,onRetry}={}){
   const p=point(w);if(!p)throw Error('This walk has no recorded location yet.');
   if(signal?.aborted)throw new DOMException('Cancelled','AbortError');
   const key=p.lat.toFixed(3)+','+p.lon.toFixed(3),cached=readCache(key);
   const dateUK=stamp=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(stamp));
   if(!refresh&&cached&&Date.now()>=cached.fetchedAt&&Date.now()-cached.fetchedAt<TTL&&dateUK(cached.fetchedAt)===dateUK(Date.now()))return cached;
-  const controller=new AbortController(),abort=()=>controller.abort();signal?.addEventListener('abort',abort,{once:true});
-  const timer=setTimeout(()=>controller.abort(),12000);
   const params=new URLSearchParams({latitude:p.lat,longitude:p.lon,timezone:'Europe/London',forecast_days:'7',wind_speed_unit:'mph',temperature_unit:'celsius',precipitation_unit:'mm',current:'temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_gusts_10m',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max,sunrise,sunset'});
-  try{const r=await fetch('https://api.open-meteo.com/v1/forecast?'+params,{signal:controller.signal});if(!r.ok)throw Error('Weather service unavailable');const result=parse(await r.json());saveCache(key,result);return result;}
-  finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}
+  for(let attempt=0;attempt<2;attempt++){
+   if(signal?.aborted)throw new DOMException('Cancelled','AbortError');
+   const controller=new AbortController(),abort=()=>controller.abort();
+   signal?.addEventListener('abort',abort,{once:true});
+   const timer=setTimeout(abort,12000);
+   try{
+    const response=await fetch('https://api.open-meteo.com/v1/forecast?'+params,{signal:controller.signal,priority:'high'});
+    if(!response.ok)throw Error('Weather service unavailable');
+    const data=await response.json();
+    if(signal?.aborted)throw new DOMException('Cancelled','AbortError');
+    const result=parse(data);
+    saveCache(key,result);
+    return result;
+   }catch(error){
+    // A timeout or lost connection can recover. Respect cancellation and HTTP refusals.
+    if(attempt||signal?.aborted||root.navigator?.onLine===false||(!controller.signal.aborted&&error.name!=='TypeError'))throw error;
+    onRetry?.();
+   }finally{
+    clearTimeout(timer);
+    signal?.removeEventListener('abort',abort);
+   }
+  }
  }
  const api={point,description,parse,forecast};root.RambleWeather=api;if(typeof module!=='undefined')module.exports=api;
 })(globalThis);
