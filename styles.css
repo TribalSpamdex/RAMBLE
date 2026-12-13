@@ -41,3 +41,8 @@ footer{border-top:1px solid var(--line);margin-top:65px;padding:30px 0 35px;disp
 .home-fields input,.home-fields select{width:100%;min-height:46px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;box-sizing:border-box}
 .home-fields p{margin:0;min-height:1em}
 .area-controls{display:flex;gap:18px;flex-wrap:wrap;margin-top:15px}
+
+/* Keep the header controls below the iPhone status bar in the installed app. */
+@media(max-width:760px){
+ .topbar{padding-top:calc(20px + env(safe-area-inset-top, 0px))}
+}
