@@ -41,12 +41,12 @@ const result=P.addPublished(base,extra);
 const local=require('../data/local-guides.json');
 const localAudit=require('../data-audit/local-guides.json');
 const catalogue=P.addPublished(result,local);
-assert.equal(catalogue.routes.length,29736);
-assert.equal(catalogue.meta.paths.published,5970);
+assert.equal(catalogue.routes.length,29752);
+assert.equal(catalogue.meta.paths.published,5986);
 assert.equal(catalogue.meta.paths.publishedMapped,result.meta.paths.publishedMapped);
-assert.equal(catalogue.meta.paths.publishedLocated,4653);
+assert.equal(catalogue.meta.paths.publishedLocated,4669);
 assert.equal(new Set(catalogue.routes.map(r=>r.id)).size,catalogue.routes.length);
-assert.equal(local.routes.filter(r=>r.area.includes('Cornwall')).length,33);
+assert.equal(local.routes.filter(r=>r.area.includes('Cornwall')).length,49);
 for(const route of local.routes){
  const evidence=localAudit.sources.find(row=>row.id===route.id);
  assert.equal(evidence.guide,route.url);
@@ -61,7 +61,7 @@ for(const route of local.routes){
   assert.equal(S.googleMapsLinks(route).preciseStart,true);
  }
 }
-assert.equal(E.filter(catalogue.routes,{localOnly:true}).length,60);
+assert.equal(E.filter(catalogue.routes,{localOnly:true}).length,76);
 assert.equal(E.filter(catalogue.routes,{localOnly:true,keywords:'Bodmin Moor Mark Camp'}).length,7);
 assert.equal(E.filter(catalogue.routes,{localOnly:true,keywords:'Copper Trail',maxMiles:15}).length,0);
 assert.ok(E.filter(catalogue.routes,{localOnly:true,keywords:'Copper Trail'}).some(r=>r.miles===60));

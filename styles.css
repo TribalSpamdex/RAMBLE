@@ -46,3 +46,19 @@ footer{border-top:1px solid var(--line);margin-top:65px;padding:30px 0 35px;disp
 @media(max-width:760px){
  .topbar{padding-top:calc(20px + env(safe-area-inset-top, 0px))}
 }
+
+@media(max-width:760px){
+ .extra-filters .sort-field{grid-column:1/-1}
+ .sort-field select{width:100%;max-width:14rem}
+}
+
+#today-weather{margin-top:12px;gap:8px;min-height:44px}
+#today-weather svg{width:19px;height:19px}
+.stop-filters{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.stop-filters summary{cursor:pointer;padding:9px 0;color:var(--green);font-weight:600}
+.stop-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stop-filters #stop-status,.stop-match small{color:var(--muted);font-size:.825rem}
+.stop-match{margin:12px 0;color:var(--green)}
+.stop-match small{display:block;margin-top:3px}
+#today-weather-dialog h2{margin-right:36px}
+@media(max-width:760px){.stop-options{grid-template-columns:1fr}}

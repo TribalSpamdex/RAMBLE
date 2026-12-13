@@ -10,7 +10,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.route('https://api.open-meteo.com/**',r=>r.fulfill({status:503,body:'unavailable'}));
  await page.route('https://tile.openstreetmap.org/**',r=>r.abort());
  await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});await page.locator('#tour-skip').click();
- assert.equal(await page.evaluate(()=>state.routes.length),29736);
+ assert.equal(await page.evaluate(()=>state.routes.length),29752);
  await page.locator('#max-miles').fill('15');
  await page.locator('#location').fill('EX31 1AA');await page.locator('#find-walks').click();
  await page.waitForFunction(()=>state.location&&state.distances&&!document.querySelector('#find-walks').disabled);
@@ -21,7 +21,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.evaluate(()=>document.getElementById('results').scrollIntoView({behavior:'instant'}));
  await page.waitForTimeout(450);await page.screenshot({path:'/tmp/ramble-ideas.png'});
  await page.locator('[data-collection="published"]').click();assert.equal(await page.evaluate(()=>state.shown.some(w=>w.idea)),false);
- await page.locator('[data-collection="ideas"]').click();await page.locator('#more-filters').click();
+ await page.locator('[data-collection="ideas"]').click();
  await page.locator('#keywords').fill('Tutshill');await page.waitForFunction(()=>state.shown.length===1);
  await page.locator('.card-open').first().click();await page.waitForSelector('#walk-map');
  assert.ok(await page.locator('.inline-notice:visible').count());
@@ -53,11 +53,11 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.locator('#close-detail').click();
  await page.route('**/data/paths/index.json*',r=>r.fulfill({status:503,body:'error'}));
  await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('#paths-offline:visible');
- assert.equal(await page.evaluate(()=>state.routes.length),5817);
+ assert.equal(await page.evaluate(()=>state.routes.length),5833);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  await page.unroute('**/data/paths/index.json*');await page.locator('#retry-paths').click();
- await page.waitForFunction(()=>typeof state!=='undefined'&&state.routes.length>5817);
- assert.equal(await page.evaluate(()=>state.routes.length),29736);
+ await page.waitForFunction(()=>typeof state!=='undefined'&&state.routes.length>5833);
+ assert.equal(await page.evaluate(()=>state.routes.length),29752);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  await page.route('**/data/local-guides.json*',r=>r.fulfill({status:503,body:'error'}));
  await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});
@@ -65,7 +65,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  assert.equal(await page.evaluate(()=>state.routes.length),29676);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  await page.unroute('**/data/local-guides.json*');await page.locator('#retry-paths').click();
- await page.waitForFunction(()=>typeof state!=='undefined'&&state.routes.length===29736);
+ await page.waitForFunction(()=>typeof state!=='undefined'&&state.routes.length===29752);
  const printWalk=await page.evaluate(()=>state.routes.find(w=>w.name==='Quoits, Crows and Copper').id);
  await page.goto(base+'?walk='+printWalk,{waitUntil:'domcontentloaded'});
  await page.waitForSelector('#detail[open]');
@@ -73,6 +73,6 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  assert.ok(await page.getByRole('link',{name:'View guide area in Google Maps'}).isVisible());
  assert.match(await page.locator('#detail-body').innerText(),/ISBN 9780954491208/);
  assert.deepEqual(errors,[]);
- console.log(JSON.stringify({directory:29736,postcodeMatches:304,stops,gpxPoints:points.length,routeCards:true,walkFilters:true,bookmark:true,deepLink:true,fallbackAndRecovery:true,errors}));
+ console.log(JSON.stringify({directory:29752,postcodeMatches:304,stops,gpxPoints:points.length,routeCards:true,walkFilters:true,bookmark:true,deepLink:true,fallbackAndRecovery:true,errors}));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

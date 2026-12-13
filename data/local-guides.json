@@ -1931,6 +1931,594 @@
       "coordinateType": "approximate-start-locality",
       "locationSource": "Postcodes.io · postcode centre",
       "locationSourceUrl": "https://api.postcodes.io/postcodes/TD58LG"
+    },
+    {
+      "id": "local-59f93f99723f92",
+      "name": "Devoran quay and the estuary",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw01-devoran.pdf",
+      "area": "Fal Estuary, Cornwall",
+      "nation": "England",
+      "miles": 2.0,
+      "km": 3.219,
+      "start": "Devoran car park near the A39 roundabout",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "History"
+      ],
+      "summary": "Follow the former mineral port out to the old quay above the tidal creek.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.212847,
+      "lon": -5.096826,
+      "gridReference": "SW791393",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.212847,
+        "lon": -5.096826
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw01-devoran.pdf",
+      "guideStops": [
+        {
+          "kind": "pub",
+          "name": "Old Quay Inn",
+          "url": "https://www.oldquayinndevoran.co.uk/"
+        }
+      ]
+    },
+    {
+      "id": "local-ac94e16279424c",
+      "name": "Truro station and Fox Corner",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw02-truro-town-circular-walk.pdf",
+      "area": "Truro, Cornwall",
+      "nation": "England",
+      "miles": 4.5,
+      "km": 7.242,
+      "start": "Truro railway station",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Nature reserve"
+      ],
+      "summary": "A city circuit linking the old railway path and the wildlife reserve at Fox Corner.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.264103,
+      "lon": -5.063664,
+      "gridReference": "SW817449",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.264103,
+        "lon": -5.063664
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw02-truro-town-circular-walk.pdf"
+    },
+    {
+      "id": "local-a653a80eeed7f1",
+      "name": "Trefusis Headland from Flushing",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw04-trefusis-headland.pdf",
+      "area": "Carrick Roads, Cornwall",
+      "nation": "England",
+      "miles": 4.0,
+      "km": 6.437,
+      "start": "Flushing waterfront",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Coast",
+      "searchTags": [
+        "Coast",
+        "Woodland"
+      ],
+      "summary": "Round the headland from Flushing to Mylor Churchtown and return through a wooded valley.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.163188,
+      "lon": -5.069806,
+      "gridReference": "SW808337",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.163188,
+        "lon": -5.069806
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw04-trefusis-headland.pdf"
+    },
+    {
+      "id": "local-b46b2d4e624dda",
+      "name": "Mylor Bridge to Restronguet Creek",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw05-mylor-creek-to-restronguet-creek.pdf",
+      "area": "Carrick Roads, Cornwall",
+      "nation": "England",
+      "miles": 5.0,
+      "km": 8.047,
+      "start": "Mylor Bridge village centre",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Coast"
+      ],
+      "summary": "Walk past Greatwood Quay and along the tidal creeks to the Pandora Inn before returning inland.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.184556,
+      "lon": -5.078182,
+      "gridReference": "SW803361",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.184556,
+        "lon": -5.078182
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw05-mylor-creek-to-restronguet-creek.pdf",
+      "guideStops": [
+        {
+          "kind": "pub",
+          "name": "Pandora Inn",
+          "url": "https://www.pandorainn.com/visit/"
+        }
+      ]
+    },
+    {
+      "id": "local-19d6a819f68cdc",
+      "name": "Pendennis Headland from Falmouth",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw08-pendennis-headland.pdf",
+      "area": "Falmouth, Cornwall",
+      "nation": "England",
+      "miles": 2.5,
+      "km": 4.023,
+      "start": "National Maritime Museum Cornwall, Falmouth",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Coast",
+      "searchTags": [
+        "Coast",
+        "History"
+      ],
+      "summary": "Walk from the working waterfront around Pendennis Head for views across the Carrick Roads.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.150837,
+      "lon": -5.060614,
+      "gridReference": "SW814323",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.150837,
+        "lon": -5.060614
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw08-pendennis-headland.pdf"
+    },
+    {
+      "id": "local-4a9e8e1a1914cd",
+      "name": "Mawnan Smith and the Helford shore",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw09-mawnan-smith-circular.pdf",
+      "area": "Helford River, Cornwall",
+      "nation": "England",
+      "miles": 6.0,
+      "km": 9.656,
+      "start": "The Red Lion, The Square, Mawnan Smith",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Coast",
+        "Woodland"
+      ],
+      "summary": "Follow farmland and woodland down to the Helford shore before climbing back to the village.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.116272,
+      "lon": -5.108773,
+      "gridReference": "SW778286",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.116272,
+        "lon": -5.108773
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw09-mawnan-smith-circular.pdf",
+      "note": "Use the Mawnan Smith route beginning at the Red Lion. The first paragraph on page two refers to another walk."
+    },
+    {
+      "id": "local-5de35865d630cc",
+      "name": "Maenporth to Gyllyngvase via Swanpool",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw10-falmouth-beaches.pdf",
+      "area": "Falmouth, Cornwall",
+      "nation": "England",
+      "miles": 3.0,
+      "km": 4.828,
+      "start": "Maenporth Beach",
+      "type": "Linear",
+      "kind": "Published walk",
+      "theme": "Coast",
+      "searchTags": [
+        "Coast",
+        "Photo spots"
+      ],
+      "summary": "A linear coast walk linking three beaches, with Swanpool between Maenporth and Gyllyngvase.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.126598,
+      "lon": -5.092651,
+      "gridReference": "SW790297",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.126598,
+        "lon": -5.092651
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw10-falmouth-beaches.pdf",
+      "guideStops": [
+        {
+          "kind": "coffee",
+          "name": "Swanpool Beach Café",
+          "url": "https://www.falmouth.co.uk/explore/swanpool-beach/"
+        },
+        {
+          "kind": "coffee",
+          "name": "Gylly Beach Café",
+          "url": "https://www.gyllybeach.com/"
+        }
+      ]
+    },
+    {
+      "id": "local-5bc402bb4be41a",
+      "name": "Helford Passage to Durgan by the river",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw13-sloe-berry-stroll.pdf",
+      "area": "Helford River, Cornwall",
+      "nation": "England",
+      "miles": 3.0,
+      "km": 4.828,
+      "start": "Ferryboat Inn, Helford Passage",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Coast"
+      ],
+      "summary": "Follow the north bank to Durgan, then return inland past the garden entrances above the river.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.100517,
+      "lon": -5.125934,
+      "gridReference": "SW765269",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.100517,
+        "lon": -5.125934
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw13-sloe-berry-stroll.pdf"
+    },
+    {
+      "id": "local-2c0fad74a9bc7f",
+      "name": "Penmere to Falmouth Town via Swanpool",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw14-penmere-to-falmouth-via-two-beaches.pdf",
+      "area": "Falmouth, Cornwall",
+      "nation": "England",
+      "miles": 4.0,
+      "km": 6.437,
+      "start": "Penmere railway station",
+      "type": "Linear",
+      "kind": "Published walk",
+      "theme": "Coast",
+      "searchTags": [
+        "Coast",
+        "Nature reserve"
+      ],
+      "summary": "A station-to-station walk by Swanpool nature reserve, Gyllyngvase Beach and the Pendennis headland.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.152041,
+      "lon": -5.083093,
+      "gridReference": "SW798325",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.152041,
+        "lon": -5.083093
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw14-penmere-to-falmouth-via-two-beaches.pdf",
+      "guideStops": [
+        {
+          "kind": "coffee",
+          "name": "Swanpool Beach Café",
+          "url": "https://www.falmouth.co.uk/explore/swanpool-beach/"
+        },
+        {
+          "kind": "coffee",
+          "name": "Gylly Beach Café",
+          "url": "https://www.gyllybeach.com/"
+        }
+      ]
+    },
+    {
+      "id": "local-d63d9d0fcc23b0",
+      "name": "St Mawes headland and the Percuil shore",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw16-st-mawes-headland.pdf",
+      "area": "Roseland, Cornwall",
+      "nation": "England",
+      "miles": 4.5,
+      "km": 7.242,
+      "start": "St Mawes quay",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Woodland"
+      ],
+      "summary": "From St Mawes quay, cross the wooded valley to the Percuil River and return by the shoreline.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.158331,
+      "lon": -5.014885,
+      "gridReference": "SW847330",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.158331,
+        "lon": -5.014885
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw16-st-mawes-headland.pdf"
+    },
+    {
+      "id": "local-f5be1115cf3cd8",
+      "name": "St Mawes to St Just in Roseland circuit",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw17-st-mawes-to-st-just-in-roseland.pdf",
+      "area": "Roseland, Cornwall",
+      "nation": "England",
+      "miles": 6.0,
+      "km": 9.656,
+      "start": "St Mawes quay",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "History"
+      ],
+      "summary": "Walk to the creekside church at St Just and return to St Mawes by the Percuil shore.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.158331,
+      "lon": -5.014885,
+      "gridReference": "SW847330",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.158331,
+        "lon": -5.014885
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw17-st-mawes-to-st-just-in-roseland.pdf"
+    },
+    {
+      "id": "local-88aa1a2db788f2",
+      "name": "Little and Great Molunan from Place",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw19-great-and-little-molunan.pdf",
+      "area": "Roseland, Cornwall",
+      "nation": "England",
+      "miles": 3.0,
+      "km": 4.828,
+      "start": "Place ferry landing",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Coast",
+      "searchTags": [
+        "Coast",
+        "Woodland"
+      ],
+      "summary": "Visit Amsterdam Point and the coves beneath St Anthony Head from the ferry landing at Place.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.154167,
+      "lon": -5.002022,
+      "gridReference": "SW856325",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.154167,
+        "lon": -5.002022
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw19-great-and-little-molunan.pdf",
+      "note": "Check the seasonal ferry service when using the Place landing."
+    },
+    {
+      "id": "local-807ddca2208d0d",
+      "name": "Veryan, Carne Beacon and Melinsey Mill",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw22-veryan-circular.pdf",
+      "area": "Roseland, Cornwall",
+      "nation": "England",
+      "miles": 5.0,
+      "km": 8.047,
+      "start": "St Symphorian’s Church, Veryan",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Coast",
+      "searchTags": [
+        "Coast",
+        "Woodland",
+        "History"
+      ],
+      "summary": "Climb Carne Beacon, drop down to the coast and follow the wooded valley to Melinsey Mill.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.219144,
+      "lon": -4.923382,
+      "gridReference": "SW915395",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.219144,
+        "lon": -4.923382
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw22-veryan-circular.pdf"
+    },
+    {
+      "id": "local-e40af743667dce",
+      "name": "Mylor Bridge, St Gluvias and Flushing",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw24-mylor-and-penryn-circular.pdf",
+      "area": "Carrick Roads, Cornwall",
+      "nation": "England",
+      "miles": 6.0,
+      "km": 9.656,
+      "start": "Tremayne Hall, Mylor Bridge",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Woodland"
+      ],
+      "summary": "Explore the edge of Penryn, follow the water to Flushing and return to Mylor Bridge through farmland.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.184556,
+      "lon": -5.078182,
+      "gridReference": "SW803361",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.184556,
+        "lon": -5.078182
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw24-mylor-and-penryn-circular.pdf"
+    },
+    {
+      "id": "local-2a3b52698dc53b",
+      "name": "Trelissick woodland and the Fal shore",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw25-woodland-walk-trelissick.pdf",
+      "area": "Fal Estuary, Cornwall",
+      "nation": "England",
+      "miles": 2.5,
+      "km": 4.023,
+      "start": "National Trust car park, Trelissick",
+      "type": "Circular",
+      "kind": "Published walk",
+      "theme": "Woodland",
+      "searchTags": [
+        "Woodland",
+        "Rivers",
+        "Parkland"
+      ],
+      "summary": "A short estate circuit through the woods and down to the shore of the Fal.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.226185,
+      "lon": -5.034589,
+      "gridReference": "SW836406",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.226185,
+        "lon": -5.034589
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw25-woodland-walk-trelissick.pdf"
+    },
+    {
+      "id": "local-472bda11c828f8",
+      "name": "St Mawes to King Harry Ferry by the Fal",
+      "source": "walkitcornwall · Paul Simmons",
+      "url": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw26-fal-river-walk.pdf",
+      "area": "Roseland, Cornwall",
+      "nation": "England",
+      "miles": 7.5,
+      "km": 12.07,
+      "start": "St Mawes quay",
+      "type": "Linear",
+      "kind": "Published walk",
+      "theme": "Rivers",
+      "searchTags": [
+        "Rivers",
+        "Woodland",
+        "History"
+      ],
+      "summary": "Follow the eastern side of the Fal via St Just to the King Harry Ferry. Plan the return journey before setting out.",
+      "localGuide": true,
+      "lengthSource": "published walking distance in miles",
+      "geometryStatus": "unavailable",
+      "lat": 50.158331,
+      "lon": -5.014885,
+      "gridReference": "SW847330",
+      "coordinatePrecisionMetres": 100,
+      "coordinateType": "publisher-start-grid",
+      "locationRole": "publisher-start-grid",
+      "locationSource": "Publisher start grid reference, converted from OSGB36 to WGS84 at grid-cell centre",
+      "startCoordinates": {
+        "lat": 50.158331,
+        "lon": -5.014885
+      },
+      "locationSourceUrl": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw26-fal-river-walk.pdf"
     }
   ],
   "locations": []

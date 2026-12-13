@@ -6,13 +6,15 @@ UK walking discovery, designed for iPhone and hosted at https://tribalspamdex.gi
 
 No build step, package installation, paid APIs or application server. Serve the repository with `python3 -m http.server 8080`, or enable GitHub Pages from the main branch / root folder. Run `npm test` for catalogue, filtering, geometry and route-service checks.
 
+When a release changes how walkers use the app, update the relevant walkthrough screen in the same release. Keep the tour to five short screens.
+
 ## Features
 
 Postcode/place/current-location search; walks from 1 mile with an optional upper limit; scenery, nation, route shape and map filters; saved walks with additive backup import; mapped route lines; route-matched stops; Google Maps links; optional live map features; private device photo attachments; a five-screen walkthrough; seven-day weather at each located walk.
 
 ## Data scope
 
-The current directory contains 5,889 published entries including named stages. 3,948 have mapped lines and 4,565 have a location. A separate collection contains 23,766 suggested walks on mapped paths, split into 7,232 circuits and 16,534 out-and-back ideas. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Ramble ideas are computed walks. They have no independent publisher or field inspection. Select Published to hide them.
+The current directory contains 5,986 published entries including named stages. 3,948 have mapped lines and 4,669 have a location. A separate collection contains 23,766 suggested walks on mapped paths, split into 7,232 circuits and 16,534 out-and-back ideas. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Ramble ideas are computed walks. They have no independent publisher or field inspection. Select Published to hide them.
 
 See CATALOGUE_SOURCES.md, scripts/POI_DATA.md, data-audit/ and data-licence.txt for source dates, licences and reproduction evidence. The scripts accept explicit paths; downloaded source archives are not committed.
 
@@ -25,6 +27,10 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 ## Hosting
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
+
+## Version 0.10.0
+
+The search panel opens with nearest location selected. Coffee & other stops can search the entire walk or its middle third. Today’s weather uses the active search area or saved postcode. The most recent photo becomes the device’s walk cover. The five-screen tour covers these controls. This release adds 16 Fal, Roseland, Falmouth and Helford guides, bringing the local collection to 76, including 49 in Cornwall.
 
 ## Version 0.9.0
 

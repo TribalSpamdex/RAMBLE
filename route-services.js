@@ -478,5 +478,5 @@
       return {status:error.status===429?'rate-limited':'unavailable',items:[],message:error.status===429?'The map service is busy. Try again later.':'Stops could not be checked right now. The route remains available.',retryAfterSeconds:error.status===429?60:undefined};
     }finally{poiInFlight=false;}
   }
-  return {concurrentTiles:true,MILE_M,normalise,validPoint,asPoint,haversine,routeLines,routeLengthM,routeInfo,projectPoint,simplifyLine,getGeometry,geocode,googleMapsStart,googleMapsPlace,googleMapsLinks,classifyPOI,analysePOIs,createPOIQuery,bundledElement,lookupBundledPOIs,lookupPOIs,safeWebsite,sourceAttribution:{geocoder:'Postcodes.io · ONS and OS Open Names',ni:'GeoNames · CC BY 4.0',pois:'Food Standards Agency · OGL; © OpenStreetMap contributors · ODbL; GeoNames · CC BY 4.0'}};
+  return {concurrentTiles:true,MILE_M,normalise,validPoint,asPoint,haversine,routeLines,routeLengthM,routeInfo,segmentProjection,projectPoint,simplifyLine,getGeometry,geocode,googleMapsStart,googleMapsPlace,googleMapsLinks,classifyPOI,analysePOIs,createPOIQuery,bundledElement,lookupBundledPOIs,lookupPOIs,safeWebsite,sourceAttribution:{geocoder:'Postcodes.io · ONS and OS Open Names',ni:'GeoNames · CC BY 4.0',pois:'Food Standards Agency · OGL; © OpenStreetMap contributors · ODbL; GeoNames · CC BY 4.0'}};
 });

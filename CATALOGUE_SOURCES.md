@@ -1,3 +1,7 @@
+# Fal and Roseland walking guides · version 0.10.0
+
+Sixteen walkitcornwall guides contribute published distances, starting grids and links to Paul Simmons’s original walking directions. The routes extend coverage around the Roseland, Helford River, Falmouth, Truro and the Fal Estuary. The ledger records the source PDF and checksum for each entry. Guide-listed stops retain a venue or local tourism source. They carry no estimated halfway position.
+
 # Local walking guides · version 0.9.0
 
 The curated records in `data/local-guides.json` include 33 Cornish walks and 27 walks elsewhere, with 22 new results within 25 miles of central Barnstaple. Each record retains its source link, walking distance, location source and an original description. See `data-audit/local-guides.json` for source checks and decisions on potential duplicates or conflicting facts.

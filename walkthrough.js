@@ -2,11 +2,11 @@
  'use strict';
  const KEY='ramble-walkthrough-v1';let index=0;
  const steps=[
-  ['Your next good day out','Find your kind of outdoors','Search UK walks from a quick mile to a full day out. Choose your distance and scenery, then save the ones you want to try.','◎'],
-  ['Start somewhere','A postcode, a town, or right here','Open Settings and save your postcode under Your local area. Choose a search radius to see nearby walks every time you open Ramble. You can also search another place or choose Explore whole UK.','⌖'],
-  ['Make it your walk','Coast, rivers, waterfalls and more','Choose Published for named routes or Ramble ideas for suggested loops and return walks. Open a located walk for its seven-day forecast.','☀'],
-  ['Plan the stops','Follow the route. Find a good stop.','Find stops shows cafés, pubs, shops and sights near the route. Open the pin in Google Maps. Check local access before walking, especially on suggested routes.','↝'],
-  ['Keep the good ones','Save walks. Add your own photos.','Tap a bookmark to save a walk. Photos stay on this device, attached to the walk. Export saved walks from Settings for a backup, and replay this tour there any time.','♡']
+  ['Explore','Find a walk that fits','Choose a walk from one mile upwards. Leave the maximum blank to include long trails you can walk in sections.','◎'],
+  ['Your area','Start close to home','Open Settings and save your postcode for nearby walks, nearest first. Search another town to explore away. Tap Today’s weather for the area forecast.','⌖'],
+  ['Your route','Choose the kind of walk','Try Local guides for parish walks and guidebooks, or Ramble ideas for suggested routes. Open a walk for its map, directions and seven-day forecast where available.','☀'],
+  ['Along the way','Plan a coffee stop','In Filters, open Coffee & other stops. Choose a café, pub or picnic spot, then Anywhere or Near halfway. Open the walk to see the recorded stop.','↝'],
+  ['Your walks','Save a walk and add a photo','Tap the bookmark to save a walk. Your latest photo becomes its cover on this device. Open Settings to back up bookmarks or replay this tour.','♡']
  ];
  const $=id=>document.getElementById(id);
  function render(){const s=steps[index];$('tour-step').textContent='STEP '+(index+1)+' OF '+steps.length;$('tour-kicker').textContent=s[0];$('tour-title').textContent=s[1];$('tour-text').textContent=s[2];$('tour-symbol').textContent=s[3];$('tour-back').disabled=index===0;$('tour-next').textContent=index===steps.length-1?'Start exploring':'Next →';$('tour-progress').innerHTML=steps.map((_,i)=>'<span class="'+(i===index?'active':'')+'"></span>').join('');}

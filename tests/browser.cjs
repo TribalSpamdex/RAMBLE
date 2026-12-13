@@ -13,6 +13,31 @@ await page.waitForSelector('#walkthrough[open]');
 assert.equal(await page.locator('#tour-back').isDisabled(),true);
 for(let i=0;i<5;i++)await page.locator('#tour-next').click();
 await page.locator('#browse-uk').click();
+async function checkDefaultFilters(){
+ const panel=page.locator('#extra-filters');
+ assert.ok(await panel.isVisible());
+ assert.equal(await page.locator('#more-filters').getAttribute('aria-expanded'),'true');
+ for(const [id,value] of Object.entries({keywords:'',shape:'',nation:'',sort:'nearest'})){
+  assert.equal(await panel.locator('#'+id).inputValue(),value,id);
+ }
+ assert.equal(await panel.locator('#mapped-only').isChecked(),false);
+ assert.equal(await page.locator('[data-scene="all"]').getAttribute('aria-pressed'),'true');
+ assert.equal(await page.locator('[data-collection="all"]').getAttribute('aria-pressed'),'true');
+}
+await checkDefaultFilters();
+await page.locator('#more-filters').click();
+assert.equal(await page.locator('#extra-filters').isVisible(),false);
+await page.locator('#more-filters').click();
+await page.locator('[data-scene="Coast"]').click();
+await page.locator('[data-collection="published"]').click();
+await page.locator('#shape').selectOption('linear');
+await page.locator('#nation').selectOption('Wales');
+await page.locator('#sort').selectOption('longest');
+await page.locator('#mapped-only').check();
+await page.locator('#keywords').fill('test');
+await page.locator('#clear-filters').click();
+await checkDefaultFilters();
+await page.locator('#browse-uk').click();
 assert.equal(await page.locator('#walkthrough').evaluate(x=>x.open),false);
 assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'mobile overflow');
 await page.screenshot({path:'/tmp/ramble-mobile.png'});
@@ -36,7 +61,7 @@ assert.equal(await page.evaluate(async()=>(await AmblePhotos.library()).photos.l
 const stops=await page.evaluate(async()=>{const rows=state.routes.filter(r=>r.geometryFile&&/tarka/i.test(r.name));for(const w of rows){const x=await AmbleServices.lookupPOIs(w);if(x.items?.length)return {name:w.name,count:x.items.length};}return null;});
 assert.ok(stops&&stops.count>0,'bundled stops load under /RAMBLE/');
 await page.locator('#settings').click();await page.waitForSelector('#settings-dialog[open]');
-assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.9.0/);
+assert.match(await page.locator('#settings-body').innerText(),/VERSION 0.10.0/);
 await page.locator('#close-settings').click();
 for(const width of [360,430,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width);}
 assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);

@@ -382,6 +382,128 @@
       "alsoChecked": [
         "https://eckfordvillagehall.co.uk/location/"
       ]
+    },
+    {
+      "id": "local-59f93f99723f92",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw01-devoran.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw01-devoran.pdf",
+      "sourceSha256": "c4e15a4eff9176d26a0f8085146840780eec203e13d588a557508de0db2b70ca",
+      "alsoChecked": [
+        "https://www.oldquayinndevoran.co.uk/"
+      ]
+    },
+    {
+      "id": "local-ac94e16279424c",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw02-truro-town-circular-walk.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw02-truro-town-circular-walk.pdf",
+      "sourceSha256": "f3e54a8d94739547c96a4a54baeebce05ab7e60c7fc3ab1188280897b0ca07fc",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-a653a80eeed7f1",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw04-trefusis-headland.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw04-trefusis-headland.pdf",
+      "sourceSha256": "ededbc27a548b3898b89ba812f88ff1a8d7e0a01b33403819a520432151fa54e",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-b46b2d4e624dda",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw05-mylor-creek-to-restronguet-creek.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw05-mylor-creek-to-restronguet-creek.pdf",
+      "sourceSha256": "aa2e091cd838557c0cdc45890a80539d43ac5b457c5367f58e4e57e659f0d961",
+      "alsoChecked": [
+        "https://www.pandorainn.com/visit/"
+      ]
+    },
+    {
+      "id": "local-19d6a819f68cdc",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw08-pendennis-headland.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw08-pendennis-headland.pdf",
+      "sourceSha256": "7f6ff8c1776a17b945e656a977a0d28596446a19ec3395cc3711702bb5f71432",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-4a9e8e1a1914cd",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw09-mawnan-smith-circular.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw09-mawnan-smith-circular.pdf",
+      "sourceSha256": "cde7ef10b071cb35ffacb5e845f43621b7a206d64bc4a8b270e3b1f0ad317041",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-5de35865d630cc",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw10-falmouth-beaches.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw10-falmouth-beaches.pdf",
+      "sourceSha256": "d03bf1e88a5825270aef1203ddddb1511237f5b36fd763b4b54592f30698ad9f",
+      "alsoChecked": [
+        "https://www.falmouth.co.uk/explore/swanpool-beach/",
+        "https://www.gyllybeach.com/"
+      ]
+    },
+    {
+      "id": "local-5bc402bb4be41a",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw13-sloe-berry-stroll.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw13-sloe-berry-stroll.pdf",
+      "sourceSha256": "1702c2ad39a0eac75d04ae95b72c6a37e675352d8237c9b7f3843970cd324433",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-2c0fad74a9bc7f",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw14-penmere-to-falmouth-via-two-beaches.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw14-penmere-to-falmouth-via-two-beaches.pdf",
+      "sourceSha256": "164a8a1e5525515dffb8c81eb2dc13ded67de72af27562ad4bde37faa50dab22",
+      "alsoChecked": [
+        "https://www.falmouth.co.uk/explore/swanpool-beach/",
+        "https://www.gyllybeach.com/"
+      ]
+    },
+    {
+      "id": "local-d63d9d0fcc23b0",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw16-st-mawes-headland.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw16-st-mawes-headland.pdf",
+      "sourceSha256": "bc88f553f5ffd6d8461552c53887632b5c5f9ed909bfcdf0527bb57dc40f2396",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-f5be1115cf3cd8",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw17-st-mawes-to-st-just-in-roseland.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw17-st-mawes-to-st-just-in-roseland.pdf",
+      "sourceSha256": "233d52c49893dbe89ed8bc5a157e9468724eabc544cf9bc23a2a6ec4c564c88d",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-88aa1a2db788f2",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw19-great-and-little-molunan.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw19-great-and-little-molunan.pdf",
+      "sourceSha256": "5b03b3a4597a42d1e55b99d1037838fd926bd9e133d50a5493b5030be0158f3d",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-807ddca2208d0d",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw22-veryan-circular.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw22-veryan-circular.pdf",
+      "sourceSha256": "1170cc2050078d81a8c03ceec68a5733401006d6b682b367a40a8e7e5cdfc89b",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-e40af743667dce",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw24-mylor-and-penryn-circular.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw24-mylor-and-penryn-circular.pdf",
+      "sourceSha256": "b2979e7a330a35633fc609683c9cdce62a8ce76c97721d62a5cbac406112cfe7",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-2a3b52698dc53b",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw25-woodland-walk-trelissick.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw25-woodland-walk-trelissick.pdf",
+      "sourceSha256": "706252fbc25278177d04db56ff023c5d3a17999a29986557e30c2f694bc0e0ba",
+      "alsoChecked": []
+    },
+    {
+      "id": "local-472bda11c828f8",
+      "guide": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw26-fal-river-walk.pdf",
+      "coordinateSource": "https://www.walkitcornwall.co.uk/wp-content/uploads/2022/10/sgw26-fal-river-walk.pdf",
+      "sourceSha256": "aa68f915669fe7bd51ed3d3e4787cb29e76e0833baea0e2113c92dcdff6c9eae",
+      "alsoChecked": []
     }
   ],
   "reviewNotes": [
@@ -391,6 +513,7 @@
     "Calstock guide 3 gives both 6 and 7 miles. Guide 8 gives conflicting station coordinates. Both were left out. Guide 6 uses the society’s corroborating grid for Cotehele Quay from guide 4, which agrees with the latitude and longitude printed in guide 6.",
     "The six short Bodmin Moor book entries have a parish location from OS Open Names via Postcodes.io. The listing supplies the mileage and walk number. It does not supply a trailhead or a route shape.",
     "The 60-mile Copper Trail uses the approximate start locality of Minions and is indexed once for its full length.",
-    "Exmoor updates were checked at https://devmts.org.uk/weq/updates.htm. The selection omits the affected Withypool routes 42, 44 and 58."
+    "Exmoor updates were checked at https://devmts.org.uk/weq/updates.htm. The selection omits the affected Withypool routes 42, 44 and 58.",
+    "The walkitcornwall PDFs supply six-figure starts in the SW grid square. Mileage uses the published miles field. Multi-option guides with no single distance and walks relying on the Porthbeor beach descent were excluded."
   ]
 }

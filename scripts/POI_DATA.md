@@ -93,3 +93,7 @@ node tests/route-services.cjs
 ```
 
 The checks include geometry gaps, crossing rivers, representative source categories, publisher start coordinates, unnamed place display, correct provenance URLs and proof that a successful bundled lookup makes no Overpass request. Real integration on the 12 December snapshot found 117 records within 150 m of Barnstaple Heritage Trail; that is a source-proximity result, not a claim that every stop is open or accessible from the path.
+
+## Searchable stops
+
+Run `node scripts/build_stop_index.cjs` after changing bundled POIs or mapped routes. It projects source coordinates onto each actual polyline segment within 150 m. A middle-third match requires a single line with measured length within 10% of the published distance and no explicit incomplete flag. Out-and-back ideas include the return. Disconnected parts supply proximity only. Each category file stores a representative venue per walk, preferring a middle-third match. The phone downloads a category when selected. A named café, coffee or tea-room business is distinguished from broad restaurant/canteen registrations. Missing matches do not establish absence. Guide-only places can be displayed without assigning them a distance along the route.
