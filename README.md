@@ -26,6 +26,10 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
 
+## Version 0.7.2
+
+The destination search stays empty while the saved postcode supplies nearby results. Enter and search another destination to override the feed temporarily. Clearing the destination restores the saved area. The saved postcode remains in Settings.
+
 ## Version 0.7.0
 
 Save a full UK postcode and preferred radius in Settings. The main feed automatically opens nearby, nearest first. Reset returns to the saved area. Search another town, use current location, or choose Explore whole UK for nationwide browsing. The walkthrough explains postcode setup in Settings. It contains no postcode form. Postcode coordinates stay on this device after validation with Postcodes.io. Without an area, the feed prompts for one. No extra catalogue records were added in this release.
