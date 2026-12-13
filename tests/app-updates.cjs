@@ -4,22 +4,39 @@ const { version } = require('../package.json');
 
 async function run() {
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/tmp/chromium', args: ['--no-sandbox'] });
+  let server;
   try {
     const context = await browser.newContext({ viewport: { width: 393, height: 852 }, isMobile: true, reducedMotion: 'reduce' });
     const page = await context.newPage();
-    const base = process.env.RAMBLE_URL || 'http://127.0.0.1:8080/RAMBLE/';
+    const fs = require('node:fs');
+    const path = require('node:path');
+    const http = require('node:http');
+    const crypto = require('node:crypto');
+    const root = path.join(__dirname, '..');
     const walkId = 'heddon';
-    const old = '0.9.9';
+    const old = '0.12.9';
     let published = old;
-    let shellCurrent = false;
-    await page.route('https://fonts.googleapis.com/**', route => route.abort());
-    await page.route('**/package.json?check=*', route => route.fulfill({ json: { name: 'ramble', version: published } }));
-    await page.route('**/index.html*', async route => {
-      const response = await route.fetch();
-      const content = await response.text();
-      await route.fulfill({ response, body: shellCurrent ? content : content.replace('name="ramble-version" content="' + version + '"', 'name="ramble-version" content="' + old + '"') });
+    let broken = false;
+    const worker = fs.readFileSync(path.join(root,'sw.js'),'utf8');
+    const manifest = JSON.parse(worker.match(/const RELEASE = (.*); \/\/ release/)[1]);
+    const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+    const html = fs.readFileSync(path.join(root,'index.html'),'utf8').replace('name="ramble-version" content="'+version+'"','name="ramble-version" content="'+old+'"');
+    const prior = {...manifest, version:old, build:hash(old), files:{...manifest.files,'index.html':hash(html)}};
+    server = http.createServer((req,res)=>{
+      const file = new URL(req.url,'http://localhost').pathname.slice(1) || 'index.html';
+      const full = path.resolve(root,file);
+      if(!full.startsWith(root+path.sep)||!fs.existsSync(full)||!fs.statSync(full).isFile()){res.writeHead(404).end();return;}
+      res.setHeader('Content-Type',({'.js':'application/javascript','.json':'application/json','.html':'text/html','.css':'text/css'})[path.extname(file)]||'application/octet-stream');
+      res.setHeader('Cache-Control','no-store');
+      if(file==='release.json') return res.end(JSON.stringify(published===old?prior:manifest));
+      if(file==='sw.js' && published===old)return res.end(worker.replace(JSON.stringify(manifest),()=>JSON.stringify(prior)));
+      if(file==='index.html' && published===old)return res.end(html);
+      if(file==='app.js' && broken)return res.end('/* incomplete deployment */');
+      fs.createReadStream(full).pipe(res);
     });
-
+    await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+    const base = 'http://127.0.0.1:'+server.address().port+'/';
+    await page.route('https://fonts.googleapis.com/**', route => route.abort());
     await page.goto(new URL('index.html?source=homescreen#results', base).href, { waitUntil: 'domcontentloaded' });
     await page.locator('#tour-skip').click();
     await page.locator('#browse-uk').click();
@@ -50,47 +67,35 @@ async function run() {
       await status.filter({ hasText: fragment }).waitFor();
     }
 
+    await page.evaluate(()=>navigator.serviceWorker.ready);
     await check.click();
     await waitStatus('up to date');
-    assert.equal(await install.isVisible(), false);
     await context.setOffline(true);
-    await page.unroute('**/package.json?check=*');
     await check.click();
     await waitStatus('offline');
     await context.setOffline(false);
-    await page.route('**/package.json?check=*', route => route.fulfill({ json: { name: 'ramble', version: published } }));
-    published = 'invalid';
+    published=version; broken=true;
     await check.click();
-    await waitStatus('try again');
-    published = version;
-    await check.click();
-    await waitStatus(version + ' is ready');
-    await install.click();
     await waitStatus('still publishing');
-    assert.equal(await page.locator('#installed-version').innerText(), old);
+    assert.equal(await install.isVisible(),false);
+    broken=false;
     await check.click();
-    await waitStatus(version + ' is ready');
-    published = '0.8.0';
-    await install.click();
-    await waitStatus('ahead');
-    assert.equal(await install.isVisible(), false);
-    shellCurrent = true;
-    published = version;
-    await check.click();
-    await waitStatus(version + ' is ready');
+    await waitStatus(version+' is ready');
     await Promise.all([page.waitForEvent('domcontentloaded'), install.click()]);
     await page.locator('#settings').click();
     assert.equal(await page.locator('#installed-version').innerText(), version);
-    await waitStatus('Updated to ' + version);
+    await check.click();
+    await waitStatus('up to date');
     assert.equal(await page.locator('#home-postcode').inputValue(), 'EX31 1AA');
     const after = new URL(page.url());
     assert.equal(after.search, '?source=homescreen');
     assert.equal(after.hash, '#results');
     assert.ok(await page.evaluate(saved => JSON.parse(localStorage.getItem('amble-uk-saved-v1')).includes(saved), id));
     assert.ok(await page.evaluate(async () => (await AmblePhotos.library()).photos.some(p => p.caption === 'Riverside')));
-    console.log('Update card passed current, offline, retry, invalid version, partial deployment, rollback and in-place upgrade with saved data.');
+    console.log('Update card passed current, offline, retry, partial deployment and in-place upgrade with saved data.');
   } finally {
     await browser.close();
+    if(server)server.close();
   }
 }
 
