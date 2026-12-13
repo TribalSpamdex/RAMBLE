@@ -6,7 +6,7 @@
   ['Your area','Start close to home','Open Settings and save your postcode for nearby walks, nearest first. Search another town to explore away. Tap Today’s weather for the area forecast.','⌖'],
   ['Your route','Choose the kind of walk','Try Local guides for parish walks and guidebooks, or Ramble ideas for suggested routes. Open a walk for its map, directions and seven-day forecast where available.','☀'],
   ['Along the way','Plan a coffee stop','In Filters, open Coffee & other stops. Choose a café, pub or picnic spot, then Anywhere or Near halfway. Open the walk to see the recorded stop.','↝'],
-  ['Your walks','Save a walk and add a photo','Tap the bookmark to save a walk. Your latest photo becomes its cover on this device. Check for updates or back up bookmarks in Settings.','♡']
+  ['Your walks','Your walk history','Log each outing in Completed. Your latest photo becomes its cover. Share the app or check for updates in Settings.','♡']
  ];
  const $=id=>document.getElementById(id);
  function render(){const s=steps[index];$('tour-step').textContent='STEP '+(index+1)+' OF '+steps.length;$('tour-kicker').textContent=s[0];$('tour-title').textContent=s[1];$('tour-text').textContent=s[2];$('tour-symbol').textContent=s[3];$('tour-back').disabled=index===0;$('tour-next').textContent=index===steps.length-1?'Start exploring':'Next →';$('tour-progress').innerHTML=steps.map((_,i)=>'<span class="'+(i===index?'active':'')+'"></span>').join('');}
