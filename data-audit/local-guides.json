@@ -1,0 +1,396 @@
+{
+  "checked": "2026-12-13",
+  "sources": [
+    {
+      "id": "local-627e7737a4b18f",
+      "guide": "https://devmts.org.uk/weq/30.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/30.pdf",
+      "sourceSha256": "6b3b9f2ba5ca15c81e6fb3fe45f08d72133edcb754796dcec98a1c438c60b76f"
+    },
+    {
+      "id": "local-c7ec870bcaea4d",
+      "guide": "https://devmts.org.uk/weq/31.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/31.pdf",
+      "sourceSha256": "0118a1fb99da5064b89d6aedc1ba26df135f1d524fb2bd8c6bc47543ada9ae34"
+    },
+    {
+      "id": "local-c36916e7485bd9",
+      "guide": "https://devmts.org.uk/weq/32.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/32.pdf",
+      "sourceSha256": "49ebdeea4d14fc1ea846f68c8f1e25e0ed2452a8f007c2965de442f2e875d2f0"
+    },
+    {
+      "id": "local-492203075639cc",
+      "guide": "https://devmts.org.uk/weq/33.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/33.pdf",
+      "sourceSha256": "f582bc0bc2e3862cb7f79573e23afd33ebba26b1d92ca2db8d98a51db102e639"
+    },
+    {
+      "id": "local-5401ac49d21a9e",
+      "guide": "https://devmts.org.uk/weq/34.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/34.pdf",
+      "sourceSha256": "31eaca8fe0b34280ebcb29d74c5b99dac5d6b2192d1f23a8e147e1162dd53b65"
+    },
+    {
+      "id": "local-7461228eaad5b4",
+      "guide": "https://devmts.org.uk/weq/35.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/35.pdf",
+      "sourceSha256": "a3b9fee6f42facedea882cf04bbd4232f0bd9992b54317c6337576120facbf04"
+    },
+    {
+      "id": "local-b2a0750a22af63",
+      "guide": "https://devmts.org.uk/weq/36.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/36.pdf",
+      "sourceSha256": "341e48b06fef792d37d97bcddf4745eb59d1704de7a86ec9beb7655fe87f48c3"
+    },
+    {
+      "id": "local-2728c5cc8a5b6d",
+      "guide": "https://devmts.org.uk/weq/37.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/37.pdf",
+      "sourceSha256": "843986ecaa5192223fa3186bd70de704fb855414d1ff6c1a19847e2a389a5786"
+    },
+    {
+      "id": "local-b4c6a9f0ae9ee9",
+      "guide": "https://devmts.org.uk/weq/39.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/39.pdf",
+      "sourceSha256": "ff9d4d37b4a0865868bcbd9cbb587d376383b8d49c0938cf20ab5852b7b5cfe3"
+    },
+    {
+      "id": "local-fa6b57f942941a",
+      "guide": "https://devmts.org.uk/weq/40.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/40.pdf",
+      "sourceSha256": "ccd6ce035588ffd65d965c6e9a8dabc4a7d95d9aa5dad316420d8c65a89860c4"
+    },
+    {
+      "id": "local-a77010059aa0e2",
+      "guide": "https://devmts.org.uk/weq/41.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/41.pdf",
+      "sourceSha256": "39839a7eab8c50edb5903e2f04277be1263601fd7e455f801b04bc3268773007"
+    },
+    {
+      "id": "local-f39f80807ca256",
+      "guide": "https://devmts.org.uk/weq/46.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/46.pdf",
+      "sourceSha256": "595db90a4ecc975446cd95ce999d6aa279d980594374b4db97a46bfa1572f8d2"
+    },
+    {
+      "id": "local-e3af1c6c8c0f13",
+      "guide": "https://devmts.org.uk/weq/aw1.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/aw1.pdf",
+      "sourceSha256": "a934488877b2e799a105ebac509affcdb3642a6760efbdb54363e2d437ee6373"
+    },
+    {
+      "id": "local-1e23a11aaf18be",
+      "guide": "https://devmts.org.uk/weq/aw3.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/aw3.pdf",
+      "sourceSha256": "f9f4b404276e1218abf8f7faa645c731a50dc826339e51ec01f43d0dca623ae0"
+    },
+    {
+      "id": "local-8bd9aac5d306b9",
+      "guide": "https://devmts.org.uk/weq/aw7.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/aw7.pdf",
+      "sourceSha256": "80b7ddc736525f71c94f839f449835eefd6adc7df4a61a95edef31d8634b7c0f"
+    },
+    {
+      "id": "local-9ee9143d28ebb6",
+      "guide": "https://devmts.org.uk/weq/aw8.pdf",
+      "coordinateSource": "https://devmts.org.uk/weq/aw8.pdf",
+      "sourceSha256": "2c3af022424fa3c4544f67915eb325b8c72b1d082f6a4779fce5d90ad306ee3d"
+    },
+    {
+      "id": "local-c063639fa7e5d1",
+      "guide": "https://chawleighparishcouncil.org/wp-content/uploads/2022/04/Walk-1.pdf",
+      "coordinateSource": "https://api.postcodes.io/postcodes/EX187HJ",
+      "sourceSha256": "cdb4aa08e3a3b8ede67e9dd74f4fc72415d97bb77a7b1d9bcfa0a1c8febc6010",
+      "alsoChecked": [
+        "https://chawleighparishcouncil.org/chawleigh-parish-walks/"
+      ]
+    },
+    {
+      "id": "local-fbcb7446c54f1c",
+      "guide": "https://chawleighparishcouncil.org/wp-content/uploads/2022/04/Walk-2.pdf",
+      "coordinateSource": "https://api.postcodes.io/postcodes/EX187HJ",
+      "sourceSha256": "c27a7d118016c14bf8e2d2a540242dbe220ef34c1879de432ac7f1d86829fc3e",
+      "alsoChecked": [
+        "https://chawleighparishcouncil.org/chawleigh-parish-walks/"
+      ]
+    },
+    {
+      "id": "local-53b5305fd68582",
+      "guide": "https://chawleighparishcouncil.org/wp-content/uploads/2022/04/Walk-3.pdf",
+      "coordinateSource": "https://api.postcodes.io/postcodes/EX187HJ",
+      "sourceSha256": "d0ba633273ce1a51585497258248a98e2b7e0e045f22a5dc2a9ffe936ae25ff0",
+      "alsoChecked": [
+        "https://chawleighparishcouncil.org/chawleigh-parish-walks/"
+      ]
+    },
+    {
+      "id": "local-fb06a93ecb93f1",
+      "guide": "https://chawleighparishcouncil.org/wp-content/uploads/2022/05/Walk-4.pdf",
+      "coordinateSource": "https://www.forestryengland.uk/hilltown-eggesford",
+      "sourceSha256": "61d9abd1d7854f27b800f96ec778464f94bff38dfbe659191931d60fa8e30fc4",
+      "alsoChecked": [
+        "https://chawleighparishcouncil.org/chawleigh-parish-walks/"
+      ]
+    },
+    {
+      "id": "local-7fe07eb1c31a33",
+      "guide": "https://chawleighparishcouncil.org/wp-content/uploads/2022/05/Walk5.pdf",
+      "coordinateSource": "https://api.postcodes.io/postcodes/EX187HJ",
+      "sourceSha256": "733218f7a78d178d83ada7898a9aa769619e3547c96b4b61eb3e3218e3b1dd0d",
+      "alsoChecked": [
+        "https://chawleighparishcouncil.org/chawleigh-parish-walks/"
+      ]
+    },
+    {
+      "id": "local-b32177b405b585",
+      "guide": "https://www.pinns.co.uk/devon/pdf/best-chulmleigh-walks.pdf#page=3",
+      "coordinateSource": "https://api.postcodes.io/places?q=Chulmleigh",
+      "sourceSha256": "fb91be62b071dcc70b4e9518801ba31e7ebe2a591f1770168bc5b802e7ceb477"
+    },
+    {
+      "id": "local-5f2634eb86f09a",
+      "guide": "https://www.pinns.co.uk/devon/pdf/best-chulmleigh-walks.pdf#page=4",
+      "coordinateSource": "https://api.postcodes.io/places?q=Chulmleigh",
+      "sourceSha256": "fb91be62b071dcc70b4e9518801ba31e7ebe2a591f1770168bc5b802e7ceb477"
+    },
+    {
+      "id": "local-5175dc612f4096",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-boscaswell-to-pendeen-watch/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-boscaswell-to-pendeen-watch/",
+      "sourceSha256": "d12feb61235350492c6e7afccc463c7237d08bedb9c76f97499085199ac665e4"
+    },
+    {
+      "id": "local-bd65d7c83de47b",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-bosigran-bosporthennis-and-carn-galva/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-bosigran-bosporthennis-and-carn-galva/",
+      "sourceSha256": "148c4d3322980d1fccc614f0610caab03feee64d4e383da281b6a1648b5843db"
+    },
+    {
+      "id": "local-edf85d2f5a04b0",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-chapel-carn-brea-bartinney-and-caer-bran/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-chapel-carn-brea-bartinney-and-caer-bran/",
+      "sourceSha256": "e6367167ca9b6f117219964cfab530d25d21a914e8f83537e19de8de55e0dae4"
+    },
+    {
+      "id": "local-37589e217e0c0c",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-madron-chapel-and-trengwainton-carn/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-madron-chapel-and-trengwainton-carn/",
+      "sourceSha256": "85cbe064ee6cdb08c0d6cc362f2e08e7775f28e7a2c27f1e5e43dcfcf66ebd7c"
+    },
+    {
+      "id": "local-af8d415d242476",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-men-an-tol-circular/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-men-an-tol-circular/",
+      "sourceSha256": "0f278b6868b81a8e3b55e34bbc59e4f038091bb20af556c5163d02f63994db40"
+    },
+    {
+      "id": "local-1a3a814103b13c",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-morvah-tregaminion-and-chypraze/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-morvah-tregaminion-and-chypraze/",
+      "sourceSha256": "c8d931a9e620e70173dc3c8dc260c819de17fc2731bc7a75257c7e69e2cd73c5"
+    },
+    {
+      "id": "local-1cc5bee29da862",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-mulfra-and-bodrifty/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-mulfra-and-bodrifty/",
+      "sourceSha256": "12f8b0b24f394fb3252b347f6de3afedea69f5344770b53a15f3a5d461f1977d"
+    },
+    {
+      "id": "local-6d7c14c2876e1f",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-rosemergy-and-porthmeor/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-rosemergy-and-porthmeor/",
+      "sourceSha256": "25ac1b646eee3136bd9df09f6f9e02a70c1bb18dc3ba0d9864937b08542d8196"
+    },
+    {
+      "id": "local-69488fb77f8885",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-sancreed-to-goldherring-and-boscawen-un/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-sancreed-to-goldherring-and-boscawen-un/",
+      "sourceSha256": "f348238c1cdfe761a3e7cc64c1c3c627dcf72d2f316d036a17a24fd2e611ffb0"
+    },
+    {
+      "id": "local-25f2cf8cacd962",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-st-just-to-tregeseal-carn-kenidjack/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-st-just-to-tregeseal-carn-kenidjack/",
+      "sourceSha256": "2f31c857d954e0541321cbc7ac7c8c293f1057d2b6c1367575786dee17f50829"
+    },
+    {
+      "id": "local-6019ba314cbe8e",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-st-levan-and-treen/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-st-levan-and-treen/",
+      "sourceSha256": "bafc3374503ec9a3bf5d3f18480354561c868153a0f81dba63e5f5d4b9e80e20"
+    },
+    {
+      "id": "local-9761c173eb87db",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-woon-gumpus-and-chun-castle/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-woon-gumpus-and-chun-castle/",
+      "sourceSha256": "99af342d431af00a4c25ac79eea6cc892fd1a4141ee7ce7324ce4aa1f06e55fc"
+    },
+    {
+      "id": "local-458278f7219359",
+      "guide": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-zennor-sperris-and-trendrine/",
+      "coordinateSource": "https://www.penwithlandscape.org.uk/trails-and-ancient-sites/trail-guide-zennor-sperris-and-trendrine/",
+      "sourceSha256": "2fdb8ad4f69d02d66cf05fde096b5a4261feab198897824f00e3214d7abf621e"
+    },
+    {
+      "id": "local-d898a55ca5f25d",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Up%20the%20Down%20and%20Back%201V1.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Up%20the%20Down%20and%20Back%201V1.pdf",
+      "sourceSha256": "e381b427b5b676ede5b15aabbb8bb40aec327032f295fc869e47a9c4c6f98119"
+    },
+    {
+      "id": "local-2465ac592c6f5d",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide2V4.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide2V4.pdf",
+      "sourceSha256": "3c74bb59d0de7130f4aed9c39dec8f61247f170d932a2a0fb7a9e7159f05a4ba"
+    },
+    {
+      "id": "local-d1e67bc4eb41a3",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/MapGuide4V6.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/MapGuide4V6.pdf",
+      "sourceSha256": "a0de838b1cf84e951721f6fc96e5ba1b25a64aa0f28d7aea887309d5c21405cc"
+    },
+    {
+      "id": "local-4d05cd2e281b8a",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide5V5.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide5V5.pdf",
+      "sourceSha256": "34f082235337efdbe828349f19c2c0ffd51b4b2bb66147284839e915dba1d228"
+    },
+    {
+      "id": "local-2bded48cdcffd4",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Cotehele%20Quay%20Metherell%206V3.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/MapGuide4V6.pdf",
+      "sourceSha256": "d085ef6a662c651ec1f9bfd381305298c08791dcf78358aecc0cd9649f9e74fa"
+    },
+    {
+      "id": "local-d22a9428b3fad8",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Okeltor%20Calstock%20Riverside%207V5.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Okeltor%20Calstock%20Riverside%207V5.pdf",
+      "sourceSha256": "183ffce7d976fdbfa723e81b79f519522198c34bcdba620a6e4be6bb66d8376b"
+    },
+    {
+      "id": "local-7d31f22d3b23d4",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Tamar%20Valley%20West%209V4.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide%20Tamar%20Valley%20West%209V4.pdf",
+      "sourceSha256": "299c9c353e62543cdeb4dffb46d7fcc1484bb9528d252638111ffccf640b8674"
+    },
+    {
+      "id": "local-a68a7df09e05db",
+      "guide": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide10_1.pdf",
+      "coordinateSource": "https://calstockfootpathsoc.org.uk/gallery/WalkGuide10_1.pdf",
+      "sourceSha256": "d9b92cb22f92fe020375b75b55092302daa6b17a26187212ffa91ed9ad39035f"
+    },
+    {
+      "id": "local-8cb5c8e7126af3",
+      "guide": "https://www.visitbude.info/walks-guides/bude-canal-marshes-circular/",
+      "coordinateSource": "https://api.postcodes.io/postcodes/EX238LE",
+      "sourceSha256": "22aaef693bf2e9b1738321ac5cdab9353c7f81550456ae59da7e89777d8aa4ab"
+    },
+    {
+      "id": "local-235bd4341bc02f",
+      "guide": "https://www.visitbude.info/walks-guides/bude-canal-and-coast-path-circular-walk/",
+      "coordinateSource": "https://api.postcodes.io/postcodes/EX238LE",
+      "sourceSha256": "638feb14e9aa9c93c6dd364e70322afa84b6137736d0f23b90f7d87d8d787b13"
+    },
+    {
+      "id": "local-f4f059d6b5bc62",
+      "guide": "https://www.cornwallwildlifetrust.org.uk/sites/default/files/2018-11/helman_tor_nature_resrve_wilderness_trail_0.pdf",
+      "coordinateSource": "https://www.cornwallwildlifetrust.org.uk/sites/default/files/2018-11/helman_tor_nature_resrve_wilderness_trail_0.pdf",
+      "sourceSha256": "1590335401da77c1afb9255fa6893d7d526fc09f3df23ea6f589b27fe3f6e619",
+      "alsoChecked": [
+        "https://www.cornwallwildlifetrust.org.uk/wilderness-trail"
+      ]
+    },
+    {
+      "id": "local-5c88a79d3cceb5",
+      "guide": "https://stneot.org.uk/walks-in-st-neot/",
+      "coordinateSource": "https://api.postcodes.io/places?q=St%20Neot&limit=50"
+    },
+    {
+      "id": "local-f7caec580c764e",
+      "guide": "https://stneot.org.uk/walks-in-st-neot/",
+      "coordinateSource": "https://api.postcodes.io/places?q=St%20Neot&limit=50"
+    },
+    {
+      "id": "local-12216553f73f9e",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=St%20Breward&limit=50"
+    },
+    {
+      "id": "local-eb16c69df24df6",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=St%20Clether&limit=50"
+    },
+    {
+      "id": "local-e27949470568b7",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=St%20Neot&limit=50"
+    },
+    {
+      "id": "local-19a98c528dcdb1",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=Blisland&limit=50"
+    },
+    {
+      "id": "local-6c75b405c7226e",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=St%20Cleer&limit=50"
+    },
+    {
+      "id": "local-b465abc1e38585",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=North%20Hill&limit=50"
+    },
+    {
+      "id": "local-b4408ecaa108bb",
+      "guide": "https://www.thematic-trails.org/cornwall-south-bodmin.htm",
+      "coordinateSource": "https://api.postcodes.io/places?q=Minions",
+      "alsoChecked": [
+        "https://south-hill.co.uk/the-copper-trail/",
+        "https://kresenkernow.org/SOAP/detail/590233/"
+      ]
+    },
+    {
+      "id": "local-f01969776ae7e7",
+      "guide": "https://www.visitblaenavon.co.uk/assets/documents/walk-and-explore/Walks-Carn-y-Gorfydd.pdf",
+      "coordinateSource": "https://www.visitblaenavon.co.uk/assets/documents/walk-and-explore/Walks-Carn-y-Gorfydd.pdf",
+      "sourceSha256": "0c2af7df7a4967ebcecf875e80bd32eb6bfba45c05824bdead84abdbe41d0aa3"
+    },
+    {
+      "id": "local-85b7ef69b8c0fe",
+      "guide": "https://www.visitblaenavon.co.uk/assets/documents/walk-and-explore/Walks-Goytre-Wharf-to-Blaenavon-Landscape.pdf",
+      "coordinateSource": "https://www.visitblaenavon.co.uk/assets/documents/walk-and-explore/Walks-Goytre-Wharf-to-Blaenavon-Landscape.pdf",
+      "sourceSha256": "8135753078c034a43897168d7096d06e7b85f7a1afbf6a80146a6b8c53dc35d7",
+      "alsoChecked": [
+        "https://www.visitblaenavon.co.uk/en/walk-and-explore/walk-routes-energetic"
+      ]
+    },
+    {
+      "id": "local-ba601307d9f661",
+      "guide": "https://www.visitblaenavon.co.uk/en/blaenavon-digital-passport/trails/hidden-landscapes-of-forgeside-trail/introduction",
+      "coordinateSource": "https://api.postcodes.io/postcodes/NP49AE",
+      "sourceSha256": "982ecb93994cac5ba76dfcfcd9a0317ed97256b20f42ec4d788b80857856989b",
+      "alsoChecked": [
+        "https://www.visitblaenavon.co.uk/en/visit-blaenavon/explore-blaenavon/trails"
+      ]
+    },
+    {
+      "id": "local-f1638f1dfbc60b",
+      "guide": "https://www.scotborders.gov.uk/downloads/file/2382/crailing-eckford-and-nisbet-jubilee-path",
+      "coordinateSource": "https://api.postcodes.io/postcodes/TD58LG",
+      "sourceSha256": "fa25cb83f6ffe5cff063a33b4052e93408f76e0539d5053f0721eabf0dc717f4",
+      "alsoChecked": [
+        "https://eckfordvillagehall.co.uk/location/"
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The Ring of Gullion Ballykeel Loop was already present (aof-ni-1013).",
+    "The 1.8-mile Chulmleigh school trail already has a catalogue record (aof-sw-1204). The two longer Chulmleigh walks come from pages 3 and 4 of the booklet.",
+    "The Yarnscombe parish archive gives durations only. It has been left out of the mileage directory.",
+    "Calstock guide 3 gives both 6 and 7 miles. Guide 8 gives conflicting station coordinates. Both were left out. Guide 6 uses the society’s corroborating grid for Cotehele Quay from guide 4, which agrees with the latitude and longitude printed in guide 6.",
+    "The six short Bodmin Moor book entries have a parish location from OS Open Names via Postcodes.io. The listing supplies the mileage and walk number. It does not supply a trailhead or a route shape.",
+    "The 60-mile Copper Trail uses the approximate start locality of Minions and is indexed once for its full length.",
+    "Exmoor updates were checked at https://devmts.org.uk/weq/updates.htm. The selection omits the affected Withypool routes 42, 44 and 58."
+  ]
+}

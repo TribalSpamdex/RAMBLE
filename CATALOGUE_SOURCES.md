@@ -1,3 +1,11 @@
+# Local walking guides · version 0.9.0
+
+The curated records in `data/local-guides.json` include 33 Cornish walks and 27 walks elsewhere, with 22 new results within 25 miles of central Barnstaple. Each record retains its source link, walking distance, location source and an original description. See `data-audit/local-guides.json` for source checks and decisions on potential duplicates or conflicting facts.
+
+Cornish sources include Penwith Landscape Partnership, Calstock Footpath Society, Cornwall Wildlife Trust, St Neot village, Visit Bude and Mark Camp’s walking books. Other sources include Chawleigh Parish Council, Pinns UK, Stan Lester’s Exmoor guides, the Blaenavon World Heritage Site and Crailing, Eckford and Nisbet Community Council.
+
+Grid references are converted at their recorded precision. Place and postcode centres are used for approximate area searches. For the Bodmin Moor pocket guide the named parish is the only available location. Book details give access to publication information. Maps, directions and photographs remain with their authors.
+
 # Published route additions · 13 December 2026
 
 This release adds 21 published walks and makes seven previously unlocated entries searchable nearby. It also refines approximate starting areas and adds published start grid references to several mapped walks. The updated total is 5,910 published walks, of which 4,593 have recorded coordinates, plus 23,766 suggested walks.

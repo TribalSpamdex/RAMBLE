@@ -99,3 +99,10 @@ The source page checksums and review decisions are in
 data-audit/published-walks.json. Editorial instructions, photographs and
 copyrighted trail maps are not included. Visit the linked walking guide for
 the route directions, current access and admission arrangements.
+
+Local walking guides (v0.9.0)
+Selected factual distances, start information and references from community
+and specialist publications are credited per entry in data/local-guides.json.
+The authors retain rights in their guidebooks, text, maps and photographs.
+The app links to those publications. Postcode and place-centre attribution
+follows the Postcodes.io / ONS / OS Open Names source information above.

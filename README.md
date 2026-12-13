@@ -26,6 +26,10 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
 
+## Version 0.9.0
+
+Adds 60 locally documented walks, including 33 in Cornwall. Enable **Local guides** under **More filters** to see the selection for the active postcode or destination. The seven print-guide entries identify the book and show an approximate area. Online entries link to the original walking instructions.
+
 ## Version 0.8.1
 
 The maximum walk length is empty by default. Long trails passing through the searched area remain visible, including the 180-mile Tarka Trail around Barnstaple. Length and search radius are independent. Cards identify the full trail distance. Where a mapped long route passes nearby, the detail map links to its nearest route point in Google Maps. It does not promise parking or create an unverified shorter stage. Set an optional upper walk length to narrow the results.

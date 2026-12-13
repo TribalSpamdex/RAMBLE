@@ -54,7 +54,7 @@
  }
  function addPublished(base,supplement){
   if(!supplement||supplement.version!==1||!Array.isArray(supplement.routes)||!Array.isArray(supplement.locations))throw Error('Published walks unavailable');
-  const rows=base.routes.map(w=>({...w})),byId=new Map(rows.map(w=>[w.id,w]));
+  const rows=supplement.locations.length?base.routes.map(w=>({...w})):base.routes.slice(),byId=new Map(rows.map(w=>[w.id,w]));
   for(const update of supplement.locations){
    const w=byId.get(update.id);
    if(!w)throw Error('Unknown updated walk');
@@ -77,7 +77,7 @@
    publishedMapped:rows.filter(w=>!w.idea&&w.geometryFile).length,
    publishedLocated:rows.filter(w=>!w.idea&&Number.isFinite(w.lat)).length,
    total:rows.length};
-  return {routes:rows,meta:{...base.meta,paths,publishedSupplement:{added:supplement.routes.length,updated:supplement.locations.length}}};
+  return {routes:rows,meta:{...base.meta,paths,publishedSupplement:{added:(base.meta.publishedSupplement?.added||0)+supplement.routes.length,updated:(base.meta.publishedSupplement?.updated||0)+supplement.locations.length}}};
  }
  const api={merge,addPublished,describe,outline};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.RamblePaths=api;

@@ -37,3 +37,32 @@ const result=P.addPublished(base,extra);
   console.log('Passed 21 source-linked walks, unchanged legacy IDs, truthful missing geometry, grid precision, Google Maps links, 282 Barnstaple results and Calke/Croft/Woolacombe locations.');
  }finally{global.fetch=oldFetch;}
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+const local=require('../data/local-guides.json');
+const localAudit=require('../data-audit/local-guides.json');
+const catalogue=P.addPublished(result,local);
+assert.equal(catalogue.routes.length,29736);
+assert.equal(catalogue.meta.paths.published,5970);
+assert.equal(catalogue.meta.paths.publishedMapped,result.meta.paths.publishedMapped);
+assert.equal(catalogue.meta.paths.publishedLocated,4653);
+assert.equal(new Set(catalogue.routes.map(r=>r.id)).size,catalogue.routes.length);
+assert.equal(local.routes.filter(r=>r.area.includes('Cornwall')).length,33);
+for(const route of local.routes){
+ const evidence=localAudit.sources.find(row=>row.id===route.id);
+ assert.equal(evidence.guide,route.url);
+ assert.equal(evidence.coordinateSource,route.locationSourceUrl);
+ assert.ok(route.localGuide && route.source && new URL(route.url).protocol==='https:');
+ assert.ok(route.miles>=1 && Math.abs(route.km/1.609344-route.miles)<0.001);
+ if(route.book){
+  assert.equal(S.googleMapsLinks(route).preciseStart,false);
+  assert.match(S.googleMapsLinks(route).startURL,/\/maps\/search\//);
+ }else if(route.gridReference){
+  assert.ok(route.start && route.startCoordinates);
+  assert.equal(S.googleMapsLinks(route).preciseStart,true);
+ }
+}
+assert.equal(E.filter(catalogue.routes,{localOnly:true}).length,60);
+assert.equal(E.filter(catalogue.routes,{localOnly:true,keywords:'Bodmin Moor Mark Camp'}).length,7);
+assert.equal(E.filter(catalogue.routes,{localOnly:true,keywords:'Copper Trail',maxMiles:15}).length,0);
+assert.ok(E.filter(catalogue.routes,{localOnly:true,keywords:'Copper Trail'}).some(r=>r.miles===60));
+assert.ok(E.filter(catalogue.routes,{localOnly:true,keywords:'beehive'}).some(r=>r.name.includes('Bosporthennis')));

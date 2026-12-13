@@ -280,6 +280,7 @@
     return mapsURL('search',{query:point?(name?name+' ':'')+point[1]+','+point[0]:name||String(place||'')});
   }
   function googleMapsLinks(route) {
+    if(route?.book && asPoint(route))return {startURL:mapsURL('search',{query:route.lat+','+route.lon}),startLabel:'View guide area in Google Maps',preciseStart:false};
     if(route?.idea && asPoint(route))return {startURL:mapsURL('search',{query:route.lat+','+route.lon}),startLabel:'View start in Google Maps',preciseStart:false};
     const startText=typeof route?.start==='string'?route.start.trim():'';
     const explicitPoint=asPoint(route?.startCoordinates)||asPoint(route?.trailhead)||asPoint(route?.start);

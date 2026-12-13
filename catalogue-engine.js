@@ -16,7 +16,7 @@
   const folded = new WeakMap();
   function fold(value) { return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
   function text(route) {
-    if (!folded.has(route)) folded.set(route, fold([route.name, route.road, route.theme, ...(route.searchTags || []), route.summary, route.area, route.region, route.nation, route.start, route.finish, route.kind, route.type].filter(Boolean).join(' ')));
+    if (!folded.has(route)) folded.set(route, fold([route.name, route.road, route.theme, ...(route.searchTags || []), route.summary, route.area, route.region, route.nation, route.start, route.finish, route.kind, route.type, route.localGuide && route.source, route.book].filter(Boolean).join(' ')));
     return folded.get(route);
   }
   function miles(route) {
@@ -40,6 +40,7 @@
       if (opts.collection === 'ideas' && !route.idea || opts.collection === 'published' && route.idea) return false;
       const length = miles(route);
       if (length == null || length + 1e-9 < minimum || !(maximum >= minimum) || length - 1e-9 > maximum) return false;
+      if (opts.localOnly && !route.localGuide) return false;
       if (opts.mappedOnly && !hasGeometry(route)) return false;
       if (nation !== 'all' && nation && !(route.nations || [route.nation]).some(value => fold(value) === nation)) return false;
       if (shape !== 'all' && shape && fold(route.type || route.shape) !== shape) return false;
