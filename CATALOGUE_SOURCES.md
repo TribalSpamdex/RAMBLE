@@ -1,5 +1,22 @@
 # Fal and Roseland walking guides · version 0.10.0
 
+## Cornwall guide directory, 13 December 2026
+
+The Cornwall supplement adds 413 published walks. All exceed or meet the one-mile minimum. The source ledger in `data-audit/cornwall-guides.json` links every entry to its guide and records its checked source file checksum. The 39 location updates keep the original walk IDs. No additional generated walks or day stages are counted in this release.
+
+| Publisher | New entries | Location evidence |
+| --- | ---: | --- |
+| iWalk Cornwall | 291 | Individual publisher pages identify the walk start. The Atom feed supplies the title, distance and required link to the walk. |
+| West Cornwall Footpaths Preservation Society | 86 | Start of the society’s GPX track in the public Platinum Jubilee Walk Book. Links open the folder with the original guide. |
+| National Trust | 31 | Start grid reference or approximate getting-here point. Godolphin’s two conflicting start grids were excluded in favour of the estate point. |
+| Cornwall Council | 4 | Start grid on the council’s circular walks page. Perranporth to St Agnes is listed as a one-way walk. |
+| Tamar Valley National Landscape | 1 | Gunnislake Station grid and mileage in the Hingston Down leaflet. |
+
+iWalk Cornwall offers [an Atom feed for walk listings](https://www.iwalkcornwall.co.uk/embedding.html) and [publishes its linking terms](https://www.iwalkcornwall.co.uk/terms.html). Each entry retains the syndication link, including its tracking parameters. GPS guidance is a paid service from the publisher. See the [footpath society archive](https://www.tidelinepz.com/), [National Trust](https://www.nationaltrust.org.uk/visit/cornwall/walking), [Cornwall Council](https://www.cornwall.gov.uk/environment/countryside/circular-walks/) and [Tamar Valley National Landscape](https://www.tamarvalley-nl.org.uk/walk/the-tamar-valley-hingston-down/) for the other collections.
+
+Possible matches were held back using publisher URLs, names, proximity and distance. The society’s existing Penwith Landscape Partnership entries were excluded, and near-identical tracks were checked in both directions. The app links to original directions, photos and track files on the publishers’ sites.
+
+
 Sixteen walkitcornwall guides contribute published distances, starting grids and links to Paul Simmons’s original walking directions. The routes extend coverage around the Roseland, Helford River, Falmouth, Truro and the Fal Estuary. The ledger records the source PDF and checksum for each entry. Guide-listed stops retain a venue or local tourism source. They carry no estimated halfway position.
 
 # Local walking guides · version 0.9.0

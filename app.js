@@ -402,15 +402,16 @@ async function fetchCatalogue(url){
 async function init(){
  bind();bindAppUpdates();$('grid').innerHTML='<div class="loading-state"><span class="spinner"></span>Opening the walking directory…</div>';
  try{
-  const [base,extra,published,localGuides]=await Promise.all([
+  const [base,extra,published,localGuides,cornwallGuides]=await Promise.all([
    fetchCatalogue('data/catalogue.json'),
    fetchCatalogue('data/paths/index.json?v=0.6.0').catch(()=>null),
    fetchCatalogue('data/published-walks.json?v=0.8.0').catch(()=>null),
-   fetchCatalogue('data/local-guides.json?v=0.10.0').catch(()=>null)
+   fetchCatalogue('data/local-guides.json?v=0.10.0').catch(()=>null),
+   fetchCatalogue('data/cornwall-guides.json?v=0.12.0').catch(()=>null)
   ]);
   let data=base;
   try{data=RamblePaths.merge(base,extra);loadOutlines();}catch{$('paths-offline').hidden=false;}
-  for(const supplement of [published,localGuides]){
+  for(const supplement of [published,localGuides,cornwallGuides]){
    try{data=RamblePaths.addPublished(data,supplement);}catch{$('paths-offline').hidden=false;}
   }
   state.routes=data.routes;state.meta=data.meta;state.byId=new Map(state.routes.map(w=>[w.id,w]));for(const [alias,canonical] of Object.entries(state.meta.aliases||{})){const route=state.byId.get(canonical);if(route)state.byId.set(alias,route);}const aliases=state.meta.aliases||{};state.saved=new Set([...state.saved].map(id=>aliases[id]||id));try{localStorage.setItem(KEY,JSON.stringify([...state.saved]));}catch{}render();if(state.home)useHome();loadPhotoLibrary();const selected=new URLSearchParams(location.search).get('walk');if(selected&&state.byId.has(selected))openWalk(selected);else RambleTour.startIfNeeded();}

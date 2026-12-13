@@ -106,3 +106,12 @@ and specialist publications are credited per entry in data/local-guides.json.
 The authors retain rights in their guidebooks, text, maps and photographs.
 The app links to those publications. Postcode and place-centre attribution
 follows the Postcodes.io / ONS / OS Open Names source information above.
+
+
+CORNWALL GUIDE DIRECTORY
+The separately bundled data/cornwall-guides.json contains factual listings
+and links to iWalk Cornwall, West Cornwall Footpaths Preservation Society,
+National Trust, Cornwall Council and Tamar Valley National Landscape.
+Original guides and track files remain with their respective publishers.
+Source links and checked dates are in data-audit/cornwall-guides.json.
+iWalk Cornwall syndication details: https://www.iwalkcornwall.co.uk/embedding.html
