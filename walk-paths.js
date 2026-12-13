@@ -52,6 +52,33 @@
   }).join('');
   return '<div class="photo-placeholder outline"><svg viewBox="-5 -5 73 73" aria-hidden="true"><path d="'+d+'"/><circle cx="'+alphabet.indexOf(code[0])+'" cy="'+alphabet.indexOf(code[1])+'" r="2.1"/></svg></div>';
  }
- const api={merge,describe,outline};
+ function addPublished(base,supplement){
+  if(!supplement||supplement.version!==1||!Array.isArray(supplement.routes)||!Array.isArray(supplement.locations))throw Error('Published walks unavailable');
+  const rows=base.routes.map(w=>({...w})),byId=new Map(rows.map(w=>[w.id,w]));
+  for(const update of supplement.locations){
+   const w=byId.get(update.id);
+   if(!w)throw Error('Unknown updated walk');
+   if(w.geometryFile){
+    if(update.coordinateType==='publisher-start-grid'){
+     w.startCoordinates={lat:update.lat,lon:update.lon};
+     w.startSourceUrl=update.locationSourceUrl;
+     w.startPrecisionMetres=update.coordinatePrecisionMetres;
+    }
+    continue;
+   }
+   Object.assign(w,update);
+   if(update.coordinateType==='publisher-start-grid')w.startCoordinates={lat:update.lat,lon:update.lon};
+  }
+  for(const w of supplement.routes){
+   if(byId.has(w.id)||!Number.isFinite(w.miles)||w.miles<1||!Number.isFinite(w.lat)||!Number.isFinite(w.lon))throw Error('Invalid added walk');
+   rows.push({...w});byId.set(w.id,w);
+  }
+  const paths={...(base.meta.paths||{}),published:rows.filter(w=>!w.idea).length,
+   publishedMapped:rows.filter(w=>!w.idea&&w.geometryFile).length,
+   publishedLocated:rows.filter(w=>!w.idea&&Number.isFinite(w.lat)).length,
+   total:rows.length};
+  return {routes:rows,meta:{...base.meta,paths,publishedSupplement:{added:supplement.routes.length,updated:supplement.locations.length}}};
+ }
+ const api={merge,addPublished,describe,outline};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.RamblePaths=api;
 })(globalThis);

@@ -88,7 +88,9 @@
   }
   function startPoint(route) {
     if (route.idea) return { point: point(route), kind: 'suggested-start' };
+    if (point(route.startCoordinates)) return { point: point(route.startCoordinates), kind: 'start' };
     if (route.startArea) return { point: point(route.startArea), kind: 'approximate-start-locality' };
+    if(route.coordinateType==='publisher-location')return {point:point(route),kind:'approximate-start-locality'};
     const role = route.coordinateType || route.locationRole;
     if (role === 'approximate-start-locality') return { point: point(route), kind: role };
     if (point(route.startCoordinates)) return { point: point(route.startCoordinates), kind: 'start' };

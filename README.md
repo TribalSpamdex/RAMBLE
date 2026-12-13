@@ -26,6 +26,12 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
 
+## Version 0.8.0
+
+Adds 21 published walking routes from one to eight miles across coast, beaches, reservoirs, woodland, parkland and hills. Seven previously unlocated walks now appear in nearby search, with more precise starts supplied for additional entries. The catalogue now contains 5,910 published walks and 23,766 Ramble ideas. A 25-mile Barnstaple search with a 1–15 mile walk length returns 63 published walks and 219 ideas.
+
+The selected factual records in `data/published-walks.json` retain original guides and source checks. Their location is a publisher start grid reference where available, or the publisher's approximate getting-here coordinate. No new route lines were copied or inferred. See `data-audit/published-walks.json` and `scripts/import_published_walks.py`. Admission and parking charges can apply. Check the source before travelling.
+
 ## Version 0.7.2
 
 The destination search stays empty while the saved postcode supplies nearby results. Enter and search another destination to override the feed temporarily. Clearing the destination restores the saved area. The saved postcode remains in Settings.

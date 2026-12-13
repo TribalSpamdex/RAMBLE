@@ -1,3 +1,19 @@
+# Published route additions · 13 December 2026
+
+This release adds 21 published walks and makes seven previously unlocated entries searchable nearby. It also refines approximate starting areas and adds published start grid references to several mapped walks. The updated total is 5,910 published walks, of which 4,593 have recorded coordinates, plus 23,766 suggested walks.
+
+A reviewed selection of 50 National Trust walking pages supplies route names, distances, starting places and geographic facts. The included records cover one to eight miles. Existing publisher URLs and similar names/distances were checked before inclusion. Raw page prose, photographs, route maps and step-by-step instructions are omitted. The original walking guide is linked from every entry.
+
+`data/published-walks.json` is an additive supplement. Existing route IDs, mapped lines, aliases and saved photo associations remain intact. The app can load the original catalogue if the supplement is temporarily unavailable. A refresh control is displayed when extra records fail to load.
+
+The source audit records URL, retrieved page SHA-256, size, published mileage and any start grid reference. Grid coordinates are converted from OSGB36 to WGS84 at the source grid-cell centre with the existing Helmert transform. Precision remains one, ten or 100 metres according to the original reference. An otherwise available publisher getting-here point is labelled an approximate area. It is never assigned a route line or confirmed trailhead. One Calke page supplies a positive longitude in its getting-here field. Its explicit SK366226 start grid reference takes priority and places the walk at Calke Abbey.
+
+To reproduce, retain the reviewed HTML files outside the repository and pass their folder to `python scripts/import_published_walks.py /absolute/cache`. Compare the new audit with the saved SHA-256 records before accepting a refresh. Hosted pages can change. Existing start coordinates remain attached to mapped routes without moving the line's weather point. No source map geometry is included in this supplement.
+
+The following sections describe earlier catalogue versions.
+
+---
+
 # Ramble 0.6.0 catalogue · 12 December 2026
 
 The UK directory has two separate collections.

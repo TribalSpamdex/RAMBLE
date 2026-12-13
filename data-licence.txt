@@ -91,3 +91,11 @@ https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 https://www.arcgis.com/home/item.html?id=ec0710139a764ed4b46fc802f07308b5
 Walking records were selected from the older Recreation Routes layer.
 Distances were calculated from the source lines. Check current notices locally.
+
+SELECTED PUBLISHED WALK FACTS · 13 DECEMBER 2026
+Route names, distances and starting locations from the National Trust walking
+guides are retained in data/published-walks.json with a URL for each record.
+The source page checksums and review decisions are in
+data-audit/published-walks.json. Editorial instructions, photographs and
+copyrighted trail maps are not included. Visit the linked walking guide for
+the route directions, current access and admission arrangements.
