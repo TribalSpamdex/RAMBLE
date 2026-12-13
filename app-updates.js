@@ -1,82 +1,47 @@
 'use strict';
 
-function bindAppUpdates() {
-  const versionMeta = 'meta[name="ramble-version"]';
-  const installed = document.querySelector(versionMeta).content;
-  const check = document.getElementById('check-update');
-  const install = document.getElementById('install-update');
-  const status = document.getElementById('update-status');
-  const marker = 'ramble-update';
-  let candidate = null;
-
-  document.getElementById('installed-version').textContent = installed;
-  const currentURL = new URL(location.href);
-  const expected = currentURL.searchParams.get(marker)?.split('~')[0];
-  if (expected) {
-    status.textContent = expected === installed
-      ? 'Updated to ' + installed + '.'
-      : 'The update has not reached this page yet. Check again shortly.';
-    toast(status.textContent);
-    currentURL.searchParams.delete(marker);
-    history.replaceState(history.state, '', currentURL);
+function bindAppUpdates(){
+  const installed=document.querySelector('meta[name="ramble-version"]').content;
+  const check=document.getElementById('check-update'),apply=document.getElementById('install-update'),status=document.getElementById('update-status');
+  document.getElementById('installed-version').textContent=installed;
+  if(!navigator.serviceWorker){status.textContent='Open RAMBLE over HTTPS to enable in-place updates.';check.disabled=true;return;}
+  const service=navigator.serviceWorker;
+  const register=()=>service.register('./sw.js',{scope:'./',updateViaCache:'none'});
+  register().catch(()=>{status.textContent='Reconnect and check for updates.';});
+  let candidate=null;
+  function inspect(worker,action,build){
+    return new Promise((resolve,reject)=>{
+      const channel=new MessageChannel();
+      const timer=setTimeout(()=>{channel.port1.close();reject(Error('Update timed out. Try again.'));},30000);
+      channel.port1.onmessage=({data})=>{clearTimeout(timer);channel.port1.close();if(data.error)reject(Error(data.error));else resolve(data);};
+      worker.postMessage({action,build},[channel.port2]);
+    });
   }
-
-  async function run(installing) {
-    if (check.disabled) return;
-    check.disabled = true;
-    install.disabled = true;
-    const wanted = installing ? candidate : null;
-    candidate = null;
-    install.hidden = true;
-    status.textContent = installing ? 'Preparing your update…' : 'Checking for updates…';
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 12000);
-    const request = { cache: 'no-store', signal: controller.signal, mode: 'same-origin' };
-    let navigating = false;
-    try {
-      const manifestURL = new URL('package.json', location.href);
-      manifestURL.searchParams.set('check', Date.now());
-      const response = await fetch(manifestURL, request);
-      if (!response.ok) throw new Error();
-      const manifest = await response.json();
-      const latest = manifest.version;
-      if (manifest.name !== 'ramble' || typeof latest !== 'string' || !/^\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(latest)) throw new Error();
-      const difference = latest.localeCompare(installed, 'en', { numeric: true });
-      if (difference <= 0) {
-        status.textContent = difference === 0 ? 'You’re up to date.' : 'This device is ahead of the published version.';
-      } else if (latest !== wanted) {
-        candidate = latest;
-        install.hidden = false;
-        status.textContent = 'Version ' + latest + ' is ready to install.';
-      } else {
-        const next = new URL('index.html', location.href);
-        next.search = location.search;
-        next.hash = location.hash;
-        next.searchParams.set(marker, latest + '~' + Date.now());
-        const shell = await fetch(next, request);
-        if (!shell.ok) throw new Error();
-        const html = new DOMParser().parseFromString(await shell.text(), 'text/html');
-        if (html.querySelector(versionMeta)?.content !== latest) {
-          status.textContent = 'The new version is still publishing. Check again shortly.';
-          return;
-        }
-        status.textContent = 'Opening version ' + latest + '…';
-        location.replace(next);
-        navigating = true;
+  async function run(install){
+    check.disabled=true;apply.hidden=true;
+    status.textContent=install?'Installing verified update…':'Checking for updates…';
+    try{
+      const response=await fetch('./release.json?check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+      if(!response.ok)throw Error('Release information unavailable.');
+      const release=await response.json(),reg=await register();
+      await reg.update();
+      const deadline=Date.now()+45000;
+      while(reg.installing&&Date.now()<deadline)await new Promise(r=>setTimeout(r,120));
+      const worker=reg.waiting||reg.active;
+      if(!worker||reg.installing)throw Error('Download still preparing. Check again shortly.');
+      const verified=await inspect(worker,'check');
+      if(verified.version!==release.version||verified.build!==release.build)throw Error('Release files are still publishing. Try again shortly.');
+      if(verified.version===installed){status.textContent='You’re up to date. Installed files verified.';return;}
+      if(verified.version.localeCompare(installed,'en',{numeric:true})<0)throw Error('Published version is older. Keeping this version.');
+      if(!install||candidate!==verified.build){candidate=verified.build;apply.hidden=false;status.textContent='Version '+verified.version+' is ready to install.';return;}
+      if(reg.waiting){
+        await inspect(worker,'install',candidate);
+        while(service.controller!==worker&&Date.now()<deadline)await new Promise(r=>setTimeout(r,100));
+        if(service.controller!==worker)throw Error('Close and reopen RAMBLE to finish the update.');
       }
-    } catch {
-      status.textContent = navigator.onLine
-        ? 'Couldn’t reach the update. Check your connection and try again.'
-        : 'You’re offline. Reconnect and check again.';
-    } finally {
-      clearTimeout(timeout);
-      if (!navigating) {
-        check.disabled = false;
-        install.disabled = false;
-      }
-    }
+      location.reload();
+    }catch(error){status.textContent=navigator.onLine?error.message:'You’re offline. Reconnect and check again.';}
+    finally{check.disabled=false;}
   }
-
-  check.addEventListener('click', () => run(false));
-  install.addEventListener('click', () => run(true));
+  check.onclick=()=>run(false);apply.onclick=()=>run(true);
 }

@@ -1,9 +1,9 @@
 {
   "name": "ramble",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "private": true,
   "scripts": {
-    "test": "node tests/catalogue.cjs && node tests/catalogue-engine.cjs && node tests/route-services.cjs && node --check app.js && node --check photo-service.js && node tests/weather.cjs && node --check weather-service.js && node --check walkthrough.js && node --check walk-paths.js && node tests/paths.cjs && node tests/published-walks.cjs && node tests/cornwall-guides.cjs",
+    "test": "node tests/catalogue.cjs && node tests/catalogue-engine.cjs && node tests/route-services.cjs && node --check app.js && node --check photo-service.js && node tests/weather.cjs && node --check weather-service.js && node --check walkthrough.js && node --check walk-paths.js && node tests/paths.cjs && node tests/published-walks.cjs && node tests/cornwall-guides.cjs && node tests/council-paths.cjs",
     "start": "python3 -m http.server 8080",
     "test:browser": "node tests/browser.cjs && node tests/features-browser.cjs && node tests/paths-browser.cjs && node tests/local-area.cjs && node tests/walk-covers.cjs && node tests/stops-weather-browser.cjs && node tests/mobile-fit.cjs && node tests/app-updates.cjs"
   }

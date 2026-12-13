@@ -14,7 +14,7 @@ Postcode/place/current-location search; walks from 1 mile with an optional upper
 
 ## Data scope
 
-The current directory contains 6,399 published entries including named stages. 3,948 have mapped lines and 5,091 have a location. A separate collection contains 23,766 suggested walks on mapped paths, split into 7,232 circuits and 16,534 out-and-back ideas. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Ramble ideas are computed walks. They have no independent publisher or field inspection. Select Published to hide them.
+The current directory contains 6,399 published entries including named stages. 3,948 have mapped lines and 5,091 have a location. A separate collection contains 24,817 suggested walks on mapped paths, split into 7,232 circuits and 17,585 out-and-back ideas. 362,695 bundled food venues, picnic sites and natural features are **places, not walks**. Coverage is incomplete. Source guides and attribution are retained. Geometry gaps are never joined into invented paths. Nationwide reference entries without reliable coordinates do not appear in nearby search. Ramble ideas are computed walks. They have no independent publisher or field inspection. Select Published to hide them.
 
 See CATALOGUE_SOURCES.md, scripts/POI_DATA.md, data-audit/ and data-licence.txt for source dates, licences and reproduction evidence. The scripts accept explicit paths; downloaded source archives are not committed.
 
@@ -27,6 +27,12 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 ## Hosting
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
+
+## Version 0.13.0
+
+Adds 1,051 out-and-back ideas across 189 Cornish parishes from [Cornwall Council rights-of-way data via rowmaps](https://www.rowmaps.com/datasets/CN/). Each uses one continuous mapped footpath or bridleway and includes the return distance. Contains Cornwall Council and Ordnance Survey data © Crown copyright and database right 2026, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+Settings opens with the update controls. The app verifies release files before switching versions. After changing app assets, run `node scripts/seal-release.cjs` before publishing.
 
 ## Version 0.12.0
 
