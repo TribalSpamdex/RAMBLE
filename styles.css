@@ -35,3 +35,9 @@ footer{border-top:1px solid var(--line);margin-top:65px;padding:30px 0 35px;disp
  .compact .outline svg { width:90%; height:auto; margin-top:25px; }
  .settings-stats>div { padding-inline:4px; }
 }
+
+.home-fields{display:grid;gap:14px;margin:18px 0}
+.home-fields label{display:grid;gap:7px;color:var(--muted)}
+.home-fields input,.home-fields select{width:100%;min-height:46px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;box-sizing:border-box}
+.home-fields p{margin:0;min-height:1em}
+.area-controls{display:flex;gap:18px;flex-wrap:wrap;margin-top:15px}

@@ -39,7 +39,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.waitForFunction(()=>!document.getElementById('find-stops').disabled);
  const stops=await page.evaluate(()=>state.pois?.items?.length);assert.equal(stops,32);
  await page.locator('#close-detail').click();
- await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('.walk-card');await page.locator('.mobile-nav [data-view="saved"]').click();
+ await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForFunction(()=>state.routes.length>0);await page.locator('.mobile-nav [data-view="saved"]').click();
  await page.waitForSelector('.walk-card');assert.match(await page.locator('.card-title').first().innerText(),/Tutshill Wood/);
  await page.goto(base+'?walk=idea-fc925231d75cd6e1',{waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('#walk-map');
  assert.match(await page.locator('#detail-title').innerText(),/Venford Waterfall/);
@@ -55,7 +55,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  assert.equal(await page.evaluate(()=>state.routes.length),5736);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  await page.unroute('**/data/paths/index.json*');await page.locator('#retry-paths').click();
- await page.waitForSelector('.walk-card');
+ await page.waitForFunction(()=>state.routes.length>5736);
  assert.equal(await page.evaluate(()=>state.routes.length),29655);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  assert.deepEqual(errors,[]);

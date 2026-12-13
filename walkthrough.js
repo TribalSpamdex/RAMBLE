@@ -3,7 +3,7 @@
  const KEY='ramble-walkthrough-v1';let index=0;
  const steps=[
   ['Your next good day out','Find your kind of outdoors','Search UK walks from a quick mile to a full day out. Choose your distance and scenery, then save the ones you want to try.','◎'],
-  ['Start somewhere','A postcode, a town, or right here','Enter a location or tap the location button. Set your walking distance and how far around that place to search. Leave “Up to” empty for any length.','⌖'],
+  ['Start somewhere','A postcode, a town, or right here','Open Settings and save your postcode under Your local area. Choose a search radius to see nearby walks every time you open Ramble. You can also search another place or choose Explore whole UK.','⌖'],
   ['Make it your walk','Coast, rivers, waterfalls and more','Choose Published for named routes or Ramble ideas for suggested loops and return walks. Open a located walk for its seven-day forecast.','☀'],
   ['Plan the stops','Follow the route. Find a good stop.','Find stops shows cafés, pubs, shops and sights near the route. Open the pin in Google Maps. Check local access before walking, especially on suggested routes.','↝'],
   ['Keep the good ones','Save walks. Add your own photos.','Tap a bookmark to save a walk. Photos stay on this device, attached to the walk. Export saved walks from Settings for a backup, and replay this tour there any time.','♡']

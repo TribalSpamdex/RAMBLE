@@ -58,7 +58,7 @@
       case 'longest': rows.sort((a, b) => (miles(b) ?? -1) - (miles(a) ?? -1)); break;
       case 'nearest': rows.sort((a, b) => near(a) - near(b)); break;
       case 'name': rows.sort((a, b) => String(a.name || '').localeCompare(String(b.name || ''), 'en-GB')); break;
-      default: rows.sort((a, b) => sourceRank(b) - sourceRank(a) || (opts.location ? near(a) - near(b) : 0));
+      default: rows.sort((a, b) => (opts.location ? near(a) - near(b) : 0) || sourceRank(b) - sourceRank(a));
     }
     return rows;
   }

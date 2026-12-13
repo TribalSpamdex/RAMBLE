@@ -15,7 +15,7 @@ const assert=require('node:assert/strict');
  await page.keyboard.press('ArrowRight');assert.equal(await page.locator('#tour-step').innerText(),'STEP 2 OF 5');
  await page.locator('#tour-back').click();assert.equal(await page.locator('#tour-step').innerText(),'STEP 1 OF 5');
  for(const width of [360,393,430]){await page.setViewportSize({width,height:740});assert.ok(await page.locator('#walkthrough').evaluate(e=>e.scrollWidth<=e.clientWidth),'tour overflow '+width);}
- await page.locator('#tour-skip').click();await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('.walk-card');assert.equal(await page.locator('#walkthrough').evaluate(e=>e.open),false);
+ await page.locator('#tour-skip').click();await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForFunction(()=>state.routes.length>0);assert.equal(await page.locator('#walkthrough').evaluate(e=>e.open),false);
  await page.locator('#settings').click();await page.locator('#replay-tour').click();await page.waitForSelector('#walkthrough[open]');
  assert.equal(await page.locator('#tour-step').innerText(),'STEP 1 OF 5');
  await page.locator('#tour-remember').uncheck();await page.locator('#tour-skip').click();await page.reload({waitUntil:'domcontentloaded',timeout:75000});await page.waitForSelector('#walkthrough[open]');
