@@ -28,6 +28,10 @@ Every walk has a photo area. Empty cards use an explicit placeholder, never an u
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
 
+## Version 0.11.0
+
+Search fields, filters and walk cards adapt to the available phone width. Dialogs respect screen cutouts and the home indicator, and the five-step walkthrough uses a shorter layout in landscape. The App updates card at the top of Settings checks the published version and offers an in-place update. Bookmarks, postcode and photos stay on the same origin. For each release, match the version in package.json and the ramble-version meta tag and change the cache keys on updated assets.
+
 ## Version 0.10.0
 
 The search panel opens with nearest location selected. Coffee & other stops can search the entire walk or its middle third. Today’s weather uses the active search area or saved postcode. The most recent photo becomes the device’s walk cover. The five-screen tour covers these controls. This release adds 16 Fal, Roseland, Falmouth and Helford guides, bringing the local collection to 76, including 49 in Cornwall.
