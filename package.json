@@ -1,6 +1,6 @@
 {
   "name": "ramble",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "private": true,
   "scripts": {
     "test": "node tests/catalogue.cjs && node tests/catalogue-engine.cjs && node tests/route-services.cjs && node --check app.js && node --check photo-service.js && node tests/weather.cjs && node --check weather-service.js && node --check walkthrough.js && node --check walk-paths.js && node tests/paths.cjs && node tests/published-walks.cjs",

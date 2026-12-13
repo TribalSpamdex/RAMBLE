@@ -11,6 +11,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  await page.route('https://tile.openstreetmap.org/**',r=>r.abort());
  await page.goto(base,{waitUntil:'domcontentloaded',timeout:75000});await page.locator('#tour-skip').click();
  assert.equal(await page.evaluate(()=>state.routes.length),29676);
+ await page.locator('#max-miles').fill('15');
  await page.locator('#location').fill('EX31 1AA');await page.locator('#find-walks').click();
  await page.waitForFunction(()=>state.location&&state.distances&&!document.querySelector('#find-walks').disabled);
  assert.match(await page.locator('#count').innerText(),/63 published .*219 Ramble ideas/);
@@ -55,7 +56,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  assert.equal(await page.evaluate(()=>state.routes.length),5757);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  await page.unroute('**/data/paths/index.json*');await page.locator('#retry-paths').click();
- await page.waitForFunction(()=>state.routes.length>5757);
+ await page.waitForFunction(()=>typeof state!=='undefined'&&state.routes.length>5757);
  assert.equal(await page.evaluate(()=>state.routes.length),29676);
  assert.ok(await page.evaluate(()=>state.saved.has('idea-1238d57009f88428')));
  assert.deepEqual(errors,[]);
