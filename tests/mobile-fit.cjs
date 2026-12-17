@@ -7,6 +7,7 @@ const sizes = [
   { width: 393, height: 852, top: 59, bottom: 34 },
   { width: 430, height: 932, top: 59, bottom: 34 },
   { width: 568, height: 320 },
+  { width: 812, height: 375, left: 59, right: 59, bottom: 21 },
   { width: 852, height: 393, left: 59, right: 59, bottom: 21 },
   { width: 768, height: 1024 },
   { width: 1440, height: 900 }
@@ -46,16 +47,18 @@ async function run() {
         const action = await first.locator('.card-open').boundingBox();
         assert.ok(action.x >= bounds.x && action.x + action.width <= bounds.x + bounds.width + 1, 'walk button fits ' + layout);
       }
-      const clipped = await page.locator('#radius, #nation, #stop-kind, #stop-position').evaluateAll(fields => {
+      assert.ok(await page.locator('#search-panel').evaluate(e => e.scrollWidth <= e.clientWidth + 1), 'search panel at ' + width);
+      const clipped = await page.locator('#location, #radius, #nation, #stop-kind, #stop-position').evaluateAll(fields => {
         const context = document.createElement('canvas').getContext('2d');
         return fields.flatMap(el => {
           const css = getComputedStyle(el);
           context.font = css.fontWeight + ' ' + css.fontSize + ' ' + css.fontFamily;
           const available = el.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
-          return [...el.options].filter(o => context.measureText(o.text).width > available + 1).map(o => o.text);
+          const labels = el.options ? [...el.options].map(o => o.text) : [el.placeholder];
+          return labels.filter(label => context.measureText(label).width > available + 1);
         });
       });
-      assert.deepEqual(clipped, [], 'select labels at ' + width);
+      assert.deepEqual(clipped, [], 'form labels at ' + width);
       const settings = page.locator('#settings');
       const headerButton = await settings.boundingBox();
       assert.ok(headerButton.x + headerButton.width <= width - right && headerButton.y + await page.evaluate(() => scrollY) >= top, 'settings inside safe area');

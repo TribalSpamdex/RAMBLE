@@ -22,11 +22,17 @@ See CATALOGUE_SOURCES.md, scripts/POI_DATA.md, data-audit/ and data-licence.txt 
 
 Photos are compressed on-device and stored in IndexedDB, with a limit of 12 per route and 300 total. They remain private to this browser/device. They are not community uploads or synced across devices. Clearing website data removes them. Bookmarks retain the legacy `amble-uk-saved-v1` storage key for compatibility and can be exported/imported. Bookmark backups do not contain photos. Existing data on the previous Sites origin does not automatically transfer to GitHub Pages; export/import saved walks there to migrate bookmarks.
 
-Every walk has a photo area. Empty cards use an explicit placeholder, never an unrelated photo presented as the actual walk. The hero photograph is credited in the app and assets/image-credit.json.
+Every walk has a photo area. Empty cards use an explicit placeholder, never an unrelated photo presented as the actual walk. The Explore landscape is AI-generated artwork. It never represents a particular walk. The previous Buttermere photograph retains its attribution in assets/image-credit.json.
 
 ## Hosting
 
 All app assets use relative paths to work under /RAMBLE/. The web manifest also uses a relative start URL and scope. External geocoding, optional map features and base map tiles require a connection. The GitHub version deliberately has no Sites account API dependency. Photos can be added in a normal supported browser without signing in.
+
+## Version 0.15.0
+
+The new Explore screen puts Weather beside Settings. The search panel keeps access to your home area and the UK directory together. Scenery shortcuts and the expanded Walk filters sit below the search. Saved walks, completions and photos use the same storage keys and database as before.
+
+The verified app cache includes the ridge artwork, contour pattern and local typefaces. Font licences are in [Inter-OFL.txt](assets/ui/Inter-OFL.txt) and [Barlow-OFL.txt](assets/ui/Barlow-OFL.txt). Run `node scripts/seal-release.cjs` after changing an app asset. The release script reads font preloads from the HTML and includes the CSS-only contour pattern explicitly.
 
 ## Version 0.14.0
 

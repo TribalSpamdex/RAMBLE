@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" fill="none" stroke="#a4d9ad" stroke-opacity=".21" stroke-width="1">
+  <defs>
+    <path id="rise" d="M-22 52C6 44 33 51 63 73S106 84 152 54 169 5 237-3 283 42 338 26 441-35 550-7"/>
+    <path id="fold" d="M-10 353C-5 287 4 247 76 231S173 282 246 239 330 167 391 186 462 187 487 141 512 87 561 89"/>
+    <g id="ridge"><use href="#rise"/><use href="#rise" transform="translate(0 13)"/><use href="#rise" transform="translate(0 27)"/></g>
+    <g id="valley"><use href="#fold"/><use href="#fold" transform="translate(-7 12)"/><use href="#fold" transform="translate(-10 26)"/></g>
+  </defs>
+  <use href="#ridge" transform="translate(-15 -39)"/><use href="#ridge"/><use href="#ridge" transform="translate(-10 45) skewY(-1)"/>
+  <use href="#valley" transform="translate(-14 -39) skewY(-1)"/><use href="#valley"/><use href="#valley" transform="translate(12 35)"/>
+  <use href="#valley" transform="translate(22 76)"/>
+</svg>

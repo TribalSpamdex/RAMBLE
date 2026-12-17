@@ -1,9 +1,11 @@
-/* RAMBLE v0.6 — source-backed discovery, private walk photos and preserved favourites. */
+/* RAMBLE — source-backed discovery, private walk photos and preserved favourites. */
 'use strict';
 const $=id=>document.getElementById(id), S=window.AmbleServices, E=window.AmbleCatalogueEngine, P=window.AmblePhotos;
 const KEY='amble-uk-saved-v1', PAGE=18;
 const fmt=new Intl.NumberFormat('en-GB',{maximumFractionDigits:1}), num=new Intl.NumberFormat('en-GB');
 const icons={
+  search:'<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/>',
+  arrow:'<path d="m9 6 6 6-6 6"/>',
   all:'<circle cx="12" cy="12" r="9"/><path d="m16 8-3 5-5 3 3-5Z"/>',
   coast:'<path d="M2 16c3-4 5 4 9 0s6 4 11 0M2 20c3-4 5 4 9 0s6 4 11 0M6 11l4-7 4 7M10 4v9"/>',
   river:'<path d="M8 3c12 5-10 8 3 12s-2 6-2 6M15 3c12 5-10 8 3 12s-2 6-2 6"/>',
@@ -24,7 +26,7 @@ const icon=name=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+(icons[name]||ic
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL=value=>{try{const u=new URL(value,location.href);return ['http:','https:'].includes(u.protocol)?u.href:'#';}catch{return '#';}};
 const link=(label,url,cls='')=>'<a class="'+cls+'" href="'+escapeHTML(safeURL(url))+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(label)+'</a>';
-const placeholder=(text='Add the first photo')=>'<div class="photo-placeholder">'+icon('camera')+'<span>'+text+'</span></div>';
+const placeholder=(text='Add a walk photo')=>'<div class="photo-placeholder">'+icon('camera')+'<span>'+text+'</span></div>';
 const state={home:null,areaBusy:false,wholeUK:false,collection:'all',outlines:null,routes:[],byId:new Map(),meta:{},view:'explore',scene:'all',shown:[],limit:PAGE,saved:new Set(),location:null,locationQuery:'',distances:null,photos:[],covers:new Map(),photoError:'',layout:'cards',active:null,geometry:null,pois:null,poiGroup:'All',poiLimit:40,searchToken:0,detailToken:0};
 try{const saved=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(saved))state.saved=new Set(saved.filter(x=>typeof x==='string'));}catch{}
 let toastTimer,searchController,detailController;
@@ -57,6 +59,7 @@ function bindHome(prefix){
    const home={postcode:place.name,place,radius:Number(radius.value)};
    localStorage.setItem(HOME_KEY,JSON.stringify(home));state.home=home;
    input.value=home.postcode;status.textContent='Saved. Walks will open around '+home.postcode+'.';
+   $('clear-home').hidden=false;
    useHome();
   }catch(error){status.textContent=error.message||'Could not save the postcode. Try again.';}
   finally{button.disabled=false;}
@@ -66,14 +69,17 @@ function bindHome(prefix){
 function browseUK(){
  cancelSearch();state.areaBusy=false;state.wholeUK=true;state.location=null;state.distances=null;state.locationQuery='';$('location').value='';state.limit=PAGE;render();
 }
-function useHome({radius=state.home?.radius}={}){
+function useHome({radius=state.home?.radius,scroll=false}={}){
  if(!state.home)return;
  cancelSearch();searchController=new AbortController();
  $('location').value='';$('radius').value=String(radius);
- return selectLocation(state.home.place,state.searchToken,false);
+ return selectLocation(state.home.place,state.searchToken,scroll);
 }
 function render(){
- document.querySelectorAll('.saved-count').forEach(el=>el.textContent=state.saved.size);
+ document.querySelectorAll('.saved-count').forEach(el=>{
+   el.textContent=state.saved.size;
+   el.hidden=!state.saved.size;
+ });
  if(!state.routes.length)return;
  const completed=state.view==='completed';
  state.shown=completed?[...historyByWalk.keys()].map(id=>state.byId.get(id)).filter(Boolean).sort((a,b)=>historyByWalk.get(b.id)[0].time-historyByWalk.get(a.id)[0].time):E.filter(state.routes,filterOptions());
@@ -82,15 +88,24 @@ function render(){
   state.shown=state.shown.filter(w=>RambleStops.match(w,kind,middle));
  }
  $('today-weather').disabled=state.areaBusy;
+ $('today-weather').hidden=state.view!=='explore';
+ const filters=[$('keywords').value.trim(),$('nation').value,$('shape').value,$('sort').value!=='nearest',$('mapped-only').checked,$('local-guides-only').checked,$('stop-kind').value].filter(Boolean).length;
+ $('filter-count').hidden=!filters;
+ $('filter-count').textContent=filters;
+ $('directory-total').textContent=num.format(state.routes.length)+' UK walks & ideas';
  if(state.view==='explore'&&(state.areaBusy||(!state.location&&!state.wholeUK)))state.shown=[];
  const isSaved=state.view==='saved'||completed, isPhotos=state.view==='photos';
  for(const id of ['hero','search-panel','browse-bar'])$(id).hidden=state.view!=='explore';
  $('extra-filters').hidden=state.view!=='explore'||$('more-filters').getAttribute('aria-expanded')!=='true';
  $('results').hidden=isPhotos;$('photo-library').hidden=!isPhotos;
- document.querySelectorAll('[data-view]').forEach(el=>el.classList.toggle('active',el.dataset.view===state.view));
+ document.querySelectorAll('[data-view]').forEach(el=>{
+   const active=el.dataset.view===state.view;
+   el.classList.toggle('active',active);
+   if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');
+ });
  if(isPhotos){renderPhotoLibrary();return;}
  $('results-title').textContent=completed?'Completed walks':isSaved?'Your saved walks':state.location?'Walks around '+state.location.name:state.wholeUK?'Explore the UK':'Walks near you';
- $('results-kicker').textContent=completed?'WALK HISTORY':isSaved?'KEEP THE GOOD ONES CLOSE':'GOOD DAYS START OUT HERE';
+ $('results-kicker').textContent=completed?'Walk history':isSaved?'Bookmarks':state.location?'Nearby':state.wholeUK?'Walk directory':'Your area';
  const ideaCount=state.shown.reduce((n,r)=>n+(r.idea?1:0),0);
  $('count').textContent=completed?num.format(state.shown.length)+' routes · '+num.format(state.shown.reduce((sum,w)=>sum+historyByWalk.get(w.id).length,0))+' completions':isSaved?num.format(state.shown.length)+(state.shown.length===1?' saved walk':' saved walks'):
   [state.collection!=='ideas'?num.format(state.shown.length-ideaCount)+' published':null,
@@ -99,7 +114,7 @@ function render(){
  $('idea-note').hidden=state.collection==='published'||!ideaCount;
  document.querySelectorAll('[data-collection]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.collection===state.collection));
  $('location-note').hidden=!state.location||isSaved;
- if(state.location)$('location-note').textContent=(state.collection==='ideas'?'Distances are to the suggested start pin.':state.collection==='published'?'Distances are to the trail or recorded start area.':'Distances are to the trail or start area for published walks and to the start pin for ideas.')+(state.distances?.failures?.length?' Some route maps did not load; retry the search when connected.':'');
+ if(state.location)$('location-note').textContent=(state.collection==='ideas'?'Distances are to the suggested start pin.':state.collection==='published'?'Distances are to the trail or recorded start area.':'Distance is to the trail or start area for published walks, and the start pin for ideas.')+(state.distances?.failures?.length?' Some route maps did not load; retry the search when connected.':'');
  $('area-controls').hidden=isSaved;
  $('near-home').hidden=!state.home;
  $('near-home').textContent=state.home?'Near '+state.home.postcode:'Near home';
@@ -109,13 +124,16 @@ function render(){
  $('grid').classList.toggle('compact',state.layout==='compact');
  $('grid').innerHTML=state.shown.slice(0,state.limit).map(cardHTML).join('');
  $('empty-state').hidden=state.shown.length>0;
- if(!state.shown.length)$('empty-state').innerHTML=icon(isSaved?'save':'all')+'<h3>'+(completed?'No completed walks yet':isSaved?'Your next adventure is waiting':'No walks match these filters')+'</h3><p>'+(completed?'Open a route and tap Mark as completed after your walk.':isSaved?'Save a walk using the bookmark to keep it here. Your existing saved walks are kept through updates.':$('stop-kind').value?'No recorded stop matches this search. Try Anywhere, another stop type or a wider area. Some walks have incomplete stop information.':'Try a wider area, a longer maximum distance or fewer scenery filters. Some routes are listed in the directory without a mapped location yet.')+'</p><button id="empty-reset" class="secondary">'+(isSaved?'Explore walks':'Reset filters')+'</button>';
+ if(!state.shown.length)$('empty-state').innerHTML=icon(completed?'route':isSaved?'save':'all')+'<h3>'+(completed?'No completed walks yet':isSaved?'No saved walks yet':'No walks match these filters')+'</h3><p>'+(completed?'Open a route and tap Mark as completed after your walk.':isSaved?'Tap the bookmark on a walk to save it here.':$('stop-kind').value?'No recorded stop matches this search. Try Anywhere, another stop type or a wider area. Some walks have incomplete stop information.':'Try a wider area, a longer maximum distance or fewer scenery filters. Some routes are listed in the directory without a mapped location yet.')+'</p><button id="empty-reset" class="secondary">'+(isSaved?'Explore walks':'Reset filters')+'</button>';
  if(!isSaved&&!state.shown.length&&(state.areaBusy||(!state.location&&!state.wholeUK))){
-  $('empty-state').innerHTML=state.areaBusy?'<span class="spinner"></span><h3>Finding walks nearby…</h3>':'<h3>Find walks near you</h3><p>Save your postcode or search a town above to see walks within reach.</p><button class="primary" id="setup-area">Set my postcode</button>';
+  $('empty-state').innerHTML=state.areaBusy?'<span class="spinner"></span><h3>Finding walks nearby…</h3>':icon('pin')+'<h3>Walks near you</h3><p>Save a home postcode to see local walks here every time you open RAMBLE.</p><button class="secondary" id="setup-area">Set my postcode</button>';
   $('setup-area')?.addEventListener('click',showSettings);
   $('count').textContent=state.areaBusy?'Matching walks to your area…':'Choose your area to start';
  }
- $('surprise').hidden=!isSaved&&!state.location&&!state.wholeUK;
+ const needsArea=!isSaved&&!state.location&&!state.wholeUK&&!state.areaBusy;
+ $('view-tabs').hidden=!state.shown.length;
+ $('surprise').hidden=!state.shown.length;
+ $('results').classList.toggle('needs-area',needsArea);
  $('empty-reset')?.addEventListener('click',()=>isSaved?setView('explore'):resetFilters());
  $('load-more-wrap').hidden=state.shown.length<=state.limit;
  $('page-count').textContent='Showing '+num.format(Math.min(state.limit,state.shown.length))+' of '+num.format(state.shown.length);
@@ -155,22 +173,26 @@ function cardHTML(w){
  const saved=state.saved.has(w.id),tags=scenery(w),d=state.distances?.get(w.id);
  const area=w.area&&w.area!=='United Kingdom'?w.area:w.nation||'United Kingdom';
  const distance=d?((w.book?'Guide area ≈ ':d.kind==='approximate-start-locality'?'Start area ≈ ':['start','suggested-start'].includes(d.kind)?'Start ': 'Route ')+fmt.format(d.miles)+' mi away'):(w.idea?'Suggested walk':w.geometryFile?'Mapped route':'Route guide');
- return '<article class="walk-card" data-id="'+escapeHTML(w.id)+'"><div class="media-wrap"><button class="walk-media" data-open="'+escapeHTML(w.id)+'" aria-label="View '+escapeHTML(w.name)+'">'+walkCover(w)+'</button><div class="media-badges"><span class="badge">'+escapeHTML(w.book?'Print guide':w.idea?'Ramble idea':w.theme||(w.source==='Forestry England'?'Forest trail':w.kind==='National trail'?'National trail':'Explore'))+'</span></div><button class="card-save" data-save="'+escapeHTML(w.id)+'" aria-label="'+(saved?'Unsave ':'Save ')+escapeHTML(w.name)+'" aria-pressed="'+saved+'">'+icon('save')+'</button></div><div class="card-body"><p class="card-area">'+escapeHTML(area)+'</p><h3 class="card-title">'+escapeHTML(w.name)+'</h3><div class="card-meta"><span>'+icon('route')+distanceText(w)+(miles(w)>15?' · full trail':'')+'</span><span>'+icon('loop')+escapeHTML(shapeText(w))+'</span></div>'+(state.view==='completed'?'<p>'+escapeHTML(visitSummary(w.id))+'</p>':'')+(w.summary?'<p class="card-summary">'+escapeHTML(w.summary)+'</p>':'')+stopMatchHTML(w)+'<div class="card-tags">'+tags.map(t=>'<span>'+escapeHTML(t)+'</span>').join('')+'</div><div class="card-bottom"><span>'+(w.idea?'<b class="idea-badge">Idea</b> ':'')+escapeHTML(distance)+'</span><button class="card-open" data-open="'+escapeHTML(w.id)+'">Explore walk</button></div></div></article>';
+ return '<article class="walk-card" data-id="'+escapeHTML(w.id)+'"><div class="media-wrap"><button class="walk-media" data-open="'+escapeHTML(w.id)+'" aria-label="View '+escapeHTML(w.name)+'">'+walkCover(w)+'</button><div class="media-badges"><span class="badge">'+escapeHTML(w.book?'Print guide':w.idea?'Ramble idea':w.theme||(w.source==='Forestry England'?'Forest trail':w.kind==='National trail'?'National trail' :'Published'))+'</span></div><button class="card-save" data-save="'+escapeHTML(w.id)+'" aria-label="'+(saved?'Unsave ':'Save ')+escapeHTML(w.name)+'" aria-pressed="'+saved+'">'+icon('save')+'</button></div><div class="card-body"><p class="card-area">'+escapeHTML(area)+'</p><h3 class="card-title">'+escapeHTML(w.name)+'</h3><div class="card-meta"><span>'+icon('route')+distanceText(w)+(miles(w)>15?' · full trail':'')+'</span><span>'+icon('loop')+escapeHTML(shapeText(w))+'</span></div>'+(state.view==='completed'?'<p>'+escapeHTML(visitSummary(w.id))+'</p>':'')+(w.summary?'<p class="card-summary">'+escapeHTML(w.summary)+'</p>':'')+stopMatchHTML(w)+'<div class="card-tags">'+tags.map(t=>'<span>'+escapeHTML(t)+'</span>').join('')+'</div><div class="card-bottom"><span>'+(w.idea?'<b class="idea-badge">Idea</b> ':'')+escapeHTML(distance)+'</span><button class="card-open" data-open="'+escapeHTML(w.id)+'">Explore walk'+icon('arrow')+'</button></div></div></article>';
 }
-function cancelSearch(){state.areaBusy=false;searchController?.abort();++state.searchToken;$('find-walks').disabled=false;$('find-walks').innerHTML=icon('all')+'Find walks';$('location-choices').hidden=true;searchStatus('');}
-function setView(view){cancelSearch();state.view=view;state.limit=PAGE;render();if(view==='photos')loadPhotoLibrary();window.scrollTo({top:0,behavior:'smooth'});}
+function cancelSearch(){state.areaBusy=false;searchController?.abort();++state.searchToken;$('find-walks').disabled=false;$('find-walks').innerHTML=icon('search')+'Find walks';$('location-choices').hidden=true;searchStatus('');}
+function setView(view){cancelSearch();state.view=view;state.limit=PAGE;render();if(view==='photos')loadPhotoLibrary();window.scrollTo({top:0});}
 function resetFilters(){state.wholeUK=false;state.areaBusy=false;cancelSearch();state.collection='all';state.scene='all';state.location=null;state.distances=null;state.locationQuery='';$('location').value='';$('min-miles').value='1';$('max-miles').value='';$('radius').value='25';for(const id of ['keywords','shape','nation'])$(id).value='';$('sort').value='nearest';$('mapped-only').checked=false;$('local-guides-only').checked=false;$('stop-kind').value='';$('stop-position').value='';$('stop-position').disabled=true;$('stop-status').hidden=true;$('retry-stops').hidden=true;$('stop-filters').open=false;state.limit=PAGE;searchStatus('');render();if(state.home)useHome();}
 function validDistance(){const low=Number($('min-miles').value),high=$('max-miles').value===''?Infinity:Number($('max-miles').value);if(!Number.isFinite(low)||low<1||!(high>=low)){searchStatus('Enter a minimum of 1 mile and an upper distance at least as large. Leave the upper box empty for any distance.');return false;}return true;}
 async function selectLocation(place,token,scroll=true){
  if(token!==state.searchToken)return;
  state.wholeUK=false;state.areaBusy=true;render();
  const query=$('location').value.trim();$('find-walks').disabled=true;$('location-choices').hidden=true;searchStatus('Matching walks to '+place.name+'…');
- try{const distances=await E.nearby(state.routes,place,$('radius').value==='all'?Infinity:Number($('radius').value),S,{signal:searchController?.signal});if(token!==state.searchToken)return;state.areaBusy=false;state.location=place;state.locationQuery=query;state.distances=distances;state.limit=PAGE;state.view='explore';searchStatus('');render();if(scroll)$('results').scrollIntoView({behavior:'smooth',block:'start'});}catch(error){if(token===state.searchToken&&error.name!=='AbortError')searchStatus('The nearby route search could not finish. '+error.message);}finally{if(token===state.searchToken){state.areaBusy=false;render();$('find-walks').disabled=false;$('find-walks').innerHTML=icon('all')+'Find walks';}}
+ try{const distances=await E.nearby(state.routes,place,$('radius').value==='all'?Infinity:Number($('radius').value),S,{signal:searchController?.signal});if(token!==state.searchToken)return;state.areaBusy=false;state.location=place;state.locationQuery=query;state.distances=distances;state.limit=PAGE;state.view='explore';searchStatus('');render();if(scroll)$('results').scrollIntoView({block:'start'});}catch(error){if(token===state.searchToken&&error.name!=='AbortError')searchStatus('The nearby route search could not finish. '+error.message);}finally{if(token===state.searchToken){state.areaBusy=false;render();$('find-walks').disabled=false;$('find-walks').innerHTML=icon('search')+'Find walks';}}
 }
 async function search(){
  if(!state.routes.length||!validDistance())return;
  searchController?.abort();searchController=new AbortController();const token=++state.searchToken,query=$('location').value.trim();$('location-choices').hidden=true;
- if(!query){if(state.home){await useHome({radius:$('radius').value});return;}state.wholeUK=false;state.location=null;state.distances=null;state.limit=PAGE;searchStatus('');render();$('results').scrollIntoView({behavior:'smooth'});return;}
+ if(!query){
+  if(state.home){await useHome({radius:$('radius').value,scroll:true});return;}
+  if(state.wholeUK||$('radius').value==='all'){browseUK();$('results').scrollIntoView({block:'start'});return;}
+  searchStatus('Enter a postcode or place, use your location or explore the whole UK.');$('location').focus();return;
+ }
  $('find-walks').disabled=true;$('find-walks').innerHTML='<span class="spinner"></span>Finding';searchStatus('Finding '+query+'…');
  try{
   if(state.location&&query===state.locationQuery){await selectLocation(state.location,token);return;}
@@ -180,7 +202,7 @@ async function search(){
   searchStatus('Choose the location you mean:');$('location-choices').innerHTML='';$('location-choices').hidden=false;
   for(const place of places){const b=document.createElement('button');b.type='button';b.textContent=place.label||place.name;b.addEventListener('click',()=>selectLocation(place,token));$('location-choices').append(b);}
  }catch(error){if(token===state.searchToken&&error.name!=='AbortError')searchStatus('Location lookup is unavailable right now. Try again when connected, or browse the UK directory.');}
- finally{if(token===state.searchToken){state.areaBusy=false;render();$('find-walks').disabled=false;$('find-walks').innerHTML=icon('all')+'Find walks';}}
+ finally{if(token===state.searchToken){state.areaBusy=false;render();$('find-walks').disabled=false;$('find-walks').innerHTML=icon('search')+'Find walks';}}
 }
 function navigateToPosition(){if(!navigator.geolocation){searchStatus('Location access is unavailable. Enter a postcode or town.');return;}cancelSearch();const token=state.searchToken;searchStatus('Waiting for your location…');navigator.geolocation.getCurrentPosition(position=>{if(token!==state.searchToken)return;searchController=new AbortController();const place={name:'your location',label:'Your location',lat:position.coords.latitude,lon:position.coords.longitude};$('location').value='Your location';selectLocation(place,token);},()=>token===state.searchToken&&searchStatus('Location was not available. Enter a postcode or place instead.'),{enableHighAccuracy:false,timeout:12000,maximumAge:300000});}
 function factsHTML(w){return '<div class="fact-grid"><div class="fact"><span>Walk distance</span><strong>'+distanceText(w)+'</strong></div><div class="fact"><span>Route shape</span><strong>'+escapeHTML(shapeText(w))+'</strong></div><div class="fact"><span>Starting place</span><strong>'+escapeHTML(w.start||(w.book?'See the start in the print guide':'Check the route publisher for the trailhead'))+'</strong></div><div class="fact"><span>Route source</span><strong>'+escapeHTML(w.source||'Route publisher')+'</strong></div></div>';}
@@ -331,10 +353,11 @@ async function uploadPhoto(w,token){
 function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);}
 function showSettings(){
  const located=state.routes.filter(w=>Number.isFinite(w.lat)&&Number.isFinite(w.lon)).length;
- $('settings-body').innerHTML='<div class="settings-stats"><div><strong>'+num.format(state.meta.paths?.published||state.routes.length)+'</strong><span>published walks</span></div><div><strong>'+num.format(state.meta.paths?.ideas||0)+'</strong><span>Ramble ideas</span></div><div><strong>'+num.format(located)+'</strong><span>located entries</span></div></div><h3>Your local area</h3>'+homeFields('home')+'<p>Your postcode stays on this device. We use it to show nearby walks when you open Ramble.</p><button id="clear-home" class="text-button">Remove saved postcode</button><h3>Getting started</h3><button id="replay-tour" class="secondary">Replay walkthrough</button><p>On iPhone, use Share → Add to Home Screen for an app shortcut.</p><h3>Your saved walks</h3><div class="settings-actions"><button id="export-saved" class="secondary">Export backup</button><button id="import-saved" class="secondary">Import backup</button><input type="file" id="backup-file" accept="application/json,.json" hidden></div><p>Back up bookmarks and completed walks. Import merges your history, including repeat visits. Photos stay on this device.</p><h3>About the catalogue</h3><p>Published walks include named trails and published stages. Ramble ideas are suggested circuits and out-and-back walks created from OpenStreetMap paths and council rights-of-way records. The suggested start is marked on each map. Access, parking and conditions are unverified. Coverage varies by area. Nearby search requires a recorded location.</p><p>Scenery filters match the route’s name, description and recorded tags. They do not confirm every feature or facility. Food-business categories can be broad; a “restaurant / café” listing is not a confirmed café or a guarantee of public access.</p><h3>Sources and licences</h3><ul><li>Ramble ideas and additional route lines © '+link('OpenStreetMap contributors','https://www.openstreetmap.org/copyright')+' · '+link('ODbL 1.0','https://opendatacommons.org/licenses/odbl/1-0/')+'. Regional extracts from Geofabrik.</li><li>'+link('Forestry and Land Scotland recreation routes','https://www.arcgis.com/home/item.html?id=ec0710139a764ed4b46fc802f07308b5')+' · Open Government Licence v3.0. Contains Forestry and Land Scotland data.</li><li>'+link('Natural Resources Wales forest trails','https://datamap.gov.wales/layers/inspire-nrw:NRW_GB_RECREATION_ROUTES')+' · OGL. Contains Natural Resources Wales information © Natural Resources Wales and Database Right. All rights Reserved.</li><li>'+link('Discover Brightwater walking routes','https://www.arcgis.com/sharing/rest/content/items/9e91a36cf18344cb82ba86b6c9071f20?f=pjson')+' · OGL / Open Database Licence. © Crown copyright and database rights 2024 Ordnance Survey; © Durham County Council 2024; © OpenStreetMap contributors 2024. Modified for Ramble.</li><li>Weather: '+link('Open-Meteo','https://open-meteo.com/')+' · '+link('CC BY 4.0','https://creativecommons.org/licenses/by/4.0/')+'. Forecast at the recorded walk location, refreshed on request and cached for 30 minutes.</li><li>'+link('Adventure On Foot route registry','https://adventureonfoot.co.uk/registry/releases')+' and '+link('OpenStreetMap contributors','https://www.openstreetmap.org/copyright')+' · ODbL 1.0.</li><li>'+link('Source hiking geometries','https://drawonamap.com/datasets/uk-named-hiking-routes/')+' · OpenStreetMap / Draw on a Map.</li><li>'+link('Forestry England recreation routes','https://www.data.gov.uk/dataset/4009cf63-476d-4b9d-a1a3-feee67963491/forestry-england-recreation-routes')+' · Open Government Licence.</li><li>'+link('Food Standards Agency open business data','https://ratings.food.gov.uk/open-data')+' · Open Government Licence. Contains public sector information licensed under the Open Government Licence v3.0.</li><li>'+link('Postcodes.io','https://postcodes.io')+' · ONS and OS Open Names. '+link('GeoNames','https://www.geonames.org/')+' · CC BY 4.0.</li></ul><p>'+link('Base directory','data/catalogue.json')+' · '+link('Additional maps and ideas','data/paths/index.json')+' · '+link('Full data acknowledgements','data-licence.txt')+'</p><h3>Photograph credit</h3><p>Buttermere valley — ArticCynda / '+link('Wikimedia Commons','https://commons.wikimedia.org/wiki/File:Valley_of_Buttermere,_Lake_District_National_Park,_Buttermere,_Cumbria.jpg')+', '+link('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/')+'. This photograph illustrates the app; walk cards use your own photos.</p><h3>Your walk photos</h3><p>Your photos are private to this device. Up to 12 photos per walk and 300 in your collection. Original camera location metadata is removed during upload. You can delete a photo from its walk.</p>';
+ $('settings-body').innerHTML='<section class="preference"><h3>'+icon('pin')+'Your local area</h3>'+homeFields('home')+'<p>Your postcode stays on this device. We use it to show nearby walks when you open RAMBLE.</p><button id="clear-home" class="text-button">Remove saved postcode</button></section><section class="preference"><h3>'+icon('all')+'Getting started</h3><button id="replay-tour" class="secondary">Replay walkthrough</button><p>On iPhone, use Share → Add to Home Screen for an app shortcut.</p></section><section class="preference"><h3>'+icon('save')+'Walk backups</h3><div class="settings-actions"><button id="export-saved" class="secondary">Export backup</button><button id="import-saved" class="secondary">Import backup</button><input type="file" id="backup-file" accept="application/json,.json" hidden></div><p>Back up bookmarks and completed walks. Import merges your history, including repeat visits. Photos stay on this device.</p></section><details class="preference"><summary>About the catalogue</summary><div class="settings-stats"><div><strong>'+num.format(state.meta.paths?.published||state.routes.length)+'</strong><span>published walks</span></div><div><strong>'+num.format(state.meta.paths?.ideas||0)+'</strong><span>Ramble ideas</span></div><div><strong>'+num.format(located)+'</strong><span>located entries</span></div></div><p>Published walks include named trails and published stages. Ramble ideas are suggested circuits and out-and-back walks created from OpenStreetMap paths and council rights-of-way records. The suggested start is marked on each map. Access, parking and conditions are unverified. Coverage varies by area. Nearby search requires a recorded location.</p><p>Scenery filters match the route’s name, description and recorded tags. They do not confirm every feature or facility. Food-business categories can be broad; a “restaurant / café” listing is not a confirmed café or a guarantee of public access.</p></details><details class="preference" id="sources"><summary>Sources and licences</summary><ul><li>Ramble ideas and additional route lines © '+link('OpenStreetMap contributors','https://www.openstreetmap.org/copyright')+' · '+link('ODbL 1.0','https://opendatacommons.org/licenses/odbl/1-0/')+'. Regional extracts from Geofabrik.</li><li>'+link('Forestry and Land Scotland recreation routes','https://www.arcgis.com/home/item.html?id=ec0710139a764ed4b46fc802f07308b5')+' · Open Government Licence v3.0. Contains Forestry and Land Scotland data.</li><li>'+link('Natural Resources Wales forest trails','https://datamap.gov.wales/layers/inspire-nrw:NRW_GB_RECREATION_ROUTES')+' · OGL. Contains Natural Resources Wales information © Natural Resources Wales and Database Right. All rights Reserved.</li><li>'+link('Discover Brightwater walking routes','https://www.arcgis.com/sharing/rest/content/items/9e91a36cf18344cb82ba86b6c9071f20?f=pjson')+' · OGL / Open Database Licence. © Crown copyright and database rights 2024 Ordnance Survey; © Durham County Council 2024; © OpenStreetMap contributors 2024. Modified for Ramble.</li><li>Weather: '+link('Open-Meteo','https://open-meteo.com/')+' · '+link('CC BY 4.0','https://creativecommons.org/licenses/by/4.0/')+'. Forecast at the recorded walk location, refreshed on request and cached for 30 minutes.</li><li>'+link('Adventure On Foot route registry','https://adventureonfoot.co.uk/registry/releases')+' and '+link('OpenStreetMap contributors','https://www.openstreetmap.org/copyright')+' · ODbL 1.0.</li><li>'+link('Source hiking geometries','https://drawonamap.com/datasets/uk-named-hiking-routes/')+' · OpenStreetMap / Draw on a Map.</li><li>'+link('Forestry England recreation routes','https://www.data.gov.uk/dataset/4009cf63-476d-4b9d-a1a3-feee67963491/forestry-england-recreation-routes')+' · Open Government Licence.</li><li>'+link('Food Standards Agency open business data','https://ratings.food.gov.uk/open-data')+' · Open Government Licence. Contains public sector information licensed under the Open Government Licence v3.0.</li><li>'+link('Postcodes.io','https://postcodes.io')+' · ONS and OS Open Names. '+link('GeoNames','https://www.geonames.org/')+' · CC BY 4.0.</li></ul><p>'+link('Base directory','data/catalogue.json')+' · '+link('Additional maps and ideas','data/paths/index.json')+' · '+link('Full data acknowledgements','data-licence.txt')+'</p><h3>Artwork and type</h3><p>The mountain scene is an AI-generated illustration. Walk covers show your own photos or a route outline where available.</p><p>'+link('Inter', 'assets/ui/Inter-OFL.txt')+' and '+link('Barlow Condensed','assets/ui/Barlow-OFL.txt')+' · SIL Open Font Licence</p></details><details class="preference"><summary>Your walk photos</summary><p>Your photos are private to this device. Store up to 12 per walk and 300 in total. Camera location metadata is removed on upload. You can delete a photo from its walk.</p></details>';
  bindHome('home');
+ $('clear-home').hidden=!state.home;
  $('clear-home').onclick=()=>{
-  try{localStorage.removeItem(HOME_KEY);state.home=null;$('home-postcode').value='';$('home-status').textContent='Saved postcode removed.';browseUK();state.wholeUK=false;render();}
+  try{localStorage.removeItem(HOME_KEY);state.home=null;$('clear-home').hidden=true;$('home-postcode').value='';$('home-status').textContent='Saved postcode removed.';browseUK();state.wholeUK=false;render();}
   catch{$('home-status').textContent='Could not remove the postcode.';}
  };
  $('replay-tour').addEventListener('click',()=>{$('settings-dialog').close();RambleTour.open();});
@@ -365,16 +388,16 @@ function bind(){
  for(const id of ['stop-kind','stop-position'])$(id).addEventListener('change',filterStops);
  $('retry-stops').onclick=filterStops;
  RambleTour.bind();
- $('near-home').onclick=()=>{state.view='explore';useHome();};
- $('browse-uk').onclick=browseUK;
+ $('near-home').onclick=()=>{state.view='explore';useHome({scroll:true});};
+ $('browse-uk').onclick=()=>{browseUK();$('results').scrollIntoView({block:'start'});};
  $('choose-area').onclick=showSettings;
  $('retry-paths').addEventListener('click',()=>location.reload());
  $('collection').addEventListener('click',event=>{
   const button=event.target.closest('[data-collection]');if(!button)return;
   state.collection=button.dataset.collection;if(state.collection==='ideas')$('local-guides-only').checked=false;state.limit=PAGE;render();
  });
- const scenes=[['all','All walks','all'],['Coast','Coast','coast'],['Rivers','Rivers & lakes','river'],['Waterfalls','Waterfalls','waterfall'],['Woodland','Woodland','tree'],['Hills','Hills & views','hill'],['Photo spots','Photo spots','camera']];
- $('scenery-chips').innerHTML=scenes.map(([value,label,i])=>'<button type="button" class="chip '+(value==='all'?'active':'')+'" data-scene="'+value+'" aria-pressed="'+(value==='all')+'">'+icon(i)+label+'</button>').join('');
+ const scenes=[['all','All','all'],['Coast','Coast','coast'],['Rivers','Rivers & lakes','river'],['Waterfalls','Waterfalls','waterfall'],['Woodland','Woodland','tree'],['Hills','Hills','hill'],['Photo spots','Photo spots','camera']];
+ $('scenery-chips').innerHTML=scenes.map(([value,label,i])=>'<button type="button" class="chip '+(value==='all'?'active':'')+'" data-scene="'+value+'" aria-pressed="'+(value==='all')+'">'+icon(i)+'<span>'+label+'</span></button>').join('');
  $('scenery-chips').addEventListener('click',event=>{const b=event.target.closest('[data-scene]');if(b){state.scene=b.dataset.scene;state.limit=PAGE;render();}});
  document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
  document.querySelectorAll('[data-layout]').forEach(b=>b.addEventListener('click',()=>{state.layout=b.dataset.layout;document.querySelectorAll('[data-layout]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b);});render();}));
@@ -388,7 +411,7 @@ function bind(){
  $('clear-filters').addEventListener('click',resetFilters);$('load-more').addEventListener('click',()=>{state.limit+=PAGE;render();});
  $('surprise').addEventListener('click',()=>{const pool=state.shown.filter(w=>!w.warning);if(pool.length)openWalk(pool[Math.floor(Math.random()*pool.length)].id);});
  for(const id of ['grid','photo-library-grid'])$(id).addEventListener('click',event=>{const save=event.target.closest('[data-save]'),open=event.target.closest('[data-open]');if(save)toggleSaved(save.dataset.save);else if(open)openWalk(open.dataset.open);});
- $('settings').addEventListener('click',showSettings);$('data-info').addEventListener('click',showSettings);$('close-settings').addEventListener('click',()=>$('settings-dialog').close());$('close-detail').addEventListener('click',()=>$('detail').close());
+ $('settings').addEventListener('click',showSettings);$('data-info').addEventListener('click',()=>{showSettings();$('sources').open=true;$('sources').scrollIntoView({block:'start'});});$('close-settings').addEventListener('click',()=>$('settings-dialog').close());$('close-detail').addEventListener('click',()=>$('detail').close());
  $('detail').addEventListener('close',()=>{if($('detail').open)return;detailController?.abort();++state.detailToken;state.active=null;if(state.map){state.map.remove();state.map=null;}});
  window.addEventListener('storage',event=>{if(event.key===KEY){try{const a=JSON.parse(event.newValue||'[]');if(Array.isArray(a)){state.saved=new Set(a.filter(x=>typeof x==='string').map(id=>state.meta.aliases?.[id]||id));render();}}catch{}}});
 }
@@ -451,6 +474,6 @@ async function init(){
   }else $('paths-offline').hidden=false;
   state.routes=data.routes;state.meta=data.meta;state.byId=new Map(state.routes.map(w=>[w.id,w]));for(const [alias,canonical] of Object.entries(state.meta.aliases||{})){const route=state.byId.get(canonical);if(route)state.byId.set(alias,route);}const aliases=state.meta.aliases||{};state.saved=new Set([...state.saved].map(id=>aliases[id]||id));try{localStorage.setItem(KEY,JSON.stringify([...state.saved]));}catch{}render();if(state.home)useHome();loadPhotoLibrary();const selected=new URLSearchParams(location.search).get('walk');if(selected&&state.byId.has(selected))openWalk(selected);else RambleTour.startIfNeeded();}
  catch(error){$('count').textContent='The walking directory could not be loaded.';$('grid').innerHTML='<div class="empty-state" style="grid-column:1/-1"><h3>Let’s try that again</h3><p>Check your connection, then reload the walking catalogue.</p><button id="retry-load" class="primary">Retry</button></div>';$('retry-load').addEventListener('click',()=>location.reload());}
- fetch('assets/image-credit.json').then(r=>r.json()).then(c=>{document.querySelector('.hero-credit').textContent='Buttermere · Lake District';document.querySelector('.hero-photo').alt=c.caption||'Buttermere valley, Lake District';}).catch(()=>{});
+
 }
 init();
